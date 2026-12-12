@@ -1,4 +1,4 @@
-  sub                                            +11
+  sub                                            +8
   sub                                            +66
   nodes.txt                                      +26
   cfmem.txt                                      +28
@@ -9,7 +9,7 @@
   sub                                            +0
   list.txt                                       +342
   clash.yaml                                     +11
-  v.txt                                          +299
+  v.txt                                          +298
   clash.config.yaml                              +2799
   list.txt                                       +18
   clashmeta.txt                                  +448
@@ -17,24 +17,24 @@
   clash-meta-2.yaml                              +34
   all.txt                                        +1461
   SSTime                                         +114
-  top100.txt                                     +68
+  top100.txt                                     +70
   clash.yml                                      +7
-  all_sub.txt                                    +3851
+  all_sub.txt                                    +3846
   v2                                             +201
   end-gfw-free                                   +6
-  ss.txt                                         +1050
+  ss.txt                                         +1049
   nodes.txt                                      +0
-  Z.txt                                          +139
-  alive-fast                                     +11
-  sub.txt                                        +3366
+  Z.txt                                          +141
+  alive-fast                                     +10
+  sub.txt                                        +3361
   clash.yaml                                     +99
   sub.txt                                        +4
-  proxies.txt                                    +87
+  proxies.txt                                    +60
   vless                                          +439
   clash_sub.yaml                                 +268
-  mixed                                          +1210
-  All-DukeMehdi-Configs.txt                      +4616
-  All_Configs_Sub.txt                            +362
+  mixed                                          +1211
+  All-DukeMehdi-Configs.txt                      +4631
+  All_Configs_Sub.txt                            +366
   mix.txt                                        +202
   v2ray-20261212.txt                             +113
   AllConfigsSub.txt                              +162
@@ -43,56 +43,57 @@
   port_80.txt                                    +175
   mix.txt                                        +712
   vless.txt                                      +0
-  mix-base64.txt                                 +9527
+  mix-base64.txt                                 +9351
   all.txt                                        +3604
   clash.yaml                                     +284
-抓取 41985 条
+  kizyakbeta8.txt                                +28
+抓取 41818 条
 去重后目标类型 1375 条
 开始测试，6 并发…
-    1/1375 PH - zhuhai.uk       http    cf=1669   dl=33     OK
-    2/1375 NL - zhuhai.uk       http    cf=498    dl=89     OK
-    3/1375 DE - zhuhai.uk       http    cf=528    dl=92     OK
-    4/1375 US - zhuhai.uk       http    cf=2560   dl=45     OK
-    5/1375 US - zhuhai.uk 03    http    cf=496    dl=103    OK
-    6/1375 US - zhuhai.uk 05    http    cf=112    dl=401    OK
-    7/1375 SG - zhuhai.uk       http    cf=789    dl=65     OK
-    8/1375 US - zhuhai.uk 07    http    cf=748    dl=57     OK
-    9/1375 FR - zhuhai.uk       http    cf=611    dl=39     OK
-   10/1375 US - zhuhai.uk 10    http    cf=114    dl=401    OK
-   11/1375 DE - zhuhai.uk 03    http    cf=517    dl=91     OK
-   12/1375 NL - zhuhai.uk 02    http    cf=500    dl=86     OK
-   13/1375 US - zhuhai.uk 12    http    cf=362    dl=138    OK
-   14/1375 PL - zhuhai.uk 02    http    cf=551    dl=88     OK
-   15/1375 🇹🇼_TW_台湾_IPV4        anytls  cf=210    dl=97     OK
-   16/1375 🇭🇰_HK_香港_IPV4        anytls  cf=186    dl=118    OK
-   17/1375 🇹🇼_TW_台湾_IPV4 (2)    anytls  cf=173    dl=108    OK
-   18/1375 🇭🇰_HK_香港_IPV4 (2)    anytls  cf=186    dl=117    OK
-   19/1375 🇹🇼_TW_台湾_IPV4        anytls  cf=187    dl=45     OK
-   20/1375 🇹🇼_TW_台湾->🇺🇸_US_美国_I anytls  cf=677    dl=21     OK
-   21/1375 🇺🇸 美国 06             anytls  cf=39     dl=325    OK
-   22/1375                      http    cf=456    dl=111    OK
-   23/1375                      http    cf=55     dl=12     OK
-   24/1375                      http    cf=76     dl=396    OK
-   25/1375                      http    cf=522    dl=97     OK
-   26/1375                      http    cf=618    dl=82     OK
-   27/1375                      http    cf=483    dl=103    OK
-   28/1375                      http    cf=494    dl=97     OK
-   29/1375                      http    cf=500    dl=101    OK
-   30/1375                      http    cf=529    dl=93     OK
-   31/1375                      http    cf=508    dl=89     OK
+    1/1375 PH - zhuhai.uk       http    cf=511    dl=45     OK
+    2/1375 NL - zhuhai.uk       http    cf=367    dl=127    OK
+    3/1375 DE - zhuhai.uk       http    cf=390    dl=122    OK
+    4/1375 US - zhuhai.uk       http    cf=3530   dl=46     OK
+    5/1375 US - zhuhai.uk 03    http    cf=357    dl=155    OK
+    6/1375 US - zhuhai.uk 05    http    cf=249    dl=140    OK
+    7/1375 SG - zhuhai.uk       http    cf=939    dl=35     OK
+    8/1375 US - zhuhai.uk 07    http    cf=623    dl=36     OK
+    9/1375 FR - zhuhai.uk       http    cf=502    dl=45     OK
+   10/1375 US - zhuhai.uk 10    http    cf=249    dl=157    OK
+   11/1375 DE - zhuhai.uk 03    http    cf=387    dl=108    OK
+   12/1375 NL - zhuhai.uk 02    http    cf=371    dl=110    OK
+   13/1375 US - zhuhai.uk 12    http    cf=444    dl=58     OK
+   14/1375 PL - zhuhai.uk 02    http    cf=426    dl=111    OK
+   15/1375 🇹🇼_TW_台湾_IPV4        anytls  cf=242    dl=98     OK
+   16/1375 🇭🇰_HK_香港_IPV4        anytls  cf=208    dl=105    OK
+   17/1375 🇹🇼_TW_台湾_IPV4 (2)    anytls  cf=209    dl=111    OK
+   18/1375 🇭🇰_HK_香港_IPV4 (2)    anytls  cf=210    dl=92     OK
+   19/1375 🇹🇼_TW_台湾_IPV4        anytls  cf=216    dl=65     OK
+   20/1375 🇹🇼_TW_台湾->🇺🇸_US_美国_I anytls  cf=363    dl=22     OK
+   21/1375 🇺🇸 美国 06             anytls  cf=92     dl=137    OK
+   22/1375                      http    cf=320    dl=150    OK
+   23/1375                      http    cf=16     dl=903    OK
+   24/1375                      http    cf=23     dl=1012   OK
+   25/1375                      http    cf=388    dl=129    OK
+   26/1375                      http    cf=530    dl=92     OK
+   27/1375                      http    cf=358    dl=134    OK
+   28/1375                      http    cf=396    dl=126    OK
+   29/1375                      http    cf=373    dl=136    OK
+   30/1375                      http    cf=412    dl=121    OK
+   31/1375                      http    cf=359    dl=118    OK
    32/1375                      http    cf=-      dl=-      X
    33/1375                      http    cf=-      dl=-      X
-   34/1375                      http    cf=483    dl=104    OK
-   35/1375                      http    cf=492    dl=87     OK
-   36/1375                      http    cf=504    dl=95     OK
-   37/1375                      http    cf=507    dl=94     OK
-   38/1375                      http    cf=491    dl=95     OK
-   39/1375                      http    cf=500    dl=95     OK
+   34/1375                      http    cf=359    dl=141    OK
+   35/1375                      http    cf=379    dl=128    OK
+   36/1375                      http    cf=369    dl=125    OK
+   37/1375                      http    cf=368    dl=129    OK
+   38/1375                      http    cf=369    dl=131    OK
+   39/1375                      http    cf=370    dl=125    OK
    40/1375                      http    cf=-      dl=-      X
-   41/1375                      http    cf=604    dl=79     OK
-   42/1375 台湾3|@ripaojiedian    anytls  cf=192    dl=61     OK
+   41/1375                      http    cf=467    dl=102    OK
+   42/1375 台湾3|@ripaojiedian    anytls  cf=219    dl=46     OK
    43/1375 TW台湾(mibei77.com 米贝节 anytls  cf=-      dl=-      X
-   44/1375 🇭🇰 香港 | HKG 4        anytls  cf=196    dl=83     OK
+   44/1375 🇭🇰 香港 | HKG 4        anytls  cf=242    dl=88     OK
    45/1375                      http    cf=-      dl=-      X
    46/1375                      http    cf=-      dl=-      X
    47/1375                      http    cf=-      dl=-      X
@@ -101,19 +102,19 @@
    50/1375                      http    cf=-      dl=-      X
    51/1375                      http    cf=-      dl=-      X
    52/1375                      http    cf=-      dl=-      X
-   53/1375                      http    cf=744    dl=18     OK
+   53/1375                      http    cf=919    dl=15     OK
    54/1375                      http    cf=-      dl=-      X
    55/1375                      http    cf=-      dl=-      X
    56/1375                      http    cf=-      dl=-      X
    57/1375                      http    cf=-      dl=-      X
    58/1375                      http    cf=-      dl=-      X
-   59/1375                      http    cf=652    dl=27     OK
+   59/1375                      http    cf=771    dl=43     OK
    60/1375                      http    cf=-      dl=-      X
    61/1375                      http    cf=-      dl=-      X
    62/1375                      http    cf=-      dl=-      X
-   63/1375                      http    cf=744    dl=-      X
+   63/1375                      http    cf=897    dl=47     OK
    64/1375                      http    cf=-      dl=-      X
-   65/1375                      http    cf=284    dl=37     OK
+   65/1375                      http    cf=591    dl=22     OK
    66/1375                      http    cf=-      dl=-      X
    67/1375                      http    cf=-      dl=-      X
    68/1375                      http    cf=-      dl=-      X
@@ -122,7 +123,7 @@
    71/1375                      http    cf=-      dl=-      X
    72/1375                      http    cf=-      dl=-      X
    73/1375                      http    cf=-      dl=-      X
-   74/1375                      http    cf=2267   dl=-      X
+   74/1375                      http    cf=-      dl=-      X
    75/1375                      http    cf=-      dl=-      X
    76/1375                      http    cf=-      dl=-      X
    77/1375                      http    cf=-      dl=-      X
@@ -130,9 +131,9 @@
    79/1375                      http    cf=-      dl=-      X
    80/1375                      http    cf=-      dl=-      X
    81/1375                      http    cf=-      dl=-      X
-   82/1375                      http    cf=-      dl=-      X
+   82/1375                      http    cf=3338   dl=-      X
    83/1375                      http    cf=-      dl=-      X
-   84/1375                      http    cf=-      dl=-      X
+   84/1375                      http    cf=2655   dl=-      X
    85/1375                      http    cf=-      dl=-      X
    86/1375                      http    cf=-      dl=-      X
    87/1375                      http    cf=-      dl=-      X
@@ -140,9 +141,9 @@
    89/1375                      http    cf=-      dl=-      X
    90/1375                      http    cf=-      dl=-      X
    91/1375                      http    cf=-      dl=-      X
-   92/1375                      http    cf=563    dl=29     OK
+   92/1375                      http    cf=446    dl=34     OK
    93/1375                      http    cf=-      dl=-      X
-   94/1375                      http    cf=-      dl=-      X
+   94/1375                      http    cf=627    dl=54     OK
    95/1375                      http    cf=-      dl=-      X
    96/1375                      http    cf=-      dl=-      X
    97/1375                      http    cf=-      dl=-      X
@@ -177,7 +178,7 @@
   126/1375                      http    cf=-      dl=-      X
   127/1375                      http    cf=-      dl=-      X
   128/1375                      http    cf=-      dl=-      X
-  129/1375                      http    cf=961    dl=-      X
+  129/1375                      http    cf=-      dl=-      X
   130/1375                      http    cf=-      dl=-      X
   131/1375                      http    cf=-      dl=-      X
   132/1375                      http    cf=-      dl=-      X
@@ -199,7 +200,7 @@
   148/1375                      http    cf=-      dl=-      X
   149/1375                      http    cf=-      dl=-      X
   150/1375                      http    cf=-      dl=-      X
-  151/1375                      http    cf=2133   dl=22     OK
+  151/1375                      http    cf=-      dl=-      X
   152/1375                      http    cf=-      dl=-      X
   153/1375                      http    cf=-      dl=-      X
   154/1375                      http    cf=-      dl=-      X
@@ -218,7 +219,7 @@
   167/1375                      http    cf=-      dl=-      X
   168/1375                      http    cf=-      dl=-      X
   169/1375                      http    cf=-      dl=-      X
-  170/1375                      http    cf=1566   dl=45     OK
+  170/1375                      http    cf=1682   dl=11     OK
   171/1375                      http    cf=-      dl=-      X
   172/1375                      http    cf=-      dl=-      X
   173/1375                      http    cf=-      dl=-      X
@@ -249,8 +250,8 @@
   198/1375                      http    cf=-      dl=-      X
   199/1375                      http    cf=-      dl=-      X
   200/1375                      http    cf=-      dl=-      X
-  201/1375                      http    cf=764    dl=-      X
-  202/1375                      http    cf=970    dl=36     OK
+  201/1375                      http    cf=869    dl=-      X
+  202/1375                      http    cf=1154   dl=33     OK
   203/1375                      http    cf=-      dl=-      X
   204/1375                      http    cf=-      dl=-      X
   205/1375                      http    cf=-      dl=-      X
@@ -259,9 +260,9 @@
   208/1375                      http    cf=-      dl=-      X
   209/1375                      http    cf=-      dl=-      X
   210/1375                      http    cf=-      dl=-      X
-  211/1375                      http    cf=-      dl=-      X
+  211/1375                      http    cf=3776   dl=-      X
   212/1375                      http    cf=-      dl=-      X
-  213/1375                      http    cf=1274   dl=-      X
+  213/1375                      http    cf=-      dl=-      X
   214/1375                      http    cf=-      dl=-      X
   215/1375                      http    cf=-      dl=-      X
   216/1375                      http    cf=-      dl=-      X
@@ -271,11 +272,11 @@
   220/1375                      http    cf=-      dl=-      X
   221/1375                      http    cf=-      dl=-      X
   222/1375                      http    cf=-      dl=-      X
-  223/1375                      http    cf=2076   dl=22     OK
+  223/1375                      http    cf=-      dl=-      X
   224/1375                      http    cf=-      dl=-      X
   225/1375                      http    cf=-      dl=-      X
   226/1375                      http    cf=-      dl=-      X
-  227/1375                      http    cf=5000   dl=-      X
+  227/1375                      http    cf=-      dl=-      X
   228/1375                      http    cf=-      dl=-      X
   229/1375                      http    cf=-      dl=-      X
   230/1375                      http    cf=-      dl=-      X
@@ -300,10 +301,10 @@
   249/1375                      http    cf=-      dl=-      X
   250/1375                      http    cf=-      dl=-      X
   251/1375                      http    cf=-      dl=-      X
-  252/1375                      http    cf=1294   dl=14     OK
+  252/1375                      http    cf=1361   dl=13     OK
   253/1375                      http    cf=-      dl=-      X
   254/1375                      http    cf=-      dl=-      X
-  255/1375                      http    cf=1799   dl=24     OK
+  255/1375                      http    cf=-      dl=-      X
   256/1375                      http    cf=-      dl=-      X
   257/1375                      http    cf=-      dl=-      X
   258/1375                      http    cf=-      dl=-      X
@@ -314,7 +315,7 @@
   263/1375                      http    cf=-      dl=-      X
   264/1375                      http    cf=-      dl=-      X
   265/1375                      http    cf=-      dl=-      X
-  266/1375                      http    cf=500    dl=-      X
+  266/1375                      http    cf=-      dl=-      X
   267/1375                      http    cf=-      dl=-      X
   268/1375                      http    cf=-      dl=-      X
   269/1375                      http    cf=-      dl=-      X
@@ -363,7 +364,7 @@
   312/1375                      http    cf=-      dl=-      X
   313/1375                      http    cf=-      dl=-      X
   314/1375                      http    cf=-      dl=-      X
-  315/1375                      http    cf=8279   dl=6      OK
+  315/1375                      http    cf=7651   dl=6      OK
   316/1375                      http    cf=-      dl=-      X
   317/1375                      http    cf=-      dl=-      X
   318/1375                      http    cf=-      dl=-      X
@@ -444,7 +445,7 @@
   393/1375                      http    cf=-      dl=-      X
   394/1375                      http    cf=-      dl=-      X
   395/1375                      http    cf=-      dl=-      X
-  396/1375                      http    cf=1891   dl=17     OK
+  396/1375                      http    cf=-      dl=-      X
   397/1375                      http    cf=-      dl=-      X
   398/1375                      http    cf=-      dl=-      X
   399/1375                      http    cf=-      dl=-      X
@@ -454,7 +455,7 @@
   403/1375                      http    cf=-      dl=-      X
   404/1375                      http    cf=-      dl=-      X
   405/1375                      http    cf=-      dl=-      X
-  406/1375                      http    cf=5000   dl=17     OK
+  406/1375                      http    cf=-      dl=-      X
   407/1375                      http    cf=-      dl=-      X
   408/1375                      http    cf=-      dl=-      X
   409/1375                      http    cf=-      dl=-      X
@@ -462,10 +463,10 @@
   411/1375                      http    cf=-      dl=-      X
   412/1375                      http    cf=-      dl=-      X
   413/1375                      http    cf=-      dl=-      X
-  414/1375                      http    cf=5000   dl=-      X
+  414/1375                      http    cf=-      dl=-      X
   415/1375                      http    cf=-      dl=-      X
   416/1375                      http    cf=-      dl=-      X
-  417/1375                      http    cf=-      dl=-      X
+  417/1375                      http    cf=3397   dl=-      X
   418/1375                      http    cf=-      dl=-      X
   419/1375                      http    cf=-      dl=-      X
   420/1375                      http    cf=-      dl=-      X
@@ -511,7 +512,7 @@
   460/1375                      http    cf=-      dl=-      X
   461/1375                      http    cf=-      dl=-      X
   462/1375                      http    cf=-      dl=-      X
-  463/1375                      http    cf=5000   dl=18     OK
+  463/1375                      http    cf=-      dl=-      X
   464/1375                      http    cf=-      dl=-      X
   465/1375                      http    cf=-      dl=-      X
   466/1375                      http    cf=-      dl=-      X
@@ -523,7 +524,7 @@
   472/1375                      http    cf=-      dl=-      X
   473/1375                      http    cf=-      dl=-      X
   474/1375                      http    cf=-      dl=-      X
-  475/1375                      http    cf=-      dl=-      X
+  475/1375                      http    cf=2800   dl=6      OK
   476/1375                      http    cf=-      dl=-      X
   477/1375                      http    cf=-      dl=-      X
   478/1375                      http    cf=-      dl=-      X
@@ -551,7 +552,7 @@
   500/1375                      http    cf=-      dl=-      X
   501/1375                      http    cf=-      dl=-      X
   502/1375                      http    cf=-      dl=-      X
-  503/1375                      http    cf=5000   dl=-      X
+  503/1375                      http    cf=-      dl=-      X
   504/1375                      http    cf=-      dl=-      X
   505/1375                      http    cf=-      dl=-      X
   506/1375                      http    cf=-      dl=-      X
@@ -620,10 +621,10 @@
   569/1375                      http    cf=-      dl=-      X
   570/1375                      http    cf=-      dl=-      X
   571/1375                      http    cf=-      dl=-      X
-  572/1375                      http    cf=1372   dl=30     OK
+  572/1375                      http    cf=-      dl=-      X
   573/1375                      http    cf=-      dl=-      X
   574/1375                      http    cf=-      dl=-      X
-  575/1375                      http    cf=-      dl=-      X
+  575/1375                      http    cf=5000   dl=-      X
   576/1375                      http    cf=-      dl=-      X
   577/1375                      http    cf=-      dl=-      X
   578/1375                      http    cf=-      dl=-      X
@@ -657,7 +658,7 @@
   606/1375                      http    cf=-      dl=-      X
   607/1375                      http    cf=-      dl=-      X
   608/1375                      http    cf=-      dl=-      X
-  609/1375                      http    cf=5000   dl=-      X
+  609/1375                      http    cf=-      dl=-      X
   610/1375                      http    cf=-      dl=-      X
   611/1375                      http    cf=-      dl=-      X
   612/1375                      http    cf=-      dl=-      X
@@ -678,7 +679,7 @@
   627/1375                      http    cf=-      dl=-      X
   628/1375                      http    cf=-      dl=-      X
   629/1375                      http    cf=-      dl=-      X
-  630/1375                      http    cf=5000   dl=-      X
+  630/1375                      http    cf=-      dl=-      X
   631/1375                      http    cf=-      dl=-      X
   632/1375                      http    cf=-      dl=-      X
   633/1375                      http    cf=-      dl=-      X
@@ -686,7 +687,7 @@
   635/1375                      http    cf=-      dl=-      X
   636/1375                      http    cf=-      dl=-      X
   637/1375                      http    cf=-      dl=-      X
-  638/1375                      http    cf=3890   dl=28     OK
+  638/1375                      http    cf=-      dl=-      X
   639/1375                      http    cf=-      dl=-      X
   640/1375                      http    cf=-      dl=-      X
   641/1375                      http    cf=-      dl=-      X
@@ -738,7 +739,7 @@
   687/1375                      http    cf=-      dl=-      X
   688/1375                      http    cf=-      dl=-      X
   689/1375                      http    cf=-      dl=-      X
-  690/1375                      http    cf=-      dl=-      X
+  690/1375                      http    cf=3198   dl=-      X
   691/1375                      http    cf=-      dl=-      X
   692/1375                      http    cf=-      dl=-      X
   693/1375                      http    cf=-      dl=-      X
@@ -777,7 +778,7 @@
   726/1375                      http    cf=-      dl=-      X
   727/1375                      http    cf=-      dl=-      X
   728/1375                      http    cf=-      dl=-      X
-  729/1375                      http    cf=3309   dl=15     OK
+  729/1375                      http    cf=3685   dl=25     OK
   730/1375                      http    cf=-      dl=-      X
   731/1375                      http    cf=-      dl=-      X
   732/1375                      http    cf=-      dl=-      X
@@ -789,7 +790,7 @@
   738/1375                      http    cf=-      dl=-      X
   739/1375                      http    cf=-      dl=-      X
   740/1375                      http    cf=-      dl=-      X
-  741/1375                      http    cf=5000   dl=-      X
+  741/1375                      http    cf=-      dl=-      X
   742/1375                      http    cf=-      dl=-      X
   743/1375                      http    cf=-      dl=-      X
   744/1375                      http    cf=-      dl=-      X
@@ -848,7 +849,7 @@
   797/1375                      http    cf=-      dl=-      X
   798/1375                      http    cf=-      dl=-      X
   799/1375                      http    cf=-      dl=-      X
-  800/1375                      http    cf=2578   dl=-      X
+  800/1375                      http    cf=-      dl=-      X
   801/1375                      http    cf=-      dl=-      X
   802/1375                      http    cf=-      dl=-      X
   803/1375                      http    cf=-      dl=-      X
@@ -873,7 +874,7 @@
   822/1375                      http    cf=-      dl=-      X
   823/1375                      http    cf=-      dl=-      X
   824/1375                      http    cf=-      dl=-      X
-  825/1375                      http    cf=-      dl=-      X
+  825/1375                      http    cf=5000   dl=20     OK
   826/1375                      http    cf=-      dl=-      X
   827/1375                      http    cf=-      dl=-      X
   828/1375                      http    cf=-      dl=-      X
@@ -882,7 +883,7 @@
   831/1375                      http    cf=-      dl=-      X
   832/1375                      http    cf=-      dl=-      X
   833/1375                      http    cf=-      dl=-      X
-  834/1375                      http    cf=5000   dl=-      X
+  834/1375                      http    cf=-      dl=-      X
   835/1375                      http    cf=-      dl=-      X
   836/1375                      http    cf=-      dl=-      X
   837/1375                      http    cf=-      dl=-      X
@@ -910,7 +911,7 @@
   859/1375                      http    cf=-      dl=-      X
   860/1375                      http    cf=-      dl=-      X
   861/1375                      http    cf=-      dl=-      X
-  862/1375                      http    cf=-      dl=-      X
+  862/1375                      http    cf=697    dl=21     OK
   863/1375                      http    cf=-      dl=-      X
   864/1375                      http    cf=-      dl=-      X
   865/1375                      http    cf=-      dl=-      X
@@ -926,7 +927,7 @@
   875/1375                      http    cf=-      dl=-      X
   876/1375                      http    cf=-      dl=-      X
   877/1375                      http    cf=-      dl=-      X
-  878/1375                      http    cf=5000   dl=-      X
+  878/1375                      http    cf=-      dl=-      X
   879/1375                      http    cf=-      dl=-      X
   880/1375                      http    cf=-      dl=-      X
   881/1375                      http    cf=-      dl=-      X
@@ -957,7 +958,7 @@
   906/1375                      http    cf=-      dl=-      X
   907/1375                      http    cf=-      dl=-      X
   908/1375                      http    cf=-      dl=-      X
-  909/1375                      http    cf=-      dl=-      X
+  909/1375                      http    cf=5000   dl=-      X
   910/1375                      http    cf=-      dl=-      X
   911/1375                      http    cf=-      dl=-      X
   912/1375                      http    cf=-      dl=-      X
@@ -996,10 +997,10 @@
   945/1375                      http    cf=-      dl=-      X
   946/1375                      http    cf=-      dl=-      X
   947/1375                      http    cf=-      dl=-      X
-  948/1375                      http    cf=-      dl=-      X
+  948/1375                      http    cf=4318   dl=-      X
   949/1375                      http    cf=-      dl=-      X
   950/1375                      http    cf=-      dl=-      X
-  951/1375                      http    cf=1613   dl=14     OK
+  951/1375                      http    cf=-      dl=-      X
   952/1375                      http    cf=-      dl=-      X
   953/1375                      http    cf=-      dl=-      X
   954/1375                      http    cf=-      dl=-      X
@@ -1007,8 +1008,8 @@
   956/1375                      http    cf=-      dl=-      X
   957/1375                      http    cf=-      dl=-      X
   958/1375                      http    cf=-      dl=-      X
-  959/1375 ❓Other_2|145KB/s|B00 anytls  cf=129    dl=168    OK
-  960/1375 alvin9999.com节点      anytls  cf=115    dl=239    OK
+  959/1375 ❓Other_2|145KB/s|B00 anytls  cf=96     dl=213    OK
+  960/1375 alvin9999.com节点      anytls  cf=100    dl=184    OK
   961/1375 阿根廷-01               http    cf=-      dl=-      X
   962/1375 澳大利亚-01              http    cf=-      dl=-      X
   963/1375 阿根廷-02               http    cf=-      dl=-      X
@@ -1277,7 +1278,7 @@
   1226/1375 南非-01                http    cf=-      dl=-      X
   1227/1375 越南-02                http    cf=-      dl=-      X
   1228/1375 南非-02                http    cf=-      dl=-      X
-  1229/1375 🇬🇧GB_2|115KB/s|A001- anytls  cf=145    dl=162    OK
+  1229/1375 🇬🇧GB_2|115KB/s|A001- anytls  cf=114    dl=146    OK
   1230/1375 ❓Other_34|122KB/s [5 anytls  cf=-      dl=-      X
   1231/1375                      http    cf=-      dl=-      X
   1232/1375                      http    cf=-      dl=-      X
@@ -1331,99 +1332,99 @@
   1280/1375                      http    cf=-      dl=-      X
   1281/1375                      http    cf=-      dl=-      X
   1282/1375                      http    cf=-      dl=-      X
-  1283/1375 [freeSub#005] A🟢🇹🇼re http    cf=696    dl=61     OK
-  1284/1375 [freeSub#019] D🔴🇭🇺ho http    cf=531    dl=95     OK
+  1283/1375 [freeSub#005] A🟢🇹🇼re http    cf=790    dl=66     OK
+  1284/1375 [freeSub#019] D🔴🇭🇺ho http    cf=411    dl=121    OK
   1285/1375 [freeSub#020] C🟠🇫🇷ho http    cf=-      dl=-      X
-  1286/1375 [freeSub#024] D🔴🇬🇧ho http    cf=470    dl=105    OK
-  1287/1375 [freeSub#028] D🔴🇩🇪ho http    cf=499    dl=92     OK
-  1288/1375 [freeSub#029] D🔴🇷🇴ho http    cf=588    dl=79     OK
-  1289/1375 [freeSub#031] D🔴🇷🇴ho http    cf=590    dl=80     OK
-  1290/1375 [freeSub#032] D🔴🇷🇴ho http    cf=591    dl=79     OK
-  1291/1375 [freeSub#034] D🔴🇷🇴ho http    cf=598    dl=77     OK
-  1292/1375 [freeSub#035] D🔴🇷🇴ho http    cf=595    dl=79     OK
-  1293/1375 [freeSub#037] D🔴🇷🇴ho http    cf=583    dl=76     OK
-  1294/1375 [freeSub#039] D🔴🇺🇸ho http    cf=110    dl=213    OK
-  1295/1375 [freeSub#040] D🔴🇷🇴ho http    cf=588    dl=80     OK
-  1296/1375 [freeSub#042] D🔴🇷🇴ho http    cf=591    dl=80     OK
-  1297/1375 [freeSub#043] D🔴🇺🇸ho http    cf=111    dl=362    OK
-  1298/1375 [freeSub#045] D🔴🇷🇴ho http    cf=602    dl=78     OK
-  1299/1375 [freeSub#048] D🔴🇫🇷ho http    cf=635    dl=52     OK
-  1300/1375 [freeSub#049] D🔴🇺🇸ho http    cf=111    dl=367    OK
-  1301/1375 [freeSub#053] D🔴🇳🇱ho http    cf=467    dl=100    OK
-  1302/1375 [freeSub#054] D🔴🇺🇸ho http    cf=111    dl=388    OK
-  1303/1375 [freeSub#055] D🔴🇺🇸ho http    cf=112    dl=330    OK
-  1304/1375 [freeSub#059] D🔴🇺🇸ho http    cf=112    dl=386    OK
-  1305/1375 [freeSub#061] U⚪🏳️uk http    cf=119    dl=400    OK
-  1306/1375 [freeSub#063] D🔴🇮🇪ho http    cf=502    dl=87     OK
-  1307/1375 [freeSub#064] D🔴🇳🇱ho http    cf=472    dl=100    OK
-  1308/1375 [freeSub#065] D🔴🇺🇸ho http    cf=111    dl=388    OK
-  1309/1375 [freeSub#067] D🔴🇵🇱ho http    cf=540    dl=92     OK
-  1310/1375 [freeSub#068] D🔴🇺🇸ho http    cf=114    dl=340    OK
-  1311/1375 [freeSub#069] D🔴🇷🇴ho http    cf=594    dl=80     OK
-  1312/1375 [freeSub#070] D🔴🇷🇴ho http    cf=572    dl=82     OK
-  1313/1375 [freeSub#071] D🔴🇺🇸ho http    cf=112    dl=376    OK
-  1314/1375 [freeSub#073] D🔴🇷🇴ho http    cf=589    dl=74     OK
-  1315/1375 [freeSub#076] D🔴🇺🇸ho http    cf=116    dl=324    OK
-  1316/1375 [freeSub#078] D🔴🇪🇸ho http    cf=498    dl=103    OK
-  1317/1375 [freeSub#081] D🔴🇨🇿ho http    cf=531    dl=95     OK
+  1286/1375 [freeSub#024] D🔴🇬🇧ho http    cf=344    dl=24     OK
+  1287/1375 [freeSub#028] D🔴🇩🇪ho http    cf=382    dl=116    OK
+  1288/1375 [freeSub#029] D🔴🇷🇴ho http    cf=474    dl=101    OK
+  1289/1375 [freeSub#031] D🔴🇷🇴ho http    cf=469    dl=94     OK
+  1290/1375 [freeSub#032] D🔴🇷🇴ho http    cf=464    dl=99     OK
+  1291/1375 [freeSub#034] D🔴🇷🇴ho http    cf=480    dl=101    OK
+  1292/1375 [freeSub#035] D🔴🇷🇴ho http    cf=481    dl=83     OK
+  1293/1375 [freeSub#037] D🔴🇷🇴ho http    cf=472    dl=97     OK
+  1294/1375 [freeSub#039] D🔴🇺🇸ho http    cf=238    dl=179    OK
+  1295/1375 [freeSub#040] D🔴🇷🇴ho http    cf=470    dl=98     OK
+  1296/1375 [freeSub#042] D🔴🇷🇴ho http    cf=468    dl=102    OK
+  1297/1375 [freeSub#043] D🔴🇺🇸ho http    cf=260    dl=176    OK
+  1298/1375 [freeSub#045] D🔴🇷🇴ho http    cf=460    dl=100    OK
+  1299/1375 [freeSub#048] D🔴🇫🇷ho http    cf=486    dl=106    OK
+  1300/1375 [freeSub#049] D🔴🇺🇸ho http    cf=253    dl=159    OK
+  1301/1375 [freeSub#053] D🔴🇳🇱ho http    cf=341    dl=131    OK
+  1302/1375 [freeSub#054] D🔴🇺🇸ho http    cf=238    dl=181    OK
+  1303/1375 [freeSub#055] D🔴🇺🇸ho http    cf=238    dl=162    OK
+  1304/1375 [freeSub#059] D🔴🇺🇸ho http    cf=241    dl=183    OK
+  1305/1375 [freeSub#061] U⚪🏳️uk http    cf=244    dl=203    OK
+  1306/1375 [freeSub#063] D🔴🇮🇪ho http    cf=365    dl=23     OK
+  1307/1375 [freeSub#064] D🔴🇳🇱ho http    cf=345    dl=131    OK
+  1308/1375 [freeSub#065] D🔴🇺🇸ho http    cf=292    dl=189    OK
+  1309/1375 [freeSub#067] D🔴🇵🇱ho http    cf=414    dl=124    OK
+  1310/1375 [freeSub#068] D🔴🇺🇸ho http    cf=251    dl=187    OK
+  1311/1375 [freeSub#069] D🔴🇷🇴ho http    cf=468    dl=102    OK
+  1312/1375 [freeSub#070] D🔴🇷🇴ho http    cf=460    dl=99     OK
+  1313/1375 [freeSub#071] D🔴🇺🇸ho http    cf=257    dl=184    OK
+  1314/1375 [freeSub#073] D🔴🇷🇴ho http    cf=480    dl=101    OK
+  1315/1375 [freeSub#076] D🔴🇺🇸ho http    cf=239    dl=174    OK
+  1316/1375 [freeSub#078] D🔴🇪🇸ho http    cf=372    dl=135    OK
+  1317/1375 [freeSub#081] D🔴🇨🇿ho http    cf=420    dl=116    OK
   1318/1375 [freeSub#082] A🟢🇱🇹re http    cf=-      dl=-      X
   1319/1375 [freeSub#083] D🔴🇭🇰ho http    cf=-      dl=-      X
-  1320/1375 [freeSub#084] D🔴🇷🇴ho http    cf=592    dl=80     OK
-  1321/1375 [freeSub#085] A🟢🇺🇸re http    cf=163    dl=282    OK
-  1322/1375 [freeSub#088] D🔴🇺🇸ho http    cf=171    dl=94     OK
-  1323/1375 [freeSub#089] D🔴🇹🇼ho http    cf=499    dl=79     OK
-  1324/1375 [freeSub#092] D🔴🇩🇪ho http    cf=580    dl=87     OK
-  1325/1375 [freeSub#093] D🔴🇺🇸ho http    cf=274    dl=149    OK
-  1326/1375 [freeSub#094] D🔴🇪🇪ho http    cf=486    dl=121    OK
-  1327/1375 [freeSub#096] D🔴🇺🇸ho http    cf=163    dl=92     OK
-  1328/1375 [freeSub#098] U⚪🇺🇸uk http    cf=170    dl=102    OK
+  1320/1375 [freeSub#084] D🔴🇷🇴ho http    cf=467    dl=98     OK
+  1321/1375 [freeSub#085] A🟢🇺🇸re http    cf=94     dl=13     OK
+  1322/1375 [freeSub#088] D🔴🇺🇸ho http    cf=286    dl=129    OK
+  1323/1375 [freeSub#089] D🔴🇹🇼ho http    cf=596    dl=51     OK
+  1324/1375 [freeSub#092] D🔴🇩🇪ho http    cf=547    dl=78     OK
+  1325/1375 [freeSub#093] D🔴🇺🇸ho http    cf=35     dl=1101   OK
+  1326/1375 [freeSub#094] D🔴🇪🇪ho http    cf=576    dl=73     OK
+  1327/1375 [freeSub#096] D🔴🇺🇸ho http    cf=276    dl=77     OK
+  1328/1375 [freeSub#098] U⚪🇺🇸uk http    cf=286    dl=54     OK
   1329/1375 [freeSub#099] C🟠🇺🇸ho http    cf=-      dl=-      X
-  1330/1375 [freeSub#100] D🔴🇮🇹ho http    cf=843    dl=15     OK
-  1331/1375 [freeSub#102] D🔴🇺🇸ho http    cf=310    dl=158    OK
-  1332/1375 [freeSub#103] D🔴🇪🇨ho http    cf=407    dl=128    OK
-  1333/1375 [freeSub#110] D🔴🇮🇸ho http    cf=487    dl=100    OK
-  1334/1375 [freeSub#111] D🔴🇨🇦ho http    cf=262    dl=178    OK
-  1335/1375 [freeSub#112] D🔴🇬🇧ho http    cf=454    dl=111    OK
-  1336/1375 [freeSub#115] D🔴🇳🇱ho http    cf=586    dl=89     OK
-  1337/1375 [freeSub#126] D🔴🇺🇸ho http    cf=258    dl=171    OK
-  1338/1375 [freeSub#127] A🟢🇬🇧re http    cf=450    dl=93     OK
-  1339/1375 [freeSub#131] D🔴🇺🇸ho http    cf=210    dl=162    OK
+  1330/1375 [freeSub#100] D🔴🇮🇹ho http    cf=735    dl=19     OK
+  1331/1375 [freeSub#102] D🔴🇺🇸ho http    cf=107    dl=361    OK
+  1332/1375 [freeSub#103] D🔴🇪🇨ho http    cf=429    dl=121    OK
+  1333/1375 [freeSub#110] D🔴🇮🇸ho http    cf=827    dl=86     OK
+  1334/1375 [freeSub#111] D🔴🇨🇦ho http    cf=76     dl=570    OK
+  1335/1375 [freeSub#112] D🔴🇬🇧ho http    cf=317    dl=160    OK
+  1336/1375 [freeSub#115] D🔴🇳🇱ho http    cf=415    dl=119    OK
+  1337/1375 [freeSub#126] D🔴🇺🇸ho http    cf=35     dl=842    OK
+  1338/1375 [freeSub#127] A🟢🇬🇧re http    cf=308    dl=148    OK
+  1339/1375 [freeSub#131] D🔴🇺🇸ho http    cf=253    dl=133    OK
   1340/1375 [freeSub#132] D🔴🇸🇬ho http    cf=-      dl=-      X
-  1341/1375 [freeSub#133] D🔴🇨🇦ho http    cf=221    dl=217    OK
-  1342/1375 [freeSub#134] U⚪🏳️uk http    cf=799    dl=64     OK
-  1343/1375 [freeSub#136] A🟢🇹🇼re http    cf=660    dl=76     OK
-  1344/1375 [freeSub#137] D🔴🇧🇬ho http    cf=677    dl=75     OK
+  1341/1375 [freeSub#133] D🔴🇨🇦ho http    cf=89     dl=354    OK
+  1342/1375 [freeSub#134] U⚪🏳️uk http    cf=550    dl=92     OK
+  1343/1375 [freeSub#136] A🟢🇹🇼re http    cf=780    dl=18     OK
+  1344/1375 [freeSub#137] D🔴🇧🇬ho http    cf=529    dl=98     OK
   1345/1375 [freeSub#141] D🔴🇺🇸ho http    cf=-      dl=-      X
-  1346/1375 [freeSub#147] D🔴🇺🇸ho http    cf=178    dl=28     OK
-  1347/1375 [freeSub#149] D🔴🇷🇴ho http    cf=584    dl=83     OK
-  1348/1375 [freeSub#152] D🔴🇷🇴ho http    cf=583    dl=79     OK
-  1349/1375 [freeSub#156] D🔴🇸🇬ho http    cf=1048   dl=45     OK
-  1350/1375 [freeSub#162] D🔴🇧🇷ho http    cf=580    dl=81     OK
+  1346/1375 [freeSub#147] D🔴🇺🇸ho http    cf=285    dl=23     OK
+  1347/1375 [freeSub#149] D🔴🇷🇴ho http    cf=484    dl=95     OK
+  1348/1375 [freeSub#152] D🔴🇷🇴ho http    cf=468    dl=97     OK
+  1349/1375 [freeSub#156] D🔴🇸🇬ho http    cf=1147   dl=46     OK
+  1350/1375 [freeSub#162] D🔴🇧🇷ho http    cf=475    dl=99     OK
   1351/1375 [freeSub#166] C🟠🇫🇷ho http    cf=-      dl=-      X
-  1352/1375 [freeSub#172] D🔴🇳🇱ho http    cf=499    dl=104    OK
-  1353/1375 [freeSub#180] D🔴🇸🇪ho http    cf=559    dl=92     OK
-  1354/1375 [freeSub#190] D🔴🇯🇵mo http    cf=693    dl=16     OK
-  1355/1375 [freeSub#197] D🔴🇺🇸ho http    cf=172    dl=153    OK
-  1356/1375 [freeSub#200] D🔴🇷🇴ho http    cf=597    dl=81     OK
-  1357/1375 [freeSub#202] U⚪🏳️uk http    cf=581    dl=20     OK
-  1358/1375 [freeSub#207] A🟢🇸🇬re http    cf=784    dl=64     OK
-  1359/1375 [freeSub#208] D🔴🇸🇬ho http    cf=545    dl=94     OK
-  1360/1375 [freeSub#213] D🔴🇺🇸ho http    cf=243    dl=10     OK
-  1361/1375 [freeSub#222] D🔴🇦🇺ho http    cf=648    dl=82     OK
+  1352/1375 [freeSub#172] D🔴🇳🇱ho http    cf=361    dl=144    OK
+  1353/1375 [freeSub#180] D🔴🇸🇪ho http    cf=429    dl=113    OK
+  1354/1375 [freeSub#190] D🔴🇯🇵mo http    cf=638    dl=36     OK
+  1355/1375 [freeSub#197] D🔴🇺🇸ho http    cf=298    dl=69     OK
+  1356/1375 [freeSub#200] D🔴🇷🇴ho http    cf=459    dl=107    OK
+  1357/1375 [freeSub#202] U⚪🏳️uk http    cf=1666   dl=17     OK
+  1358/1375 [freeSub#207] A🟢🇸🇬re http    cf=917    dl=56     OK
+  1359/1375 [freeSub#208] D🔴🇸🇬ho http    cf=603    dl=39     OK
+  1360/1375 [freeSub#213] D🔴🇺🇸ho http    cf=304    dl=22     OK
+  1361/1375 [freeSub#222] D🔴🇦🇺ho http    cf=561    dl=34     OK
   1362/1375 [freeSub#228] U⚪🇳🇱uk http    cf=-      dl=-      X
   1363/1375 [freeSub#230] D🔴🇱🇻ho http    cf=-      dl=-      X
   1364/1375 [freeSub#232] U⚪🇳🇱uk http    cf=-      dl=-      X
   1365/1375 [freeSub#235] U⚪🇳🇱uk http    cf=-      dl=-      X
   1366/1375 [freeSub#238] U⚪🇬🇧uk http    cf=-      dl=-      X
-  1367/1375 [freeSub#241] D🔴🇺🇸ho http    cf=407    dl=8      OK
-  1368/1375 [zhuhaiuk#003] DE -  http    cf=491    dl=93     OK
-  1369/1375 [zhuhaiuk#005] IL -  http    cf=622    dl=75     OK
-  1370/1375 [zhuhaiuk#006] US -  http    cf=111    dl=323    OK
-  1371/1375 [zhuhaiuk#007] NL -  http    cf=534    dl=88     OK
-  1372/1375 [zhuhaiuk#008] AL -  http    cf=535    dl=88     OK
-  1373/1375 [zhuhaiuk#009] JP -  http    cf=1035   dl=-      X
-  1374/1375 [zhuhaiuk#012] DE -  http    cf=523    dl=90     OK
-  1375/1375 [zhuhaiuk#016] SG -  http    cf=1031   dl=53     OK
+  1367/1375 [freeSub#241] D🔴🇺🇸ho http    cf=24     dl=5      OK
+  1368/1375 [zhuhaiuk#003] DE -  http    cf=353    dl=121    OK
+  1369/1375 [zhuhaiuk#005] IL -  http    cf=498    dl=90     OK
+  1370/1375 [zhuhaiuk#006] US -  http    cf=239    dl=182    OK
+  1371/1375 [zhuhaiuk#007] NL -  http    cf=352    dl=116    OK
+  1372/1375 [zhuhaiuk#008] AL -  http    cf=404    dl=110    OK
+  1373/1375 [zhuhaiuk#009] JP -  http    cf=1262   dl=8      OK
+  1374/1375 [zhuhaiuk#012] DE -  http    cf=396    dl=124    OK
+  1375/1375 [zhuhaiuk#016] SG -  http    cf=1131   dl=47     OK
 名字已按真实地区纠正
-写入 report.html（141 条，可用 141）
-写入 0070077.xyz：141 条
+写入 report.html（138 条，可用 138）
+写入 0070077.xyz：138 条
