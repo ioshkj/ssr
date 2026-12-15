@@ -1,5 +1,5 @@
   sub                                            +20
-  sub                                            +62
+  sub                                            +61
   nodes.txt                                      +25
   cfmem.txt                                      +23
   v2ray.txt                                      +13
@@ -12,30 +12,30 @@
   v.txt                                          +176
   clash.config.yaml                              +2217
   list.txt                                       +0
-  clashmeta.txt                                  +608
-  All_Configs_Sub.txt                            +5671
+  clashmeta.txt                                  +610
+  All_Configs_Sub.txt                            +5670
   clash                                          +9
   clash-meta-2.yaml                              +44
-  all.txt                                        +1675
+  all.txt                                        +2028
   SSTime                                         +97
   top100.txt                                     +73
   clash.yml                                      +9
-  all_sub.txt                                    +3845
+  all_sub.txt                                    +3846
   v2                                             +201
   end-gfw-free                                   +6
   ss.txt                                         +982
   nodes.txt                                      +0
-  Z.txt                                          +1323
-  sub.txt                                        +3382
+  Z.txt                                          +1324
+  sub.txt                                        +3399
   sub.txt                                        +4
-  clash.yaml                                     +97
-  vless                                          +451
+  clash.yaml                                     +92
+  vless                                          +462
   clash_sub.yaml                                 +268
   mixed                                          +21
   All-DukeMehdi-Configs.txt                      +4888
-  All_Configs_Sub.txt                            +276
+  All_Configs_Sub.txt                            +282
   mix.txt                                        +226
-  v2ray-20261215.txt                             +156
+  v2ray-20261215.txt                             +157
   AllConfigsSub.txt                              +139
   sub.txt                                        +245
   subscription-1.txt                             +11
@@ -43,1323 +43,1579 @@
   port_80.txt                                    +195
   mix.txt                                        +707
   vless.txt                                      +0
-  mix-base64.txt                                 +9756
+  mix-base64.txt                                 +9546
   all.txt                                        +3488
-抓取 41819 条
-去重后目标类型 1312 条
+抓取 41994 条
+去重后目标类型 1568 条
 开始测试，6 并发…
-    1/1312 US - zhuhai.uk       http    cf=-      dl=-      X
-    2/1312 VN - zhuhai.uk       http    cf=941    dl=52     OK
-    3/1312 AU - zhuhai.uk       http    cf=782    dl=64     OK
-    4/1312 DE - zhuhai.uk       http    cf=479    dl=100    OK
-    5/1312 SG - zhuhai.uk       http    cf=1026   dl=50     OK
-    6/1312 AT - zhuhai.uk       http    cf=509    dl=98     OK
-    7/1312 US - zhuhai.uk 02    http    cf=255    dl=156    OK
-    8/1312 SG - zhuhai.uk 03    http    cf=1025   dl=50     OK
-    9/1312 US - zhuhai.uk 03    http    cf=-      dl=-      X
-   10/1312 DE - zhuhai.uk 02    http    cf=491    dl=96     OK
-   11/1312 US - zhuhai.uk 04    http    cf=262    dl=158    OK
-   12/1312 US - zhuhai.uk 05    http    cf=264    dl=161    OK
-   13/1312 US - zhuhai.uk 06    http    cf=257    dl=156    OK
-   14/1312 🇹🇼_TW_台湾_IPV4        anytls  cf=200    dl=38     OK
-   15/1312 🇹🇼_TW_台湾_IPV4 (2)    anytls  cf=193    dl=116    OK
-   16/1312 🇭🇰_HK_香港_IPV4        anytls  cf=304    dl=40     OK
-   17/1312 🇭🇰_HK_香港_IPV4        anytls  cf=276    dl=108    OK
-   18/1312 🇹🇼_TW_台湾_IPV4 (2)    anytls  cf=232    dl=90     OK
-   19/1312 🇹🇼_TW_台湾->🇺🇸_US_美国_I anytls  cf=-      dl=-      X
-   20/1312 🇺🇸 美国 06             anytls  cf=55     dl=122    OK
-   21/1312                      http    cf=437    dl=116    OK
-   22/1312                      http    cf=38     dl=680    OK
-   23/1312                      http    cf=37     dl=717    OK
-   24/1312                      http    cf=510    dl=86     OK
-   25/1312                      http    cf=611    dl=84     OK
-   26/1312                      http    cf=461    dl=105    OK
-   27/1312                      http    cf=489    dl=102    OK
-   28/1312                      http    cf=-      dl=-      X
-   29/1312                      http    cf=491    dl=92     OK
-   30/1312                      http    cf=492    dl=92     OK
-   31/1312                      http    cf=446    dl=98     OK
-   32/1312                      http    cf=-      dl=-      X
-   33/1312                      http    cf=-      dl=-      X
-   34/1312                      http    cf=457    dl=105    OK
-   35/1312                      http    cf=464    dl=98     OK
-   36/1312                      http    cf=501    dl=98     OK
-   37/1312                      http    cf=468    dl=93     OK
-   38/1312                      http    cf=482    dl=91     OK
-   39/1312                      http    cf=488    dl=96     OK
-   40/1312                      http    cf=471    dl=96     OK
-   41/1312                      http    cf=-      dl=-      X
-   42/1312                      http    cf=636    dl=70     OK
-   43/1312 台湾3|@ripaojiedian    anytls  cf=205    dl=80     OK
-   44/1312 法国                   anytls  cf=130    dl=103    OK
-   45/1312 台湾 (5)               anytls  cf=-      dl=-      X
-   46/1312 台湾 (6)               anytls  cf=-      dl=-      X
-   47/1312 台湾 (8)               anytls  cf=203    dl=68     OK
-   48/1312 台湾 (9)               anytls  cf=258    dl=77     OK
-   49/1312 台湾 (10)              anytls  cf=-      dl=-      X
-   50/1312 台湾 (11)              anytls  cf=371    dl=31     OK
-   51/1312 台湾 (12)              anytls  cf=446    dl=26     OK
-   52/1312 BR - zhuhai.uk [a8c3 http    cf=586    dl=81     OK
-   53/1312 CA - zhuhai.uk [23d6 http    cf=144    dl=258    OK
-   54/1312 DE - zhuhai.uk 02 [c http    cf=455    dl=44     OK
-   55/1312 DE - zhuhai.uk 04 [8 http    cf=506    dl=92     OK
-   56/1312 ES - zhuhai.uk [4935 http    cf=652    dl=78     OK
-   57/1312 FR - zhuhai.uk 02 [f http    cf=509    dl=104    OK
-   58/1312 FR - zhuhai.uk [51c2 http    cf=537    dl=83     OK
-   59/1312 HK - zhuhai.uk 02 [c http    cf=738    dl=66     OK
-   60/1312 JP - zhuhai.uk 02 [c http    cf=743    dl=41     OK
-   61/1312 JP - zhuhai.uk [de93 http    cf=5000   dl=19     OK
-   62/1312 NL - zhuhai.uk 02 [9 http    cf=423    dl=87     OK
-   63/1312 US - zhuhai.uk 02 [9 http    cf=268    dl=137    OK
-   64/1312 US - zhuhai.uk 03 [a http    cf=370    dl=125    OK
-   65/1312 US - zhuhai.uk [530a http    cf=-      dl=-      X
-   66/1312 🇭🇰 香港 | HKG [924eb52 anytls  cf=184    dl=44     OK
-   67/1312 🇬🇧GB_6|322KB/s|A001- anytls  cf=-      dl=-      X
-   68/1312                      http    cf=-      dl=-      X
-   69/1312                      http    cf=-      dl=-      X
-   70/1312                      http    cf=-      dl=-      X
-   71/1312                      http    cf=1697   dl=21     OK
-   72/1312                      http    cf=-      dl=-      X
-   73/1312                      http    cf=-      dl=-      X
-   74/1312                      http    cf=-      dl=-      X
-   75/1312                      http    cf=-      dl=-      X
-   76/1312                      http    cf=-      dl=-      X
-   77/1312                      http    cf=97     dl=218    OK
-   78/1312                      http    cf=-      dl=-      X
-   79/1312                      http    cf=-      dl=-      X
-   80/1312                      http    cf=-      dl=-      X
-   81/1312                      http    cf=-      dl=-      X
-   82/1312                      http    cf=-      dl=-      X
-   83/1312                      http    cf=-      dl=-      X
-   84/1312                      http    cf=-      dl=-      X
-   85/1312                      http    cf=-      dl=-      X
-   86/1312                      http    cf=-      dl=-      X
-   87/1312                      http    cf=-      dl=-      X
-   88/1312                      http    cf=131    dl=332    OK
-   89/1312                      http    cf=-      dl=-      X
-   90/1312                      http    cf=-      dl=-      X
-   91/1312                      http    cf=-      dl=-      X
-   92/1312                      http    cf=-      dl=-      X
-   93/1312                      http    cf=-      dl=-      X
-   94/1312                      http    cf=-      dl=-      X
-   95/1312                      http    cf=-      dl=-      X
-   96/1312                      http    cf=-      dl=-      X
-   97/1312                      http    cf=-      dl=-      X
-   98/1312                      http    cf=-      dl=-      X
-   99/1312                      http    cf=-      dl=-      X
-  100/1312                      http    cf=-      dl=-      X
-  101/1312                      http    cf=-      dl=-      X
-  102/1312                      http    cf=-      dl=-      X
-  103/1312                      http    cf=-      dl=-      X
-  104/1312                      http    cf=-      dl=-      X
-  105/1312                      http    cf=-      dl=-      X
-  106/1312                      http    cf=5001   dl=-      X
-  107/1312                      http    cf=-      dl=-      X
-  108/1312                      http    cf=-      dl=-      X
-  109/1312                      http    cf=-      dl=-      X
-  110/1312                      http    cf=-      dl=-      X
-  111/1312                      http    cf=-      dl=-      X
-  112/1312                      http    cf=-      dl=-      X
-  113/1312                      http    cf=-      dl=-      X
-  114/1312                      http    cf=-      dl=-      X
-  115/1312                      http    cf=-      dl=-      X
-  116/1312                      http    cf=-      dl=-      X
-  117/1312                      http    cf=-      dl=-      X
-  118/1312                      http    cf=-      dl=-      X
-  119/1312                      http    cf=-      dl=-      X
-  120/1312                      http    cf=-      dl=-      X
-  121/1312                      http    cf=-      dl=-      X
-  122/1312                      http    cf=-      dl=-      X
-  123/1312                      http    cf=-      dl=-      X
-  124/1312                      http    cf=-      dl=-      X
-  125/1312                      http    cf=1936   dl=4      OK
-  126/1312                      http    cf=-      dl=-      X
-  127/1312                      http    cf=-      dl=-      X
-  128/1312                      http    cf=-      dl=-      X
-  129/1312                      http    cf=-      dl=-      X
-  130/1312                      http    cf=-      dl=-      X
-  131/1312                      http    cf=-      dl=-      X
-  132/1312                      http    cf=-      dl=-      X
-  133/1312                      http    cf=-      dl=-      X
-  134/1312                      http    cf=-      dl=-      X
-  135/1312                      http    cf=-      dl=-      X
-  136/1312                      http    cf=-      dl=-      X
-  137/1312                      http    cf=-      dl=-      X
-  138/1312                      http    cf=-      dl=-      X
-  139/1312                      http    cf=-      dl=-      X
-  140/1312                      http    cf=-      dl=-      X
-  141/1312                      http    cf=-      dl=-      X
-  142/1312                      http    cf=-      dl=-      X
-  143/1312                      http    cf=-      dl=-      X
-  144/1312                      http    cf=-      dl=-      X
-  145/1312                      http    cf=-      dl=-      X
-  146/1312                      http    cf=-      dl=-      X
-  147/1312                      http    cf=-      dl=-      X
-  148/1312                      http    cf=-      dl=-      X
-  149/1312                      http    cf=-      dl=-      X
-  150/1312                      http    cf=-      dl=-      X
-  151/1312                      http    cf=-      dl=-      X
-  152/1312                      http    cf=-      dl=-      X
-  153/1312                      http    cf=-      dl=-      X
-  154/1312                      http    cf=-      dl=-      X
-  155/1312                      http    cf=-      dl=-      X
-  156/1312                      http    cf=-      dl=-      X
-  157/1312                      http    cf=-      dl=-      X
-  158/1312                      http    cf=-      dl=-      X
-  159/1312                      http    cf=-      dl=-      X
-  160/1312                      http    cf=-      dl=-      X
-  161/1312                      http    cf=-      dl=-      X
-  162/1312                      http    cf=-      dl=-      X
-  163/1312                      http    cf=-      dl=-      X
-  164/1312                      http    cf=-      dl=-      X
-  165/1312                      http    cf=-      dl=-      X
-  166/1312                      http    cf=-      dl=-      X
-  167/1312                      http    cf=-      dl=-      X
-  168/1312                      http    cf=-      dl=-      X
-  169/1312                      http    cf=-      dl=-      X
-  170/1312                      http    cf=-      dl=-      X
-  171/1312                      http    cf=-      dl=-      X
-  172/1312                      http    cf=-      dl=-      X
-  173/1312                      http    cf=-      dl=-      X
-  174/1312                      http    cf=-      dl=-      X
-  175/1312                      http    cf=-      dl=-      X
-  176/1312                      http    cf=-      dl=-      X
-  177/1312                      http    cf=-      dl=-      X
-  178/1312                      http    cf=-      dl=-      X
-  179/1312                      http    cf=-      dl=-      X
-  180/1312                      http    cf=-      dl=-      X
-  181/1312                      http    cf=-      dl=-      X
-  182/1312                      http    cf=-      dl=-      X
-  183/1312                      http    cf=-      dl=-      X
-  184/1312                      http    cf=-      dl=-      X
-  185/1312                      http    cf=-      dl=-      X
-  186/1312                      http    cf=1064   dl=20     OK
-  187/1312                      http    cf=5000   dl=-      X
-  188/1312                      http    cf=-      dl=-      X
-  189/1312                      http    cf=2797   dl=22     OK
-  190/1312                      http    cf=2314   dl=9      OK
-  191/1312                      http    cf=-      dl=-      X
-  192/1312                      http    cf=-      dl=-      X
-  193/1312                      http    cf=-      dl=-      X
-  194/1312                      http    cf=-      dl=-      X
-  195/1312                      http    cf=-      dl=-      X
-  196/1312                      http    cf=-      dl=-      X
-  197/1312                      http    cf=-      dl=-      X
-  198/1312                      http    cf=-      dl=-      X
-  199/1312                      http    cf=-      dl=-      X
-  200/1312                      http    cf=-      dl=-      X
-  201/1312                      http    cf=-      dl=-      X
-  202/1312                      http    cf=-      dl=-      X
-  203/1312                      http    cf=-      dl=-      X
-  204/1312                      http    cf=-      dl=-      X
-  205/1312                      http    cf=5000   dl=-      X
-  206/1312                      http    cf=-      dl=-      X
-  207/1312                      http    cf=-      dl=-      X
-  208/1312                      http    cf=-      dl=-      X
-  209/1312                      http    cf=-      dl=-      X
-  210/1312                      http    cf=-      dl=-      X
-  211/1312                      http    cf=-      dl=-      X
-  212/1312                      http    cf=-      dl=-      X
-  213/1312                      http    cf=-      dl=-      X
-  214/1312                      http    cf=-      dl=-      X
-  215/1312                      http    cf=-      dl=-      X
-  216/1312                      http    cf=-      dl=-      X
-  217/1312                      http    cf=-      dl=-      X
-  218/1312                      http    cf=-      dl=-      X
-  219/1312                      http    cf=-      dl=-      X
-  220/1312                      http    cf=-      dl=-      X
-  221/1312                      http    cf=-      dl=-      X
-  222/1312                      http    cf=-      dl=-      X
-  223/1312                      http    cf=-      dl=-      X
-  224/1312                      http    cf=-      dl=-      X
-  225/1312                      http    cf=-      dl=-      X
-  226/1312                      http    cf=-      dl=-      X
-  227/1312                      http    cf=-      dl=-      X
-  228/1312                      http    cf=-      dl=-      X
-  229/1312                      http    cf=-      dl=-      X
-  230/1312                      http    cf=-      dl=-      X
-  231/1312                      http    cf=-      dl=-      X
-  232/1312                      http    cf=-      dl=-      X
-  233/1312                      http    cf=-      dl=-      X
-  234/1312                      http    cf=-      dl=-      X
-  235/1312                      http    cf=-      dl=-      X
-  236/1312                      http    cf=-      dl=-      X
-  237/1312                      http    cf=-      dl=-      X
-  238/1312                      http    cf=-      dl=-      X
-  239/1312                      http    cf=-      dl=-      X
-  240/1312                      http    cf=-      dl=-      X
-  241/1312                      http    cf=-      dl=-      X
-  242/1312                      http    cf=-      dl=-      X
-  243/1312                      http    cf=5000   dl=16     OK
-  244/1312                      http    cf=5000   dl=-      X
-  245/1312                      http    cf=2780   dl=61     OK
-  246/1312                      http    cf=-      dl=-      X
-  247/1312                      http    cf=-      dl=-      X
-  248/1312                      http    cf=-      dl=-      X
-  249/1312                      http    cf=5001   dl=20     OK
-  250/1312                      http    cf=-      dl=-      X
-  251/1312                      http    cf=-      dl=-      X
-  252/1312                      http    cf=-      dl=-      X
-  253/1312                      http    cf=-      dl=-      X
-  254/1312                      http    cf=-      dl=-      X
-  255/1312                      http    cf=-      dl=-      X
-  256/1312                      http    cf=-      dl=-      X
-  257/1312                      http    cf=-      dl=-      X
-  258/1312                      http    cf=-      dl=-      X
-  259/1312                      http    cf=-      dl=-      X
-  260/1312                      http    cf=-      dl=-      X
-  261/1312                      http    cf=-      dl=-      X
-  262/1312                      http    cf=-      dl=-      X
-  263/1312                      http    cf=-      dl=-      X
-  264/1312                      http    cf=-      dl=-      X
-  265/1312                      http    cf=-      dl=-      X
-  266/1312                      http    cf=-      dl=-      X
-  267/1312                      http    cf=-      dl=-      X
-  268/1312                      http    cf=-      dl=-      X
-  269/1312                      http    cf=-      dl=-      X
-  270/1312                      http    cf=-      dl=-      X
-  271/1312                      http    cf=-      dl=-      X
-  272/1312                      http    cf=-      dl=-      X
-  273/1312                      http    cf=-      dl=-      X
-  274/1312                      http    cf=-      dl=-      X
-  275/1312                      http    cf=-      dl=-      X
-  276/1312                      http    cf=-      dl=-      X
-  277/1312                      http    cf=-      dl=-      X
-  278/1312                      http    cf=-      dl=-      X
-  279/1312                      http    cf=-      dl=-      X
-  280/1312                      http    cf=-      dl=-      X
-  281/1312                      http    cf=-      dl=-      X
-  282/1312                      http    cf=-      dl=-      X
-  283/1312                      http    cf=-      dl=-      X
-  284/1312                      http    cf=-      dl=-      X
-  285/1312                      http    cf=-      dl=-      X
-  286/1312                      http    cf=-      dl=-      X
-  287/1312                      http    cf=-      dl=-      X
-  288/1312                      http    cf=-      dl=-      X
-  289/1312                      http    cf=-      dl=-      X
-  290/1312                      http    cf=-      dl=-      X
-  291/1312                      http    cf=-      dl=-      X
-  292/1312                      http    cf=-      dl=-      X
-  293/1312                      http    cf=-      dl=-      X
-  294/1312                      http    cf=-      dl=-      X
-  295/1312                      http    cf=-      dl=-      X
-  296/1312                      http    cf=-      dl=-      X
-  297/1312                      http    cf=-      dl=-      X
-  298/1312                      http    cf=-      dl=-      X
-  299/1312                      http    cf=-      dl=-      X
-  300/1312                      http    cf=-      dl=-      X
-  301/1312                      http    cf=-      dl=-      X
-  302/1312                      http    cf=-      dl=-      X
-  303/1312                      http    cf=-      dl=-      X
-  304/1312                      http    cf=-      dl=-      X
-  305/1312                      http    cf=-      dl=-      X
-  306/1312                      http    cf=-      dl=-      X
-  307/1312                      http    cf=-      dl=-      X
-  308/1312                      http    cf=-      dl=-      X
-  309/1312                      http    cf=-      dl=-      X
-  310/1312                      http    cf=-      dl=-      X
-  311/1312                      http    cf=-      dl=-      X
-  312/1312                      http    cf=-      dl=-      X
-  313/1312                      http    cf=-      dl=-      X
-  314/1312                      http    cf=-      dl=-      X
-  315/1312                      http    cf=-      dl=-      X
-  316/1312                      http    cf=-      dl=-      X
-  317/1312                      http    cf=-      dl=-      X
-  318/1312                      http    cf=-      dl=-      X
-  319/1312                      http    cf=-      dl=-      X
-  320/1312                      http    cf=-      dl=-      X
-  321/1312                      http    cf=-      dl=-      X
-  322/1312                      http    cf=-      dl=-      X
-  323/1312                      http    cf=-      dl=-      X
-  324/1312                      http    cf=-      dl=-      X
-  325/1312                      http    cf=-      dl=-      X
-  326/1312                      http    cf=-      dl=-      X
-  327/1312                      http    cf=-      dl=-      X
-  328/1312                      http    cf=-      dl=-      X
-  329/1312                      http    cf=-      dl=-      X
-  330/1312                      http    cf=-      dl=-      X
-  331/1312                      http    cf=-      dl=-      X
-  332/1312                      http    cf=-      dl=-      X
-  333/1312                      http    cf=-      dl=-      X
-  334/1312                      http    cf=-      dl=-      X
-  335/1312                      http    cf=-      dl=-      X
-  336/1312                      http    cf=-      dl=-      X
-  337/1312                      http    cf=-      dl=-      X
-  338/1312                      http    cf=-      dl=-      X
-  339/1312                      http    cf=-      dl=-      X
-  340/1312                      http    cf=-      dl=-      X
-  341/1312                      http    cf=-      dl=-      X
-  342/1312                      http    cf=-      dl=-      X
-  343/1312                      http    cf=-      dl=-      X
-  344/1312                      http    cf=-      dl=-      X
-  345/1312                      http    cf=-      dl=-      X
-  346/1312                      http    cf=-      dl=-      X
-  347/1312                      http    cf=-      dl=-      X
-  348/1312                      http    cf=-      dl=-      X
-  349/1312                      http    cf=-      dl=-      X
-  350/1312                      http    cf=-      dl=-      X
-  351/1312                      http    cf=-      dl=-      X
-  352/1312                      http    cf=-      dl=-      X
-  353/1312                      http    cf=104    dl=9      OK
-  354/1312                      http    cf=5001   dl=-      X
-  355/1312                      http    cf=-      dl=-      X
-  356/1312                      http    cf=-      dl=-      X
-  357/1312                      http    cf=-      dl=-      X
-  358/1312                      http    cf=-      dl=-      X
-  359/1312                      http    cf=-      dl=-      X
-  360/1312                      http    cf=-      dl=-      X
-  361/1312                      http    cf=-      dl=-      X
-  362/1312                      http    cf=-      dl=-      X
-  363/1312                      http    cf=-      dl=-      X
-  364/1312                      http    cf=-      dl=-      X
-  365/1312                      http    cf=-      dl=-      X
-  366/1312                      http    cf=-      dl=-      X
-  367/1312                      http    cf=-      dl=-      X
-  368/1312                      http    cf=-      dl=-      X
-  369/1312                      http    cf=-      dl=-      X
-  370/1312                      http    cf=-      dl=-      X
-  371/1312                      http    cf=-      dl=-      X
-  372/1312                      http    cf=-      dl=-      X
-  373/1312                      http    cf=-      dl=-      X
-  374/1312                      http    cf=5000   dl=14     OK
-  375/1312                      http    cf=-      dl=-      X
-  376/1312                      http    cf=-      dl=-      X
-  377/1312                      http    cf=-      dl=-      X
-  378/1312                      http    cf=-      dl=-      X
-  379/1312                      http    cf=-      dl=-      X
-  380/1312                      http    cf=-      dl=-      X
-  381/1312                      http    cf=-      dl=-      X
-  382/1312                      http    cf=-      dl=-      X
-  383/1312                      http    cf=-      dl=-      X
-  384/1312                      http    cf=-      dl=-      X
-  385/1312                      http    cf=-      dl=-      X
-  386/1312                      http    cf=-      dl=-      X
-  387/1312                      http    cf=-      dl=-      X
-  388/1312                      http    cf=-      dl=-      X
-  389/1312                      http    cf=-      dl=-      X
-  390/1312                      http    cf=-      dl=-      X
-  391/1312                      http    cf=-      dl=-      X
-  392/1312                      http    cf=-      dl=-      X
-  393/1312                      http    cf=-      dl=-      X
-  394/1312                      http    cf=-      dl=-      X
-  395/1312                      http    cf=-      dl=-      X
-  396/1312                      http    cf=-      dl=-      X
-  397/1312                      http    cf=-      dl=-      X
-  398/1312                      http    cf=-      dl=-      X
-  399/1312                      http    cf=-      dl=-      X
-  400/1312                      http    cf=-      dl=-      X
-  401/1312                      http    cf=-      dl=-      X
-  402/1312                      http    cf=-      dl=-      X
-  403/1312                      http    cf=-      dl=-      X
-  404/1312                      http    cf=-      dl=-      X
-  405/1312                      http    cf=-      dl=-      X
-  406/1312                      http    cf=-      dl=-      X
-  407/1312                      http    cf=-      dl=-      X
-  408/1312                      http    cf=-      dl=-      X
-  409/1312                      http    cf=-      dl=-      X
-  410/1312                      http    cf=-      dl=-      X
-  411/1312                      http    cf=-      dl=-      X
-  412/1312                      http    cf=-      dl=-      X
-  413/1312                      http    cf=-      dl=-      X
-  414/1312                      http    cf=-      dl=-      X
-  415/1312                      http    cf=-      dl=-      X
-  416/1312                      http    cf=-      dl=-      X
-  417/1312                      http    cf=-      dl=-      X
-  418/1312                      http    cf=-      dl=-      X
-  419/1312                      http    cf=-      dl=-      X
-  420/1312                      http    cf=-      dl=-      X
-  421/1312                      http    cf=-      dl=-      X
-  422/1312                      http    cf=-      dl=-      X
-  423/1312                      http    cf=-      dl=-      X
-  424/1312                      http    cf=-      dl=-      X
-  425/1312                      http    cf=-      dl=-      X
-  426/1312                      http    cf=-      dl=-      X
-  427/1312                      http    cf=-      dl=-      X
-  428/1312                      http    cf=-      dl=-      X
-  429/1312                      http    cf=-      dl=-      X
-  430/1312                      http    cf=-      dl=-      X
-  431/1312                      http    cf=-      dl=-      X
-  432/1312                      http    cf=-      dl=-      X
-  433/1312                      http    cf=-      dl=-      X
-  434/1312                      http    cf=-      dl=-      X
-  435/1312                      http    cf=-      dl=-      X
-  436/1312                      http    cf=-      dl=-      X
-  437/1312                      http    cf=-      dl=-      X
-  438/1312                      http    cf=-      dl=-      X
-  439/1312                      http    cf=-      dl=-      X
-  440/1312                      http    cf=-      dl=-      X
-  441/1312                      http    cf=-      dl=-      X
-  442/1312                      http    cf=-      dl=-      X
-  443/1312                      http    cf=-      dl=-      X
-  444/1312                      http    cf=-      dl=-      X
-  445/1312                      http    cf=-      dl=-      X
-  446/1312                      http    cf=-      dl=-      X
-  447/1312                      http    cf=-      dl=-      X
-  448/1312                      http    cf=-      dl=-      X
-  449/1312                      http    cf=-      dl=-      X
-  450/1312                      http    cf=-      dl=-      X
-  451/1312                      http    cf=-      dl=-      X
-  452/1312                      http    cf=-      dl=-      X
-  453/1312                      http    cf=-      dl=-      X
-  454/1312                      http    cf=-      dl=-      X
-  455/1312                      http    cf=-      dl=-      X
-  456/1312                      http    cf=-      dl=-      X
-  457/1312                      http    cf=-      dl=-      X
-  458/1312                      http    cf=-      dl=-      X
-  459/1312                      http    cf=-      dl=-      X
-  460/1312                      http    cf=-      dl=-      X
-  461/1312                      http    cf=-      dl=-      X
-  462/1312                      http    cf=-      dl=-      X
-  463/1312                      http    cf=-      dl=-      X
-  464/1312                      http    cf=-      dl=-      X
-  465/1312                      http    cf=-      dl=-      X
-  466/1312                      http    cf=-      dl=-      X
-  467/1312                      http    cf=5001   dl=16     OK
-  468/1312                      http    cf=-      dl=-      X
-  469/1312                      http    cf=-      dl=-      X
-  470/1312                      http    cf=-      dl=-      X
-  471/1312                      http    cf=-      dl=-      X
-  472/1312                      http    cf=-      dl=-      X
-  473/1312                      http    cf=-      dl=-      X
-  474/1312                      http    cf=-      dl=-      X
-  475/1312                      http    cf=-      dl=-      X
-  476/1312                      http    cf=-      dl=-      X
-  477/1312                      http    cf=-      dl=-      X
-  478/1312                      http    cf=-      dl=-      X
-  479/1312                      http    cf=-      dl=-      X
-  480/1312                      http    cf=6018   dl=5      OK
-  481/1312                      http    cf=-      dl=-      X
-  482/1312                      http    cf=-      dl=-      X
-  483/1312                      http    cf=-      dl=-      X
-  484/1312                      http    cf=-      dl=-      X
-  485/1312                      http    cf=-      dl=-      X
-  486/1312                      http    cf=-      dl=-      X
-  487/1312                      http    cf=5000   dl=19     OK
-  488/1312                      http    cf=-      dl=-      X
-  489/1312                      http    cf=-      dl=-      X
-  490/1312                      http    cf=-      dl=-      X
-  491/1312                      http    cf=-      dl=-      X
-  492/1312                      http    cf=-      dl=-      X
-  493/1312                      http    cf=-      dl=-      X
-  494/1312                      http    cf=-      dl=-      X
-  495/1312                      http    cf=-      dl=-      X
-  496/1312                      http    cf=-      dl=-      X
-  497/1312                      http    cf=-      dl=-      X
-  498/1312                      http    cf=-      dl=-      X
-  499/1312                      http    cf=-      dl=-      X
-  500/1312                      http    cf=-      dl=-      X
-  501/1312                      http    cf=-      dl=-      X
-  502/1312                      http    cf=-      dl=-      X
-  503/1312                      http    cf=-      dl=-      X
-  504/1312                      http    cf=-      dl=-      X
-  505/1312                      http    cf=-      dl=-      X
-  506/1312                      http    cf=-      dl=-      X
-  507/1312                      http    cf=-      dl=-      X
-  508/1312                      http    cf=-      dl=-      X
-  509/1312                      http    cf=-      dl=-      X
-  510/1312                      http    cf=-      dl=-      X
-  511/1312                      http    cf=-      dl=-      X
-  512/1312                      http    cf=-      dl=-      X
-  513/1312                      http    cf=-      dl=-      X
-  514/1312                      http    cf=-      dl=-      X
-  515/1312                      http    cf=-      dl=-      X
-  516/1312                      http    cf=-      dl=-      X
-  517/1312                      http    cf=-      dl=-      X
-  518/1312                      http    cf=-      dl=-      X
-  519/1312                      http    cf=5000   dl=16     OK
-  520/1312                      http    cf=-      dl=-      X
-  521/1312                      http    cf=-      dl=-      X
-  522/1312                      http    cf=-      dl=-      X
-  523/1312                      http    cf=-      dl=-      X
-  524/1312                      http    cf=-      dl=-      X
-  525/1312                      http    cf=-      dl=-      X
-  526/1312                      http    cf=-      dl=-      X
-  527/1312                      http    cf=-      dl=-      X
-  528/1312                      http    cf=-      dl=-      X
-  529/1312                      http    cf=-      dl=-      X
-  530/1312                      http    cf=-      dl=-      X
-  531/1312                      http    cf=-      dl=-      X
-  532/1312                      http    cf=-      dl=-      X
-  533/1312                      http    cf=-      dl=-      X
-  534/1312                      http    cf=-      dl=-      X
-  535/1312                      http    cf=-      dl=-      X
-  536/1312                      http    cf=-      dl=-      X
-  537/1312                      http    cf=-      dl=-      X
-  538/1312                      http    cf=-      dl=-      X
-  539/1312                      http    cf=-      dl=-      X
-  540/1312                      http    cf=-      dl=-      X
-  541/1312                      http    cf=5000   dl=17     OK
-  542/1312                      http    cf=-      dl=-      X
-  543/1312                      http    cf=-      dl=-      X
-  544/1312                      http    cf=-      dl=-      X
-  545/1312                      http    cf=1903   dl=18     OK
-  546/1312                      http    cf=4357   dl=-      X
-  547/1312                      http    cf=-      dl=-      X
-  548/1312                      http    cf=-      dl=-      X
-  549/1312                      http    cf=-      dl=-      X
-  550/1312                      http    cf=-      dl=-      X
-  551/1312                      http    cf=-      dl=-      X
-  552/1312                      http    cf=-      dl=-      X
-  553/1312                      http    cf=1943   dl=-      X
-  554/1312                      http    cf=-      dl=-      X
-  555/1312                      http    cf=-      dl=-      X
-  556/1312                      http    cf=-      dl=-      X
-  557/1312                      http    cf=-      dl=-      X
-  558/1312                      http    cf=5001   dl=-      X
-  559/1312                      http    cf=-      dl=-      X
-  560/1312                      http    cf=-      dl=-      X
-  561/1312                      http    cf=-      dl=-      X
-  562/1312                      http    cf=-      dl=-      X
-  563/1312                      http    cf=-      dl=-      X
-  564/1312                      http    cf=-      dl=-      X
-  565/1312                      http    cf=-      dl=-      X
-  566/1312                      http    cf=-      dl=-      X
-  567/1312                      http    cf=-      dl=-      X
-  568/1312                      http    cf=5000   dl=-      X
-  569/1312                      http    cf=-      dl=-      X
-  570/1312                      http    cf=-      dl=-      X
-  571/1312                      http    cf=-      dl=-      X
-  572/1312                      http    cf=-      dl=-      X
-  573/1312                      http    cf=-      dl=-      X
-  574/1312                      http    cf=-      dl=-      X
-  575/1312                      http    cf=-      dl=-      X
-  576/1312                      http    cf=-      dl=-      X
-  577/1312                      http    cf=-      dl=-      X
-  578/1312                      http    cf=-      dl=-      X
-  579/1312                      http    cf=-      dl=-      X
-  580/1312                      http    cf=-      dl=-      X
-  581/1312                      http    cf=-      dl=-      X
-  582/1312                      http    cf=-      dl=-      X
-  583/1312                      http    cf=-      dl=-      X
-  584/1312                      http    cf=-      dl=-      X
-  585/1312                      http    cf=-      dl=-      X
-  586/1312                      http    cf=-      dl=-      X
-  587/1312                      http    cf=-      dl=-      X
-  588/1312                      http    cf=-      dl=-      X
-  589/1312                      http    cf=-      dl=-      X
-  590/1312                      http    cf=-      dl=-      X
-  591/1312                      http    cf=-      dl=-      X
-  592/1312                      http    cf=-      dl=-      X
-  593/1312                      http    cf=-      dl=-      X
-  594/1312                      http    cf=-      dl=-      X
-  595/1312                      http    cf=-      dl=-      X
-  596/1312                      http    cf=-      dl=-      X
-  597/1312                      http    cf=-      dl=-      X
-  598/1312                      http    cf=-      dl=-      X
-  599/1312                      http    cf=1675   dl=17     OK
-  600/1312                      http    cf=-      dl=-      X
-  601/1312                      http    cf=1488   dl=22     OK
-  602/1312                      http    cf=-      dl=-      X
-  603/1312                      http    cf=2296   dl=84     OK
-  604/1312                      http    cf=-      dl=-      X
-  605/1312                      http    cf=-      dl=-      X
-  606/1312                      http    cf=-      dl=-      X
-  607/1312                      http    cf=-      dl=-      X
-  608/1312                      http    cf=-      dl=-      X
-  609/1312                      http    cf=-      dl=-      X
-  610/1312                      http    cf=-      dl=-      X
-  611/1312                      http    cf=-      dl=-      X
-  612/1312                      http    cf=-      dl=-      X
-  613/1312                      http    cf=-      dl=-      X
-  614/1312                      http    cf=-      dl=-      X
-  615/1312                      http    cf=-      dl=-      X
-  616/1312                      http    cf=-      dl=-      X
-  617/1312                      http    cf=-      dl=-      X
-  618/1312                      http    cf=-      dl=-      X
-  619/1312                      http    cf=-      dl=-      X
-  620/1312                      http    cf=-      dl=-      X
-  621/1312                      http    cf=-      dl=-      X
-  622/1312                      http    cf=-      dl=-      X
-  623/1312                      http    cf=-      dl=-      X
-  624/1312                      http    cf=-      dl=-      X
-  625/1312                      http    cf=-      dl=-      X
-  626/1312                      http    cf=-      dl=-      X
-  627/1312                      http    cf=-      dl=-      X
-  628/1312                      http    cf=-      dl=-      X
-  629/1312                      http    cf=-      dl=-      X
-  630/1312                      http    cf=-      dl=-      X
-  631/1312                      http    cf=-      dl=-      X
-  632/1312                      http    cf=-      dl=-      X
-  633/1312                      http    cf=-      dl=-      X
-  634/1312                      http    cf=-      dl=-      X
-  635/1312                      http    cf=-      dl=-      X
-  636/1312                      http    cf=-      dl=-      X
-  637/1312                      http    cf=-      dl=-      X
-  638/1312                      http    cf=-      dl=-      X
-  639/1312                      http    cf=-      dl=-      X
-  640/1312                      http    cf=-      dl=-      X
-  641/1312                      http    cf=-      dl=-      X
-  642/1312                      http    cf=-      dl=-      X
-  643/1312                      http    cf=-      dl=-      X
-  644/1312                      http    cf=-      dl=-      X
-  645/1312                      http    cf=-      dl=-      X
-  646/1312                      http    cf=-      dl=-      X
-  647/1312                      http    cf=-      dl=-      X
-  648/1312                      http    cf=-      dl=-      X
-  649/1312                      http    cf=-      dl=-      X
-  650/1312                      http    cf=-      dl=-      X
-  651/1312                      http    cf=-      dl=-      X
-  652/1312                      http    cf=-      dl=-      X
-  653/1312                      http    cf=-      dl=-      X
-  654/1312                      http    cf=3362   dl=25     OK
-  655/1312                      http    cf=-      dl=-      X
-  656/1312                      http    cf=-      dl=-      X
-  657/1312                      http    cf=-      dl=-      X
-  658/1312                      http    cf=-      dl=-      X
-  659/1312                      http    cf=-      dl=-      X
-  660/1312                      http    cf=-      dl=-      X
-  661/1312                      http    cf=-      dl=-      X
-  662/1312                      http    cf=-      dl=-      X
-  663/1312                      http    cf=-      dl=-      X
-  664/1312                      http    cf=-      dl=-      X
-  665/1312                      http    cf=-      dl=-      X
-  666/1312                      http    cf=-      dl=-      X
-  667/1312                      http    cf=-      dl=-      X
-  668/1312                      http    cf=-      dl=-      X
-  669/1312                      http    cf=-      dl=-      X
-  670/1312                      http    cf=-      dl=-      X
-  671/1312                      http    cf=-      dl=-      X
-  672/1312                      http    cf=2978   dl=19     OK
-  673/1312                      http    cf=-      dl=-      X
-  674/1312                      http    cf=-      dl=-      X
-  675/1312                      http    cf=-      dl=-      X
-  676/1312                      http    cf=-      dl=-      X
-  677/1312                      http    cf=-      dl=-      X
-  678/1312                      http    cf=-      dl=-      X
-  679/1312                      http    cf=-      dl=-      X
-  680/1312                      http    cf=-      dl=-      X
-  681/1312                      http    cf=-      dl=-      X
-  682/1312                      http    cf=-      dl=-      X
-  683/1312                      http    cf=-      dl=-      X
-  684/1312                      http    cf=-      dl=-      X
-  685/1312                      http    cf=-      dl=-      X
-  686/1312                      http    cf=-      dl=-      X
-  687/1312                      http    cf=-      dl=-      X
-  688/1312                      http    cf=-      dl=-      X
-  689/1312                      http    cf=2546   dl=13     OK
-  690/1312                      http    cf=-      dl=-      X
-  691/1312                      http    cf=-      dl=-      X
-  692/1312                      http    cf=-      dl=-      X
-  693/1312                      http    cf=-      dl=-      X
-  694/1312                      http    cf=-      dl=-      X
-  695/1312                      http    cf=-      dl=-      X
-  696/1312                      http    cf=-      dl=-      X
-  697/1312                      http    cf=5000   dl=16     OK
-  698/1312                      http    cf=-      dl=-      X
-  699/1312                      http    cf=-      dl=-      X
-  700/1312                      http    cf=-      dl=-      X
-  701/1312                      http    cf=-      dl=-      X
-  702/1312                      http    cf=-      dl=-      X
-  703/1312                      http    cf=-      dl=-      X
-  704/1312                      http    cf=-      dl=-      X
-  705/1312                      http    cf=-      dl=-      X
-  706/1312                      http    cf=-      dl=-      X
-  707/1312                      http    cf=-      dl=-      X
-  708/1312                      http    cf=-      dl=-      X
-  709/1312                      http    cf=-      dl=-      X
-  710/1312                      http    cf=-      dl=-      X
-  711/1312                      http    cf=-      dl=-      X
-  712/1312                      http    cf=-      dl=-      X
-  713/1312                      http    cf=-      dl=-      X
-  714/1312                      http    cf=-      dl=-      X
-  715/1312                      http    cf=-      dl=-      X
-  716/1312                      http    cf=-      dl=-      X
-  717/1312                      http    cf=-      dl=-      X
-  718/1312                      http    cf=-      dl=-      X
-  719/1312                      http    cf=-      dl=-      X
-  720/1312                      http    cf=-      dl=-      X
-  721/1312                      http    cf=-      dl=-      X
-  722/1312                      http    cf=-      dl=-      X
-  723/1312                      http    cf=-      dl=-      X
-  724/1312                      http    cf=-      dl=-      X
-  725/1312                      http    cf=-      dl=-      X
-  726/1312                      http    cf=-      dl=-      X
-  727/1312                      http    cf=-      dl=-      X
-  728/1312                      http    cf=-      dl=-      X
-  729/1312                      http    cf=-      dl=-      X
-  730/1312                      http    cf=-      dl=-      X
-  731/1312                      http    cf=-      dl=-      X
-  732/1312                      http    cf=-      dl=-      X
-  733/1312                      http    cf=-      dl=-      X
-  734/1312                      http    cf=-      dl=-      X
-  735/1312                      http    cf=-      dl=-      X
-  736/1312                      http    cf=-      dl=-      X
-  737/1312                      http    cf=-      dl=-      X
-  738/1312                      http    cf=-      dl=-      X
-  739/1312                      http    cf=-      dl=-      X
-  740/1312                      http    cf=2233   dl=22     OK
-  741/1312                      http    cf=-      dl=-      X
-  742/1312                      http    cf=-      dl=-      X
-  743/1312                      http    cf=-      dl=-      X
-  744/1312                      http    cf=-      dl=-      X
-  745/1312                      http    cf=-      dl=-      X
-  746/1312                      http    cf=-      dl=-      X
-  747/1312                      http    cf=-      dl=-      X
-  748/1312                      http    cf=-      dl=-      X
-  749/1312                      http    cf=-      dl=-      X
-  750/1312                      http    cf=-      dl=-      X
-  751/1312                      http    cf=-      dl=-      X
-  752/1312                      http    cf=-      dl=-      X
-  753/1312                      http    cf=-      dl=-      X
-  754/1312                      http    cf=-      dl=-      X
-  755/1312                      http    cf=-      dl=-      X
-  756/1312                      http    cf=-      dl=-      X
-  757/1312                      http    cf=-      dl=-      X
-  758/1312                      http    cf=-      dl=-      X
-  759/1312                      http    cf=-      dl=-      X
-  760/1312                      http    cf=-      dl=-      X
-  761/1312                      http    cf=-      dl=-      X
-  762/1312                      http    cf=-      dl=-      X
-  763/1312                      http    cf=-      dl=-      X
-  764/1312                      http    cf=-      dl=-      X
-  765/1312                      http    cf=-      dl=-      X
-  766/1312                      http    cf=-      dl=-      X
-  767/1312                      http    cf=-      dl=-      X
-  768/1312                      http    cf=-      dl=-      X
-  769/1312                      http    cf=-      dl=-      X
-  770/1312                      http    cf=-      dl=-      X
-  771/1312                      http    cf=-      dl=-      X
-  772/1312                      http    cf=-      dl=-      X
-  773/1312                      http    cf=-      dl=-      X
-  774/1312                      http    cf=-      dl=-      X
-  775/1312                      http    cf=-      dl=-      X
-  776/1312                      http    cf=-      dl=-      X
-  777/1312                      http    cf=-      dl=-      X
-  778/1312                      http    cf=-      dl=-      X
-  779/1312                      http    cf=-      dl=-      X
-  780/1312                      http    cf=-      dl=-      X
-  781/1312                      http    cf=-      dl=-      X
-  782/1312                      http    cf=-      dl=-      X
-  783/1312                      http    cf=-      dl=-      X
-  784/1312                      http    cf=-      dl=-      X
-  785/1312                      http    cf=-      dl=-      X
-  786/1312                      http    cf=-      dl=-      X
-  787/1312                      http    cf=-      dl=-      X
-  788/1312                      http    cf=-      dl=-      X
-  789/1312                      http    cf=-      dl=-      X
-  790/1312                      http    cf=-      dl=-      X
-  791/1312                      http    cf=-      dl=-      X
-  792/1312                      http    cf=-      dl=-      X
-  793/1312                      http    cf=-      dl=-      X
-  794/1312                      http    cf=-      dl=-      X
-  795/1312                      http    cf=5000   dl=26     OK
-  796/1312                      http    cf=-      dl=-      X
-  797/1312                      http    cf=-      dl=-      X
-  798/1312                      http    cf=-      dl=-      X
-  799/1312                      http    cf=-      dl=-      X
-  800/1312                      http    cf=-      dl=-      X
-  801/1312                      http    cf=-      dl=-      X
-  802/1312                      http    cf=-      dl=-      X
-  803/1312                      http    cf=-      dl=-      X
-  804/1312                      http    cf=-      dl=-      X
-  805/1312                      http    cf=-      dl=-      X
-  806/1312                      http    cf=-      dl=-      X
-  807/1312                      http    cf=-      dl=-      X
-  808/1312                      http    cf=-      dl=-      X
-  809/1312                      http    cf=-      dl=-      X
-  810/1312                      http    cf=-      dl=-      X
-  811/1312                      http    cf=-      dl=-      X
-  812/1312                      http    cf=-      dl=-      X
-  813/1312                      http    cf=-      dl=-      X
-  814/1312                      http    cf=-      dl=-      X
-  815/1312                      http    cf=-      dl=-      X
-  816/1312                      http    cf=-      dl=-      X
-  817/1312                      http    cf=-      dl=-      X
-  818/1312                      http    cf=-      dl=-      X
-  819/1312                      http    cf=-      dl=-      X
-  820/1312                      http    cf=-      dl=-      X
-  821/1312                      http    cf=-      dl=-      X
-  822/1312                      http    cf=-      dl=-      X
-  823/1312                      http    cf=-      dl=-      X
-  824/1312                      http    cf=-      dl=-      X
-  825/1312                      http    cf=-      dl=-      X
-  826/1312                      http    cf=-      dl=-      X
-  827/1312                      http    cf=-      dl=-      X
-  828/1312                      http    cf=-      dl=-      X
-  829/1312                      http    cf=-      dl=-      X
-  830/1312                      http    cf=-      dl=-      X
-  831/1312                      http    cf=-      dl=-      X
-  832/1312                      http    cf=5000   dl=-      X
-  833/1312                      http    cf=-      dl=-      X
-  834/1312                      http    cf=-      dl=-      X
-  835/1312                      http    cf=-      dl=-      X
-  836/1312                      http    cf=-      dl=-      X
-  837/1312                      http    cf=-      dl=-      X
-  838/1312                      http    cf=-      dl=-      X
-  839/1312                      http    cf=-      dl=-      X
-  840/1312                      http    cf=-      dl=-      X
-  841/1312                      http    cf=-      dl=-      X
-  842/1312                      http    cf=-      dl=-      X
-  843/1312                      http    cf=-      dl=-      X
-  844/1312                      http    cf=-      dl=-      X
-  845/1312                      http    cf=-      dl=-      X
-  846/1312                      http    cf=-      dl=-      X
-  847/1312                      http    cf=-      dl=-      X
-  848/1312                      http    cf=-      dl=-      X
-  849/1312                      http    cf=-      dl=-      X
-  850/1312                      http    cf=-      dl=-      X
-  851/1312                      http    cf=-      dl=-      X
-  852/1312                      http    cf=-      dl=-      X
-  853/1312                      http    cf=-      dl=-      X
-  854/1312                      http    cf=-      dl=-      X
-  855/1312                      http    cf=-      dl=-      X
-  856/1312                      http    cf=-      dl=-      X
-  857/1312                      http    cf=-      dl=-      X
-  858/1312                      http    cf=-      dl=-      X
-  859/1312                      http    cf=-      dl=-      X
-  860/1312                      http    cf=-      dl=-      X
-  861/1312                      http    cf=-      dl=-      X
-  862/1312                      http    cf=-      dl=-      X
-  863/1312                      http    cf=-      dl=-      X
-  864/1312                      http    cf=-      dl=-      X
-  865/1312                      http    cf=-      dl=-      X
-  866/1312                      http    cf=-      dl=-      X
-  867/1312                      http    cf=-      dl=-      X
-  868/1312                      http    cf=-      dl=-      X
-  869/1312                      http    cf=-      dl=-      X
-  870/1312                      http    cf=-      dl=-      X
-  871/1312                      http    cf=-      dl=-      X
-  872/1312                      http    cf=-      dl=-      X
-  873/1312                      http    cf=-      dl=-      X
-  874/1312                      http    cf=-      dl=-      X
-  875/1312                      http    cf=-      dl=-      X
-  876/1312                      http    cf=-      dl=-      X
-  877/1312                      http    cf=-      dl=-      X
-  878/1312                      http    cf=-      dl=-      X
-  879/1312                      http    cf=-      dl=-      X
-  880/1312                      http    cf=-      dl=-      X
-  881/1312                      http    cf=-      dl=-      X
-  882/1312                      http    cf=-      dl=-      X
-  883/1312                      http    cf=-      dl=-      X
-  884/1312                      http    cf=-      dl=-      X
-  885/1312                      http    cf=-      dl=-      X
-  886/1312                      http    cf=-      dl=-      X
-  887/1312                      http    cf=-      dl=-      X
-  888/1312                      http    cf=-      dl=-      X
-  889/1312                      http    cf=-      dl=-      X
-  890/1312                      http    cf=-      dl=-      X
-  891/1312                      http    cf=-      dl=-      X
-  892/1312                      http    cf=1402   dl=19     OK
-  893/1312                      http    cf=-      dl=-      X
-  894/1312                      http    cf=-      dl=-      X
-  895/1312                      http    cf=-      dl=-      X
-  896/1312                      http    cf=-      dl=-      X
-  897/1312                      http    cf=-      dl=-      X
-  898/1312                      http    cf=-      dl=-      X
-  899/1312                      http    cf=-      dl=-      X
-  900/1312                      http    cf=-      dl=-      X
-  901/1312                      http    cf=-      dl=-      X
-  902/1312                      http    cf=-      dl=-      X
-  903/1312                      http    cf=-      dl=-      X
-  904/1312                      http    cf=-      dl=-      X
-  905/1312                      http    cf=-      dl=-      X
-  906/1312                      http    cf=-      dl=-      X
-  907/1312                      http    cf=-      dl=-      X
-  908/1312                      http    cf=-      dl=-      X
-  909/1312                      http    cf=-      dl=-      X
-  910/1312                      http    cf=-      dl=-      X
-  911/1312                      http    cf=-      dl=-      X
-  912/1312                      http    cf=-      dl=-      X
-  913/1312                      http    cf=-      dl=-      X
-  914/1312                      http    cf=-      dl=-      X
-  915/1312                      http    cf=-      dl=-      X
-  916/1312                      http    cf=-      dl=-      X
-  917/1312                      http    cf=-      dl=-      X
-  918/1312                      http    cf=-      dl=-      X
-  919/1312                      http    cf=-      dl=-      X
-  920/1312                      http    cf=-      dl=-      X
-  921/1312                      http    cf=-      dl=-      X
-  922/1312                      http    cf=-      dl=-      X
-  923/1312                      http    cf=-      dl=-      X
-  924/1312                      http    cf=-      dl=-      X
-  925/1312                      http    cf=-      dl=-      X
-  926/1312                      http    cf=-      dl=-      X
-  927/1312                      http    cf=-      dl=-      X
-  928/1312                      http    cf=-      dl=-      X
-  929/1312                      http    cf=-      dl=-      X
-  930/1312                      http    cf=-      dl=-      X
-  931/1312                      http    cf=3838   dl=-      X
-  932/1312                      http    cf=-      dl=-      X
-  933/1312                      http    cf=-      dl=-      X
-  934/1312                      http    cf=-      dl=-      X
-  935/1312                      http    cf=-      dl=-      X
-  936/1312                      http    cf=-      dl=-      X
-  937/1312                      http    cf=-      dl=-      X
-  938/1312                      http    cf=-      dl=-      X
-  939/1312                      http    cf=-      dl=-      X
-  940/1312                      http    cf=-      dl=-      X
-  941/1312                      http    cf=985    dl=18     OK
-  942/1312                      http    cf=-      dl=-      X
-  943/1312                      http    cf=-      dl=-      X
-  944/1312                      http    cf=-      dl=-      X
-  945/1312                      http    cf=-      dl=-      X
-  946/1312                      http    cf=-      dl=-      X
-  947/1312                      http    cf=-      dl=-      X
-  948/1312                      http    cf=-      dl=-      X
-  949/1312                      http    cf=-      dl=-      X
-  950/1312                      http    cf=-      dl=-      X
-  951/1312                      http    cf=-      dl=-      X
-  952/1312                      http    cf=-      dl=-      X
-  953/1312                      http    cf=-      dl=-      X
-  954/1312                      http    cf=-      dl=-      X
-  955/1312                      http    cf=-      dl=-      X
-  956/1312                      http    cf=-      dl=-      X
-  957/1312                      http    cf=-      dl=-      X
-  958/1312                      http    cf=-      dl=-      X
-  959/1312                      http    cf=-      dl=-      X
-  960/1312                      http    cf=-      dl=-      X
-  961/1312                      http    cf=-      dl=-      X
-  962/1312                      http    cf=-      dl=-      X
-  963/1312                      http    cf=-      dl=-      X
-  964/1312                      http    cf=-      dl=-      X
-  965/1312                      http    cf=-      dl=-      X
-  966/1312                      http    cf=-      dl=-      X
-  967/1312                      http    cf=-      dl=-      X
-  968/1312                      http    cf=-      dl=-      X
-  969/1312                      http    cf=-      dl=-      X
-  970/1312                      http    cf=-      dl=-      X
-  971/1312                      http    cf=-      dl=-      X
-  972/1312                      http    cf=-      dl=-      X
-  973/1312                      http    cf=-      dl=-      X
-  974/1312                      http    cf=-      dl=-      X
-  975/1312                      http    cf=-      dl=-      X
-  976/1312                      http    cf=-      dl=-      X
-  977/1312                      http    cf=-      dl=-      X
-  978/1312                      http    cf=-      dl=-      X
-  979/1312                      http    cf=-      dl=-      X
-  980/1312                      http    cf=-      dl=-      X
-  981/1312                      http    cf=-      dl=-      X
-  982/1312                      http    cf=-      dl=-      X
-  983/1312                      http    cf=-      dl=-      X
-  984/1312                      http    cf=-      dl=-      X
-  985/1312                      http    cf=-      dl=-      X
-  986/1312                      http    cf=-      dl=-      X
-  987/1312                      http    cf=-      dl=-      X
-  988/1312                      http    cf=-      dl=-      X
-  989/1312                      http    cf=-      dl=-      X
-  990/1312 阿联酋-01               http    cf=-      dl=-      X
-  991/1312 阿根廷-01               http    cf=1038   dl=20     OK
-  992/1312 奥地利-01               http    cf=364    dl=107    OK
-  993/1312 阿根廷-02               http    cf=633    dl=67     OK
-  994/1312 阿根廷-03               http    cf=625    dl=66     OK
-  995/1312 奥地利-02               http    cf=386    dl=103    OK
-  996/1312 阿根廷-04               http    cf=533    dl=78     OK
-  997/1312 澳大利亚-01              http    cf=552    dl=73     OK
-  998/1312 澳大利亚-02              http    cf=557    dl=64     OK
-  999/1312 阿根廷-05               http    cf=628    dl=23     OK
-  1000/1312 澳大利亚-03              http    cf=584    dl=63     OK
-  1001/1312 阿根廷-06               http    cf=632    dl=68     OK
-  1002/1312 澳大利亚-04              http    cf=560    dl=61     OK
-  1003/1312 阿联酋-02               http    cf=-      dl=-      X
-  1004/1312 阿根廷-07               http    cf=631    dl=66     OK
-  1005/1312 阿根廷-08               http    cf=629    dl=68     OK
-  1006/1312 奥地利-03               http    cf=389    dl=108    OK
-  1007/1312 澳大利亚-05              http    cf=557    dl=76     OK
-  1008/1312 澳大利亚-06              http    cf=556    dl=61     OK
-  1009/1312 澳大利亚-07              http    cf=-      dl=-      X
-  1010/1312 澳大利亚-08              http    cf=-      dl=-      X
-  1011/1312 比利时-01               http    cf=-      dl=-      X
-  1012/1312 澳大利亚-09              http    cf=527    dl=69     OK
-  1013/1312 澳大利亚-10              http    cf=583    dl=73     OK
-  1014/1312 澳大利亚-11              http    cf=555    dl=75     OK
-  1015/1312 保加利亚-01              http    cf=500    dl=83     OK
-  1016/1312 澳大利亚-12              http    cf=523    dl=81     OK
-  1017/1312 澳大利亚-13              http    cf=556    dl=47     OK
-  1018/1312 比利时-02               http    cf=609    dl=109    OK
-  1019/1312 保加利亚-02              http    cf=483    dl=69     OK
-  1020/1312 比利时-03               http    cf=362    dl=119    OK
-  1021/1312 保加利亚-03              http    cf=419    dl=97     OK
-  1022/1312 巴西-01                http    cf=-      dl=-      X
-  1023/1312 玻利维亚-01              http    cf=617    dl=70     OK
-  1024/1312 比利时-04               http    cf=347    dl=106    OK
-  1025/1312 巴西-02                http    cf=-      dl=-      X
-  1026/1312 巴西-03                http    cf=-      dl=-      X
-  1027/1312 巴西-04                http    cf=549    dl=74     OK
-  1028/1312 白俄罗斯-01              http    cf=554    dl=10     OK
-  1029/1312 巴西-05                http    cf=-      dl=-      X
-  1030/1312 加拿大-01               http    cf=94     dl=180    OK
-  1031/1312 加拿大-02               http    cf=107    dl=201    OK
-  1032/1312 加拿大-03               http    cf=148    dl=244    OK
-  1033/1312 加拿大-04               http    cf=84     dl=260    OK
-  1034/1312 瑞士-01                http    cf=365    dl=116    OK
-  1035/1312 加拿大-05               http    cf=114    dl=218    OK
-  1036/1312 加拿大-06               http    cf=70     dl=177    OK
-  1037/1312 加拿大-07               http    cf=-      dl=-      X
-  1038/1312 瑞士-02                http    cf=-      dl=-      X
-  1039/1312 加拿大-08               http    cf=98     dl=158    OK
-  1040/1312 Côte d'Ivoire-01     http    cf=-      dl=-      X
-  1041/1312 瑞士-03                http    cf=385    dl=101    OK
-  1042/1312 智利-01                http    cf=393    dl=107    OK
-  1043/1312 加拿大-09               http    cf=127    dl=167    OK
-  1044/1312 瑞士-04                http    cf=390    dl=107    OK
-  1045/1312 中国-01                http    cf=-      dl=-      X
-  1046/1312 智利-02                http    cf=631    dl=65     OK
-  1047/1312 智利-03                http    cf=-      dl=-      X
-  1048/1312 哥伦比亚-01              http    cf=403    dl=105    OK
-  1049/1312 智利-04                http    cf=632    dl=65     OK
-  1050/1312 中国-02                http    cf=-      dl=-      X
-  1051/1312 哥斯达黎加-01             http    cf=251    dl=152    OK
-  1052/1312 哥斯达黎加-02             http    cf=285    dl=116    OK
-  1053/1312 哥伦比亚-02              http    cf=-      dl=-      X
-  1054/1312 塞浦路斯-01              http    cf=475    dl=82     OK
-  1055/1312 捷克-01                http    cf=407    dl=105    OK
-  1056/1312 塞浦路斯-02              http    cf=493    dl=76     OK
-  1057/1312 捷克-02                http    cf=378    dl=100    OK
-  1058/1312 德国-01                http    cf=371    dl=116    OK
-  1059/1312 捷克-03                http    cf=375    dl=105    OK
-  1060/1312 德国-02                http    cf=339    dl=115    OK
-  1061/1312 德国-03                http    cf=338    dl=106    OK
-  1062/1312 德国-04                http    cf=339    dl=116    OK
-  1063/1312 德国-05                http    cf=-      dl=-      X
-  1064/1312 德国-06                http    cf=330    dl=116    OK
-  1065/1312 德国-07                http    cf=330    dl=112    OK
-  1066/1312 德国-08                http    cf=343    dl=122    OK
-  1067/1312 丹麦-01                http    cf=397    dl=105    OK
-  1068/1312 丹麦-02                http    cf=347    dl=117    OK
-  1069/1312 德国-09                http    cf=351    dl=114    OK
-  1070/1312 丹麦-03                http    cf=379    dl=106    OK
-  1071/1312 德国-10                http    cf=356    dl=112    OK
-  1072/1312 丹麦-04                http    cf=383    dl=82     OK
-  1073/1312 德国-11                http    cf=377    dl=109    OK
-  1074/1312 厄瓜多尔-01              http    cf=501    dl=86     OK
-  1075/1312 阿尔及利亚-01             http    cf=340    dl=117    OK
-  1076/1312 爱沙尼亚-01              http    cf=382    dl=94     OK
-  1077/1312 爱沙尼亚-02              http    cf=414    dl=102    OK
-  1078/1312 德国-12                http    cf=-      dl=-      X
-  1079/1312 埃及-01                http    cf=419    dl=92     OK
-  1080/1312 爱沙尼亚-03              http    cf=411    dl=97     OK
-  1081/1312 西班牙-01               http    cf=-      dl=-      X
-  1082/1312 西班牙-02               http    cf=383    dl=112    OK
-  1083/1312 西班牙-03               http    cf=378    dl=100    OK
-  1084/1312 埃及-02                http    cf=437    dl=95     OK
-  1085/1312 西班牙-04               http    cf=-      dl=-      X
-  1086/1312 法国-01                http    cf=-      dl=-      X
-  1087/1312 法国-02                http    cf=-      dl=-      X
-  1088/1312 芬兰-01                http    cf=-      dl=-      X
-  1089/1312 西班牙-05               http    cf=-      dl=-      X
-  1090/1312 西班牙-06               http    cf=519    dl=85     OK
-  1091/1312 法国-03                http    cf=313    dl=114    OK
-  1092/1312 英国-01                http    cf=312    dl=123    OK
-  1093/1312 芬兰-02                http    cf=426    dl=91     OK
-  1094/1312 法国-04                http    cf=350    dl=111    OK
-  1095/1312 英国-02                http    cf=-      dl=-      X
-  1096/1312 英国-03                http    cf=-      dl=-      X
-  1097/1312 英国-04                http    cf=-      dl=-      X
-  1098/1312 英国-05                http    cf=331    dl=99     OK
-  1099/1312 英国-06                http    cf=327    dl=122    OK
-  1100/1312 英国-07                http    cf=325    dl=129    OK
-  1101/1312 英国-08                http    cf=330    dl=120    OK
-  1102/1312 英国-09                http    cf=-      dl=-      X
-  1103/1312 英国-10                http    cf=328    dl=89     OK
-  1104/1312 英国-11                http    cf=-      dl=-      X
-  1105/1312 英国-12                http    cf=308    dl=125    OK
-  1106/1312 英国-13                http    cf=-      dl=-      X
-  1107/1312 英国-14                http    cf=350    dl=121    OK
-  1108/1312 英国-15                http    cf=322    dl=121    OK
-  1109/1312 英国-16                http    cf=-      dl=-      X
-  1110/1312 格鲁吉亚-01              http    cf=721    dl=60     OK
-  1111/1312 希腊-01                http    cf=461    dl=94     OK
-  1112/1312 希腊-02                http    cf=495    dl=83     OK
-  1113/1312 格鲁吉亚-02              http    cf=599    dl=74     OK
-  1114/1312 希腊-03                http    cf=444    dl=95     OK
-  1115/1312 希腊-04                http    cf=699    dl=74     OK
-  1116/1312 希腊-05                http    cf=454    dl=93     OK
-  1117/1312 香港-01                http    cf=-      dl=-      X
-  1118/1312 香港-02                http    cf=573    dl=36     OK
-  1119/1312 克罗地亚-01              http    cf=-      dl=-      X
-  1120/1312 危地马拉-01              http    cf=274    dl=144    OK
-  1121/1312 加纳-01                http    cf=827    dl=60     OK
-  1122/1312 匈牙利-01               http    cf=-      dl=-      X
-  1123/1312 印度尼西亚-01             http    cf=701    dl=65     OK
-  1124/1312 克罗地亚-02              http    cf=396    dl=106    OK
-  1125/1312 印度尼西亚-02             http    cf=699    dl=62     OK
-  1126/1312 匈牙利-02               http    cf=404    dl=103    OK
-  1127/1312 匈牙利-03               http    cf=377    dl=103    OK
-  1128/1312 印度尼西亚-03             http    cf=638    dl=66     OK
-  1129/1312 爱尔兰-01               http    cf=-      dl=-      X
-  1130/1312 爱尔兰-02               http    cf=298    dl=137    OK
-  1131/1312 以色列-01               http    cf=-      dl=-      X
-  1132/1312 印度-01                http    cf=654    dl=57     OK
-  1133/1312 印度-02                http    cf=-      dl=-      X
-  1134/1312 以色列-02               http    cf=-      dl=-      X
-  1135/1312 印度-03                http    cf=-      dl=-      X
-  1136/1312 意大利-01               http    cf=383    dl=99     OK
-  1137/1312 印度-04                http    cf=-      dl=-      X
-  1138/1312 意大利-02               http    cf=384    dl=102    OK
-  1139/1312 冰岛-01                http    cf=766    dl=9      OK
-  1140/1312 意大利-03               http    cf=376    dl=106    OK
-  1141/1312 冰岛-02                http    cf=930    dl=6      OK
-  1142/1312 日本-01                http    cf=-      dl=-      X
-  1143/1312 日本-02                http    cf=-      dl=-      X
-  1144/1312 日本-03                http    cf=615    dl=48     OK
-  1145/1312 日本-04                http    cf=615    dl=66     OK
-  1146/1312 意大利-04               http    cf=414    dl=96     OK
-  1147/1312 日本-05                http    cf=615    dl=69     OK
-  1148/1312 约旦-01                http    cf=597    dl=77     OK
-  1149/1312 日本-06                http    cf=624    dl=68     OK
-  1150/1312 约旦-02                http    cf=604    dl=67     OK
-  1151/1312 肯尼亚-01               http    cf=1056   dl=46     OK
-  1152/1312 日本-07                http    cf=-      dl=-      X
-  1153/1312 日本-08                http    cf=-      dl=-      X
-  1154/1312 吉尔吉斯斯坦-01            http    cf=637    dl=63     OK
-  1155/1312 吉尔吉斯斯坦-02            http    cf=647    dl=44     OK
-  1156/1312 韩国-01                http    cf=-      dl=-      X
-  1157/1312 科威特-01               http    cf=813    dl=11     OK
-  1158/1312 韩国-02                http    cf=2093   dl=36     OK
-  1159/1312 韩国-03                http    cf=-      dl=-      X
-  1160/1312 斯里兰卡-01              http    cf=-      dl=-      X
-  1161/1312 立陶宛-01               http    cf=439    dl=88     OK
-  1162/1312 哈萨克斯坦-01             http    cf=696    dl=63     OK
-  1163/1312 卢森堡-01               http    cf=388    dl=104    OK
-  1164/1312 立陶宛-02               http    cf=478    dl=86     OK
-  1165/1312 卢森堡-02               http    cf=-      dl=-      X
-  1166/1312 卢森堡-03               http    cf=382    dl=103    OK
-  1167/1312 卢森堡-04               http    cf=-      dl=-      X
-  1168/1312 卢森堡-05               http    cf=388    dl=105    OK
-  1169/1312 拉脱维亚-01              http    cf=487    dl=92     OK
-  1170/1312 蒙古-01                http    cf=685    dl=54     OK
-  1171/1312 拉脱维亚-02              http    cf=540    dl=66     OK
-  1172/1312 卢森堡-06               http    cf=-      dl=-      X
-  1173/1312 摩洛哥-01               http    cf=-      dl=-      X
-  1174/1312 摩洛哥-02               http    cf=466    dl=95     OK
-  1175/1312 马耳他-01               http    cf=-      dl=-      X
-  1176/1312 马来西亚-01              http    cf=712    dl=26     OK
-  1177/1312 尼日利亚-01              http    cf=624    dl=61     OK
-  1178/1312 墨西哥-01               http    cf=-      dl=-      X
-  1179/1312 蒙古-02                http    cf=684    dl=59     OK
-  1180/1312 马耳他-02               http    cf=469    dl=17     OK
-  1181/1312 墨西哥-02               http    cf=163    dl=112    OK
-  1182/1312 马来西亚-02              http    cf=-      dl=-      X
-  1183/1312 马来西亚-03              http    cf=-      dl=-      X
-  1184/1312 荷兰-01                http    cf=327    dl=113    OK
-  1185/1312 尼加拉瓜-01              http    cf=281    dl=125    OK
-  1186/1312 荷兰-02                http    cf=325    dl=124    OK
-  1187/1312 挪威-01                http    cf=-      dl=-      X
-  1188/1312 新西兰-01               http    cf=611    dl=68     OK
-  1189/1312 挪威-02                http    cf=-      dl=-      X
-  1190/1312 荷兰-03                http    cf=343    dl=114    OK
-  1191/1312 新西兰-02               http    cf=631    dl=67     OK
-  1192/1312 新西兰-03               http    cf=-      dl=-      X
-  1193/1312 挪威-03                http    cf=371    dl=105    OK
-  1194/1312 新西兰-04               http    cf=626    dl=68     OK
-  1195/1312 菲律宾-01               http    cf=-      dl=-      X
-  1196/1312 秘鲁-01                http    cf=-      dl=-      X
-  1197/1312 巴基斯坦-01              http    cf=889    dl=42     OK
-  1198/1312 巴拿马-01               http    cf=471    dl=87     OK
-  1199/1312 秘鲁-02                http    cf=482    dl=89     OK
-  1200/1312 波兰-01                http    cf=-      dl=-      X
-  1201/1312 菲律宾-02               http    cf=1082   dl=17     OK
-  1202/1312 菲律宾-03               http    cf=-      dl=-      X
-  1203/1312 波多黎各-01              http    cf=-      dl=-      X
-  1204/1312 波兰-02                http    cf=-      dl=-      X
-  1205/1312 葡萄牙-01               http    cf=399    dl=105    OK
-  1206/1312 波多黎各-02              http    cf=-      dl=-      X
-  1207/1312 波兰-03                http    cf=-      dl=-      X
-  1208/1312 巴拉圭-01               http    cf=606    dl=71     OK
-  1209/1312 葡萄牙-02               http    cf=-      dl=-      X
-  1210/1312 葡萄牙-03               http    cf=405    dl=96     OK
-  1211/1312 罗马尼亚-01              http    cf=428    dl=94     OK
-  1212/1312 俄罗斯-01               http    cf=424    dl=98     OK
-  1213/1312 罗马尼亚-02              http    cf=436    dl=94     OK
-  1214/1312 巴拉圭-02               http    cf=-      dl=-      X
-  1215/1312 俄罗斯-02               http    cf=-      dl=-      X
-  1216/1312 新加坡-01               http    cf=-      dl=-      X
-  1217/1312 俄罗斯-03               http    cf=429    dl=101    OK
-  1218/1312 俄罗斯-04               http    cf=-      dl=-      X
-  1219/1312 瑞典-01                http    cf=406    dl=98     OK
-  1220/1312 新加坡-02               http    cf=-      dl=-      X
-  1221/1312 沙特阿拉伯-01             http    cf=-      dl=-      X
-  1222/1312 新加坡-03               http    cf=-      dl=-      X
-  1223/1312 新加坡-04               http    cf=595    dl=71     OK
-  1224/1312 斯洛伐克-01              http    cf=383    dl=106    OK
-  1225/1312 斯洛文尼亚-01             http    cf=390    dl=103    OK
-  1226/1312 斯洛文尼亚-02             http    cf=-      dl=-      X
-  1227/1312 斯洛伐克-02              http    cf=-      dl=-      X
-  1228/1312 斯洛伐克-03              http    cf=412    dl=104    OK
-  1229/1312 泰国-01                http    cf=679    dl=61     OK
-  1230/1312 泰国-02                http    cf=-      dl=-      X
-  1231/1312 土耳其-01               http    cf=421    dl=97     OK
-  1232/1312 土耳其-02               http    cf=426    dl=94     OK
-  1233/1312 土耳其-03               http    cf=477    dl=85     OK
-  1234/1312 台湾-01                http    cf=-      dl=-      X
-  1235/1312 乌克兰-01               http    cf=443    dl=90     OK
-  1236/1312 乌克兰-02               http    cf=417    dl=95     OK
-  1237/1312 台湾-02                http    cf=616    dl=41     OK
-  1238/1312 土耳其-04               http    cf=-      dl=-      X
-  1239/1312 美国-01                http    cf=-      dl=-      X
-  1240/1312 美国-02                http    cf=-      dl=-      X
-  1241/1312 美国-03                http    cf=-      dl=-      X
-  1242/1312 美国-04                http    cf=-      dl=-      X
-  1243/1312 美国-05                http    cf=-      dl=-      X
-  1244/1312 美国-06                http    cf=112    dl=34     OK
-  1245/1312 乌克兰-03               http    cf=432    dl=87     OK
-  1246/1312 美国-07                http    cf=-      dl=-      X
-  1247/1312 美国-08                http    cf=-      dl=-      X
-  1248/1312 美国-09                http    cf=-      dl=-      X
-  1249/1312 乌拉圭-01               http    cf=732    dl=60     OK
-  1250/1312 美国-10                http    cf=167    dl=233    OK
-  1251/1312 美国-11                http    cf=-      dl=-      X
-  1252/1312 美国-12                http    cf=-      dl=-      X
-  1253/1312 乌拉圭-02               http    cf=741    dl=58     OK
-  1254/1312 越南-01                http    cf=-      dl=-      X
-  1255/1312 越南-02                http    cf=770    dl=56     OK
-  1256/1312 南非-01                http    cf=726    dl=59     OK
-  1257/1312 南非-02                http    cf=-      dl=-      X
-  1258/1312                      http    cf=-      dl=-      X
-  1259/1312                      http    cf=-      dl=-      X
-  1260/1312                      http    cf=-      dl=-      X
-  1261/1312                      http    cf=-      dl=-      X
-  1262/1312                      http    cf=-      dl=-      X
-  1263/1312                      http    cf=-      dl=-      X
-  1264/1312                      http    cf=-      dl=-      X
-  1265/1312                      http    cf=-      dl=-      X
-  1266/1312                      http    cf=-      dl=-      X
-  1267/1312                      http    cf=-      dl=-      X
-  1268/1312                      http    cf=-      dl=-      X
-  1269/1312 cmcm?b64             http    cf=-      dl=-      X
-  1270/1312                      http    cf=-      dl=-      X
-  1271/1312                      http    cf=-      dl=-      X
-  1272/1312                      http    cf=-      dl=-      X
-  1273/1312                      http    cf=-      dl=-      X
-  1274/1312                      http    cf=-      dl=-      X
-  1275/1312                      http    cf=-      dl=-      X
-  1276/1312                      http    cf=-      dl=-      X
-  1277/1312                      http    cf=-      dl=-      X
-  1278/1312                      http    cf=-      dl=-      X
-  1279/1312                      http    cf=-      dl=-      X
-  1280/1312                      http    cf=-      dl=-      X
-  1281/1312                      http    cf=-      dl=-      X
-  1282/1312                      http    cf=-      dl=-      X
-  1283/1312                      http    cf=-      dl=-      X
-  1284/1312                      http    cf=-      dl=-      X
-  1285/1312                      http    cf=-      dl=-      X
-  1286/1312                      http    cf=-      dl=-      X
-  1287/1312                      http    cf=-      dl=-      X
-  1288/1312                      http    cf=-      dl=-      X
-  1289/1312                      http    cf=-      dl=-      X
-  1290/1312                      http    cf=-      dl=-      X
-  1291/1312                      http    cf=-      dl=-      X
-  1292/1312                      http    cf=-      dl=-      X
-  1293/1312                      http    cf=-      dl=-      X
-  1294/1312                      http    cf=-      dl=-      X
-  1295/1312                      http    cf=-      dl=-      X
-  1296/1312                      http    cf=-      dl=-      X
-  1297/1312                      http    cf=-      dl=-      X
-  1298/1312                      http    cf=-      dl=-      X
-  1299/1312                      http    cf=-      dl=-      X
-  1300/1312                      http    cf=-      dl=-      X
-  1301/1312                      http    cf=-      dl=-      X
-  1302/1312                      http    cf=-      dl=-      X
-  1303/1312                      http    cf=-      dl=-      X
-  1304/1312                      http    cf=-      dl=-      X
-  1305/1312                      http    cf=-      dl=-      X
-  1306/1312                      http    cf=-      dl=-      X
-  1307/1312                      http    cf=-      dl=-      X
-  1308/1312                      http    cf=-      dl=-      X
-  1309/1312                      http    cf=-      dl=-      X
-  1310/1312                      http    cf=-      dl=-      X
-  1311/1312                      http    cf=-      dl=-      X
-  1312/1312                      http    cf=-      dl=-      X
+    1/1568 US - zhuhai.uk       http    cf=-      dl=-      X
+    2/1568 VN - zhuhai.uk       http    cf=1099   dl=45     OK
+    3/1568 AU - zhuhai.uk       http    cf=859    dl=55     OK
+    4/1568 DE - zhuhai.uk       http    cf=401    dl=115    OK
+    5/1568 SG - zhuhai.uk       http    cf=1163   dl=44     OK
+    6/1568 AT - zhuhai.uk       http    cf=413    dl=114    OK
+    7/1568 US - zhuhai.uk 02    http    cf=237    dl=160    OK
+    8/1568 SG - zhuhai.uk 03    http    cf=1216   dl=44     OK
+    9/1568 US - zhuhai.uk 03    http    cf=-      dl=-      X
+   10/1568 DE - zhuhai.uk 02    http    cf=391    dl=105    OK
+   11/1568 US - zhuhai.uk 04    http    cf=238    dl=189    OK
+   12/1568 US - zhuhai.uk 05    http    cf=239    dl=159    OK
+   13/1568 US - zhuhai.uk 06    http    cf=237    dl=159    OK
+   14/1568 🇹🇼_TW_台湾_IPV4        anytls  cf=249    dl=61     OK
+   15/1568 🇹🇼_TW_台湾_IPV4 (2)    anytls  cf=210    dl=108    OK
+   16/1568 🇭🇰_HK_香港_IPV4        anytls  cf=253    dl=60     OK
+   17/1568 🇭🇰_HK_香港_IPV4        anytls  cf=242    dl=83     OK
+   18/1568 🇹🇼_TW_台湾_IPV4 (2)    anytls  cf=268    dl=54     OK
+   19/1568 🇹🇼_TW_台湾->🇺🇸_US_美国_I anytls  cf=2465   dl=21     OK
+   20/1568 🇺🇸 美国 06             anytls  cf=73     dl=131    OK
+   21/1568                      http    cf=329    dl=64     OK
+   22/1568                      http    cf=36     dl=590    OK
+   23/1568                      http    cf=29     dl=642    OK
+   24/1568                      http    cf=397    dl=126    OK
+   25/1568                      http    cf=516    dl=100    OK
+   26/1568                      http    cf=377    dl=133    OK
+   27/1568                      http    cf=384    dl=129    OK
+   28/1568                      http    cf=373    dl=133    OK
+   29/1568                      http    cf=388    dl=121    OK
+   30/1568                      http    cf=390    dl=119    OK
+   31/1568                      http    cf=376    dl=123    OK
+   32/1568                      http    cf=-      dl=-      X
+   33/1568                      http    cf=-      dl=-      X
+   34/1568                      http    cf=375    dl=129    OK
+   35/1568                      http    cf=388    dl=115    OK
+   36/1568                      http    cf=392    dl=112    OK
+   37/1568                      http    cf=399    dl=119    OK
+   38/1568                      http    cf=390    dl=123    OK
+   39/1568                      http    cf=388    dl=123    OK
+   40/1568                      http    cf=388    dl=120    OK
+   41/1568                      http    cf=-      dl=-      X
+   42/1568                      http    cf=533    dl=85     OK
+   43/1568 台湾3|@ripaojiedian    anytls  cf=236    dl=54     OK
+   44/1568 法国                   anytls  cf=100    dl=296    OK
+   45/1568 台湾 (5)               anytls  cf=-      dl=-      X
+   46/1568 台湾 (6)               anytls  cf=219    dl=77     OK
+   47/1568 台湾 (8)               anytls  cf=220    dl=89     OK
+   48/1568 台湾 (9)               anytls  cf=278    dl=48     OK
+   49/1568 台湾 (10)              anytls  cf=339    dl=63     OK
+   50/1568 台湾 (11)              anytls  cf=370    dl=48     OK
+   51/1568 台湾 (12)              anytls  cf=473    dl=20     OK
+   52/1568 BR - zhuhai.uk [a8c3 http    cf=481    dl=99     OK
+   53/1568 CA - zhuhai.uk [23d6 http    cf=111    dl=462    OK
+   54/1568 DE - zhuhai.uk 02 [c http    cf=357    dl=127    OK
+   55/1568 DE - zhuhai.uk 04 [8 http    cf=403    dl=120    OK
+   56/1568 ES - zhuhai.uk [4935 http    cf=544    dl=85     OK
+   57/1568 FR - zhuhai.uk 02 [f http    cf=416    dl=120    OK
+   58/1568 FR - zhuhai.uk [51c2 http    cf=449    dl=101    OK
+   59/1568 HK - zhuhai.uk 02 [c http    cf=847    dl=60     OK
+   60/1568 JP - zhuhai.uk 02 [c http    cf=784    dl=34     OK
+   61/1568 JP - zhuhai.uk [de93 http    cf=3224   dl=34     OK
+   62/1568 NL - zhuhai.uk 02 [9 http    cf=356    dl=125    OK
+   63/1568 US - zhuhai.uk 02 [9 http    cf=268    dl=71     OK
+   64/1568 US - zhuhai.uk 03 [a http    cf=450    dl=127    OK
+   65/1568 US - zhuhai.uk [530a http    cf=-      dl=-      X
+   66/1568 🇭🇰 香港 | HKG [924eb52 anytls  cf=215    dl=76     OK
+   67/1568 🇬🇧GB_6|322KB/s|A001- anytls  cf=-      dl=-      X
+   68/1568                      http    cf=-      dl=-      X
+   69/1568                      http    cf=-      dl=-      X
+   70/1568                      http    cf=-      dl=-      X
+   71/1568                      http    cf=-      dl=-      X
+   72/1568                      http    cf=-      dl=-      X
+   73/1568                      http    cf=-      dl=-      X
+   74/1568                      http    cf=-      dl=-      X
+   75/1568                      http    cf=161    dl=136    OK
+   76/1568                      http    cf=-      dl=-      X
+   77/1568                      http    cf=-      dl=-      X
+   78/1568                      http    cf=-      dl=-      X
+   79/1568                      http    cf=-      dl=-      X
+   80/1568                      http    cf=-      dl=-      X
+   81/1568                      http    cf=-      dl=-      X
+   82/1568                      http    cf=-      dl=-      X
+   83/1568                      http    cf=-      dl=-      X
+   84/1568                      http    cf=859    dl=5      OK
+   85/1568                      http    cf=-      dl=-      X
+   86/1568                      http    cf=-      dl=-      X
+   87/1568                      http    cf=-      dl=-      X
+   88/1568                      http    cf=-      dl=-      X
+   89/1568                      http    cf=-      dl=-      X
+   90/1568                      http    cf=-      dl=-      X
+   91/1568                      http    cf=-      dl=-      X
+   92/1568                      http    cf=269    dl=121    OK
+   93/1568                      http    cf=-      dl=-      X
+   94/1568                      http    cf=-      dl=-      X
+   95/1568                      http    cf=-      dl=-      X
+   96/1568                      http    cf=-      dl=-      X
+   97/1568                      http    cf=-      dl=-      X
+   98/1568                      http    cf=-      dl=-      X
+   99/1568                      http    cf=-      dl=-      X
+  100/1568                      http    cf=-      dl=-      X
+  101/1568                      http    cf=-      dl=-      X
+  102/1568                      http    cf=-      dl=-      X
+  103/1568                      http    cf=-      dl=-      X
+  104/1568                      http    cf=176    dl=46     OK
+  105/1568                      http    cf=-      dl=-      X
+  106/1568                      http    cf=-      dl=-      X
+  107/1568                      http    cf=-      dl=-      X
+  108/1568                      http    cf=-      dl=-      X
+  109/1568                      http    cf=-      dl=-      X
+  110/1568                      http    cf=-      dl=-      X
+  111/1568                      http    cf=-      dl=-      X
+  112/1568                      http    cf=-      dl=-      X
+  113/1568                      http    cf=-      dl=-      X
+  114/1568                      http    cf=-      dl=-      X
+  115/1568                      http    cf=-      dl=-      X
+  116/1568                      http    cf=-      dl=-      X
+  117/1568                      http    cf=-      dl=-      X
+  118/1568                      http    cf=-      dl=-      X
+  119/1568                      http    cf=-      dl=-      X
+  120/1568                      http    cf=-      dl=-      X
+  121/1568                      http    cf=-      dl=-      X
+  122/1568                      http    cf=-      dl=-      X
+  123/1568                      http    cf=-      dl=-      X
+  124/1568                      http    cf=1353   dl=56     OK
+  125/1568                      http    cf=-      dl=-      X
+  126/1568                      http    cf=-      dl=-      X
+  127/1568                      http    cf=-      dl=-      X
+  128/1568                      http    cf=-      dl=-      X
+  129/1568                      http    cf=-      dl=-      X
+  130/1568                      http    cf=-      dl=-      X
+  131/1568                      http    cf=-      dl=-      X
+  132/1568                      http    cf=-      dl=-      X
+  133/1568                      http    cf=-      dl=-      X
+  134/1568                      http    cf=-      dl=-      X
+  135/1568                      http    cf=-      dl=-      X
+  136/1568                      http    cf=-      dl=-      X
+  137/1568                      http    cf=-      dl=-      X
+  138/1568                      http    cf=-      dl=-      X
+  139/1568                      http    cf=-      dl=-      X
+  140/1568                      http    cf=-      dl=-      X
+  141/1568                      http    cf=-      dl=-      X
+  142/1568                      http    cf=-      dl=-      X
+  143/1568                      http    cf=-      dl=-      X
+  144/1568                      http    cf=-      dl=-      X
+  145/1568                      http    cf=-      dl=-      X
+  146/1568                      http    cf=-      dl=-      X
+  147/1568                      http    cf=-      dl=-      X
+  148/1568                      http    cf=-      dl=-      X
+  149/1568                      http    cf=-      dl=-      X
+  150/1568                      http    cf=-      dl=-      X
+  151/1568                      http    cf=-      dl=-      X
+  152/1568                      http    cf=-      dl=-      X
+  153/1568                      http    cf=-      dl=-      X
+  154/1568                      http    cf=-      dl=-      X
+  155/1568                      http    cf=-      dl=-      X
+  156/1568                      http    cf=-      dl=-      X
+  157/1568                      http    cf=-      dl=-      X
+  158/1568                      http    cf=-      dl=-      X
+  159/1568                      http    cf=-      dl=-      X
+  160/1568                      http    cf=-      dl=-      X
+  161/1568                      http    cf=-      dl=-      X
+  162/1568                      http    cf=-      dl=-      X
+  163/1568                      http    cf=-      dl=-      X
+  164/1568                      http    cf=-      dl=-      X
+  165/1568                      http    cf=-      dl=-      X
+  166/1568                      http    cf=-      dl=-      X
+  167/1568                      http    cf=-      dl=-      X
+  168/1568                      http    cf=-      dl=-      X
+  169/1568                      http    cf=-      dl=-      X
+  170/1568                      http    cf=-      dl=-      X
+  171/1568                      http    cf=-      dl=-      X
+  172/1568                      http    cf=-      dl=-      X
+  173/1568                      http    cf=-      dl=-      X
+  174/1568                      http    cf=-      dl=-      X
+  175/1568                      http    cf=-      dl=-      X
+  176/1568                      http    cf=-      dl=-      X
+  177/1568                      http    cf=-      dl=-      X
+  178/1568                      http    cf=-      dl=-      X
+  179/1568                      http    cf=-      dl=-      X
+  180/1568                      http    cf=-      dl=-      X
+  181/1568                      http    cf=-      dl=-      X
+  182/1568                      http    cf=-      dl=-      X
+  183/1568                      http    cf=-      dl=-      X
+  184/1568                      http    cf=-      dl=-      X
+  185/1568                      http    cf=-      dl=-      X
+  186/1568                      http    cf=-      dl=-      X
+  187/1568                      http    cf=-      dl=-      X
+  188/1568                      http    cf=-      dl=-      X
+  189/1568                      http    cf=-      dl=-      X
+  190/1568                      http    cf=-      dl=-      X
+  191/1568                      http    cf=-      dl=-      X
+  192/1568                      http    cf=-      dl=-      X
+  193/1568                      http    cf=-      dl=-      X
+  194/1568                      http    cf=-      dl=-      X
+  195/1568                      http    cf=-      dl=-      X
+  196/1568                      http    cf=-      dl=-      X
+  197/1568                      http    cf=-      dl=-      X
+  198/1568                      http    cf=-      dl=-      X
+  199/1568                      http    cf=1463   dl=11     OK
+  200/1568                      http    cf=-      dl=-      X
+  201/1568                      http    cf=1775   dl=30     OK
+  202/1568                      http    cf=-      dl=-      X
+  203/1568                      http    cf=-      dl=-      X
+  204/1568                      http    cf=-      dl=-      X
+  205/1568                      http    cf=-      dl=-      X
+  206/1568                      http    cf=-      dl=-      X
+  207/1568                      http    cf=-      dl=-      X
+  208/1568                      http    cf=-      dl=-      X
+  209/1568                      http    cf=-      dl=-      X
+  210/1568                      http    cf=-      dl=-      X
+  211/1568                      http    cf=-      dl=-      X
+  212/1568                      http    cf=-      dl=-      X
+  213/1568                      http    cf=-      dl=-      X
+  214/1568                      http    cf=-      dl=-      X
+  215/1568                      http    cf=-      dl=-      X
+  216/1568                      http    cf=-      dl=-      X
+  217/1568                      http    cf=-      dl=-      X
+  218/1568                      http    cf=-      dl=-      X
+  219/1568                      http    cf=-      dl=-      X
+  220/1568                      http    cf=-      dl=-      X
+  221/1568                      http    cf=-      dl=-      X
+  222/1568                      http    cf=-      dl=-      X
+  223/1568                      http    cf=3665   dl=-      X
+  224/1568                      http    cf=-      dl=-      X
+  225/1568                      http    cf=-      dl=-      X
+  226/1568                      http    cf=-      dl=-      X
+  227/1568                      http    cf=-      dl=-      X
+  228/1568                      http    cf=-      dl=-      X
+  229/1568                      http    cf=-      dl=-      X
+  230/1568                      http    cf=-      dl=-      X
+  231/1568                      http    cf=5001   dl=-      X
+  232/1568                      http    cf=5001   dl=-      X
+  233/1568                      http    cf=-      dl=-      X
+  234/1568                      http    cf=-      dl=-      X
+  235/1568                      http    cf=-      dl=-      X
+  236/1568                      http    cf=-      dl=-      X
+  237/1568                      http    cf=-      dl=-      X
+  238/1568                      http    cf=-      dl=-      X
+  239/1568                      http    cf=-      dl=-      X
+  240/1568                      http    cf=-      dl=-      X
+  241/1568                      http    cf=-      dl=-      X
+  242/1568                      http    cf=-      dl=-      X
+  243/1568                      http    cf=-      dl=-      X
+  244/1568                      http    cf=-      dl=-      X
+  245/1568                      http    cf=-      dl=-      X
+  246/1568                      http    cf=-      dl=-      X
+  247/1568                      http    cf=-      dl=-      X
+  248/1568                      http    cf=-      dl=-      X
+  249/1568                      http    cf=-      dl=-      X
+  250/1568                      http    cf=-      dl=-      X
+  251/1568                      http    cf=-      dl=-      X
+  252/1568                      http    cf=-      dl=-      X
+  253/1568                      http    cf=-      dl=-      X
+  254/1568                      http    cf=-      dl=-      X
+  255/1568                      http    cf=-      dl=-      X
+  256/1568                      http    cf=-      dl=-      X
+  257/1568                      http    cf=-      dl=-      X
+  258/1568                      http    cf=-      dl=-      X
+  259/1568                      http    cf=4990   dl=-      X
+  260/1568                      http    cf=-      dl=-      X
+  261/1568                      http    cf=-      dl=-      X
+  262/1568                      http    cf=-      dl=-      X
+  263/1568                      http    cf=-      dl=-      X
+  264/1568                      http    cf=-      dl=-      X
+  265/1568                      http    cf=-      dl=-      X
+  266/1568                      http    cf=-      dl=-      X
+  267/1568                      http    cf=-      dl=-      X
+  268/1568                      http    cf=-      dl=-      X
+  269/1568                      http    cf=-      dl=-      X
+  270/1568                      http    cf=-      dl=-      X
+  271/1568                      http    cf=-      dl=-      X
+  272/1568                      http    cf=-      dl=-      X
+  273/1568                      http    cf=-      dl=-      X
+  274/1568                      http    cf=-      dl=-      X
+  275/1568                      http    cf=-      dl=-      X
+  276/1568                      http    cf=-      dl=-      X
+  277/1568                      http    cf=-      dl=-      X
+  278/1568                      http    cf=-      dl=-      X
+  279/1568                      http    cf=-      dl=-      X
+  280/1568                      http    cf=-      dl=-      X
+  281/1568                      http    cf=-      dl=-      X
+  282/1568                      http    cf=-      dl=-      X
+  283/1568                      http    cf=-      dl=-      X
+  284/1568                      http    cf=-      dl=-      X
+  285/1568                      http    cf=-      dl=-      X
+  286/1568                      http    cf=-      dl=-      X
+  287/1568                      http    cf=-      dl=-      X
+  288/1568                      http    cf=-      dl=-      X
+  289/1568                      http    cf=-      dl=-      X
+  290/1568                      http    cf=-      dl=-      X
+  291/1568                      http    cf=-      dl=-      X
+  292/1568                      http    cf=-      dl=-      X
+  293/1568                      http    cf=-      dl=-      X
+  294/1568                      http    cf=-      dl=-      X
+  295/1568                      http    cf=-      dl=-      X
+  296/1568                      http    cf=-      dl=-      X
+  297/1568                      http    cf=-      dl=-      X
+  298/1568                      http    cf=-      dl=-      X
+  299/1568                      http    cf=-      dl=-      X
+  300/1568                      http    cf=-      dl=-      X
+  301/1568                      http    cf=-      dl=-      X
+  302/1568                      http    cf=-      dl=-      X
+  303/1568                      http    cf=-      dl=-      X
+  304/1568                      http    cf=-      dl=-      X
+  305/1568                      http    cf=-      dl=-      X
+  306/1568                      http    cf=-      dl=-      X
+  307/1568                      http    cf=-      dl=-      X
+  308/1568                      http    cf=-      dl=-      X
+  309/1568                      http    cf=-      dl=-      X
+  310/1568                      http    cf=-      dl=-      X
+  311/1568                      http    cf=-      dl=-      X
+  312/1568                      http    cf=-      dl=-      X
+  313/1568                      http    cf=1929   dl=14     OK
+  314/1568                      http    cf=2712   dl=-      X
+  315/1568                      http    cf=-      dl=-      X
+  316/1568                      http    cf=-      dl=-      X
+  317/1568                      http    cf=5001   dl=-      X
+  318/1568                      http    cf=-      dl=-      X
+  319/1568                      http    cf=-      dl=-      X
+  320/1568                      http    cf=-      dl=-      X
+  321/1568                      http    cf=5001   dl=-      X
+  322/1568                      http    cf=-      dl=-      X
+  323/1568                      http    cf=-      dl=-      X
+  324/1568                      http    cf=-      dl=-      X
+  325/1568                      http    cf=-      dl=-      X
+  326/1568                      http    cf=-      dl=-      X
+  327/1568                      http    cf=-      dl=-      X
+  328/1568                      http    cf=-      dl=-      X
+  329/1568                      http    cf=-      dl=-      X
+  330/1568                      http    cf=-      dl=-      X
+  331/1568                      http    cf=-      dl=-      X
+  332/1568                      http    cf=5001   dl=-      X
+  333/1568                      http    cf=-      dl=-      X
+  334/1568                      http    cf=3408   dl=31     OK
+  335/1568                      http    cf=-      dl=-      X
+  336/1568                      http    cf=-      dl=-      X
+  337/1568                      http    cf=-      dl=-      X
+  338/1568                      http    cf=-      dl=-      X
+  339/1568                      http    cf=-      dl=-      X
+  340/1568                      http    cf=-      dl=-      X
+  341/1568                      http    cf=-      dl=-      X
+  342/1568                      http    cf=-      dl=-      X
+  343/1568                      http    cf=-      dl=-      X
+  344/1568                      http    cf=-      dl=-      X
+  345/1568                      http    cf=1915   dl=25     OK
+  346/1568                      http    cf=-      dl=-      X
+  347/1568                      http    cf=327    dl=66     OK
+  348/1568                      http    cf=-      dl=-      X
+  349/1568                      http    cf=-      dl=-      X
+  350/1568                      http    cf=-      dl=-      X
+  351/1568                      http    cf=-      dl=-      X
+  352/1568                      http    cf=-      dl=-      X
+  353/1568                      http    cf=-      dl=-      X
+  354/1568                      http    cf=-      dl=-      X
+  355/1568                      http    cf=-      dl=-      X
+  356/1568                      http    cf=-      dl=-      X
+  357/1568                      http    cf=-      dl=-      X
+  358/1568                      http    cf=-      dl=-      X
+  359/1568                      http    cf=-      dl=-      X
+  360/1568                      http    cf=-      dl=-      X
+  361/1568                      http    cf=-      dl=-      X
+  362/1568                      http    cf=-      dl=-      X
+  363/1568                      http    cf=-      dl=-      X
+  364/1568                      http    cf=-      dl=-      X
+  365/1568                      http    cf=-      dl=-      X
+  366/1568                      http    cf=-      dl=-      X
+  367/1568                      http    cf=-      dl=-      X
+  368/1568                      http    cf=-      dl=-      X
+  369/1568                      http    cf=-      dl=-      X
+  370/1568                      http    cf=-      dl=-      X
+  371/1568                      http    cf=-      dl=-      X
+  372/1568                      http    cf=-      dl=-      X
+  373/1568                      http    cf=-      dl=-      X
+  374/1568                      http    cf=-      dl=-      X
+  375/1568                      http    cf=-      dl=-      X
+  376/1568                      http    cf=-      dl=-      X
+  377/1568                      http    cf=-      dl=-      X
+  378/1568                      http    cf=-      dl=-      X
+  379/1568                      http    cf=-      dl=-      X
+  380/1568                      http    cf=-      dl=-      X
+  381/1568                      http    cf=-      dl=-      X
+  382/1568                      http    cf=-      dl=-      X
+  383/1568                      http    cf=-      dl=-      X
+  384/1568                      http    cf=-      dl=-      X
+  385/1568                      http    cf=-      dl=-      X
+  386/1568                      http    cf=-      dl=-      X
+  387/1568                      http    cf=-      dl=-      X
+  388/1568                      http    cf=4775   dl=-      X
+  389/1568                      http    cf=-      dl=-      X
+  390/1568                      http    cf=-      dl=-      X
+  391/1568                      http    cf=-      dl=-      X
+  392/1568                      http    cf=-      dl=-      X
+  393/1568                      http    cf=-      dl=-      X
+  394/1568                      http    cf=-      dl=-      X
+  395/1568                      http    cf=-      dl=-      X
+  396/1568                      http    cf=-      dl=-      X
+  397/1568                      http    cf=-      dl=-      X
+  398/1568                      http    cf=-      dl=-      X
+  399/1568                      http    cf=-      dl=-      X
+  400/1568                      http    cf=-      dl=-      X
+  401/1568                      http    cf=-      dl=-      X
+  402/1568                      http    cf=-      dl=-      X
+  403/1568                      http    cf=-      dl=-      X
+  404/1568                      http    cf=2546   dl=38     OK
+  405/1568                      http    cf=-      dl=-      X
+  406/1568                      http    cf=-      dl=-      X
+  407/1568                      http    cf=4422   dl=22     OK
+  408/1568                      http    cf=619    dl=28     OK
+  409/1568                      http    cf=5001   dl=-      X
+  410/1568                      http    cf=-      dl=-      X
+  411/1568                      http    cf=-      dl=-      X
+  412/1568                      http    cf=-      dl=-      X
+  413/1568                      http    cf=-      dl=-      X
+  414/1568                      http    cf=-      dl=-      X
+  415/1568                      http    cf=-      dl=-      X
+  416/1568                      http    cf=-      dl=-      X
+  417/1568                      http    cf=-      dl=-      X
+  418/1568                      http    cf=-      dl=-      X
+  419/1568                      http    cf=-      dl=-      X
+  420/1568                      http    cf=-      dl=-      X
+  421/1568                      http    cf=-      dl=-      X
+  422/1568                      http    cf=-      dl=-      X
+  423/1568                      http    cf=-      dl=-      X
+  424/1568                      http    cf=-      dl=-      X
+  425/1568                      http    cf=-      dl=-      X
+  426/1568                      http    cf=-      dl=-      X
+  427/1568                      http    cf=-      dl=-      X
+  428/1568                      http    cf=5000   dl=-      X
+  429/1568                      http    cf=-      dl=-      X
+  430/1568                      http    cf=-      dl=-      X
+  431/1568                      http    cf=-      dl=-      X
+  432/1568                      http    cf=-      dl=-      X
+  433/1568                      http    cf=-      dl=-      X
+  434/1568                      http    cf=5000   dl=-      X
+  435/1568                      http    cf=-      dl=-      X
+  436/1568                      http    cf=-      dl=-      X
+  437/1568                      http    cf=-      dl=-      X
+  438/1568                      http    cf=-      dl=-      X
+  439/1568                      http    cf=-      dl=-      X
+  440/1568                      http    cf=-      dl=-      X
+  441/1568                      http    cf=-      dl=-      X
+  442/1568                      http    cf=-      dl=-      X
+  443/1568                      http    cf=-      dl=-      X
+  444/1568                      http    cf=-      dl=-      X
+  445/1568                      http    cf=-      dl=-      X
+  446/1568                      http    cf=-      dl=-      X
+  447/1568                      http    cf=-      dl=-      X
+  448/1568                      http    cf=-      dl=-      X
+  449/1568                      http    cf=-      dl=-      X
+  450/1568                      http    cf=-      dl=-      X
+  451/1568                      http    cf=-      dl=-      X
+  452/1568                      http    cf=-      dl=-      X
+  453/1568                      http    cf=-      dl=-      X
+  454/1568                      http    cf=-      dl=-      X
+  455/1568                      http    cf=-      dl=-      X
+  456/1568                      http    cf=-      dl=-      X
+  457/1568                      http    cf=-      dl=-      X
+  458/1568                      http    cf=-      dl=-      X
+  459/1568                      http    cf=-      dl=-      X
+  460/1568                      http    cf=-      dl=-      X
+  461/1568                      http    cf=-      dl=-      X
+  462/1568                      http    cf=-      dl=-      X
+  463/1568                      http    cf=-      dl=-      X
+  464/1568                      http    cf=-      dl=-      X
+  465/1568                      http    cf=-      dl=-      X
+  466/1568                      http    cf=-      dl=-      X
+  467/1568                      http    cf=-      dl=-      X
+  468/1568                      http    cf=-      dl=-      X
+  469/1568                      http    cf=-      dl=-      X
+  470/1568                      http    cf=-      dl=-      X
+  471/1568                      http    cf=-      dl=-      X
+  472/1568                      http    cf=-      dl=-      X
+  473/1568                      http    cf=-      dl=-      X
+  474/1568                      http    cf=-      dl=-      X
+  475/1568                      http    cf=-      dl=-      X
+  476/1568                      http    cf=-      dl=-      X
+  477/1568                      http    cf=197    dl=-      X
+  478/1568                      http    cf=-      dl=-      X
+  479/1568                      http    cf=-      dl=-      X
+  480/1568                      http    cf=-      dl=-      X
+  481/1568                      http    cf=-      dl=-      X
+  482/1568                      http    cf=-      dl=-      X
+  483/1568                      http    cf=5001   dl=-      X
+  484/1568                      http    cf=-      dl=-      X
+  485/1568                      http    cf=-      dl=-      X
+  486/1568                      http    cf=-      dl=-      X
+  487/1568                      http    cf=-      dl=-      X
+  488/1568                      http    cf=-      dl=-      X
+  489/1568                      http    cf=-      dl=-      X
+  490/1568                      http    cf=-      dl=-      X
+  491/1568                      http    cf=-      dl=-      X
+  492/1568                      http    cf=-      dl=-      X
+  493/1568                      http    cf=5000   dl=-      X
+  494/1568                      http    cf=-      dl=-      X
+  495/1568                      http    cf=-      dl=-      X
+  496/1568                      http    cf=-      dl=-      X
+  497/1568                      http    cf=-      dl=-      X
+  498/1568                      http    cf=-      dl=-      X
+  499/1568                      http    cf=-      dl=-      X
+  500/1568                      http    cf=-      dl=-      X
+  501/1568                      http    cf=-      dl=-      X
+  502/1568                      http    cf=-      dl=-      X
+  503/1568                      http    cf=1644   dl=-      X
+  504/1568                      http    cf=4312   dl=-      X
+  505/1568                      http    cf=-      dl=-      X
+  506/1568                      http    cf=-      dl=-      X
+  507/1568                      http    cf=-      dl=-      X
+  508/1568                      http    cf=-      dl=-      X
+  509/1568                      http    cf=-      dl=-      X
+  510/1568                      http    cf=5001   dl=-      X
+  511/1568                      http    cf=-      dl=-      X
+  512/1568                      http    cf=-      dl=-      X
+  513/1568                      http    cf=-      dl=-      X
+  514/1568                      http    cf=-      dl=-      X
+  515/1568                      http    cf=-      dl=-      X
+  516/1568                      http    cf=-      dl=-      X
+  517/1568                      http    cf=-      dl=-      X
+  518/1568                      http    cf=-      dl=-      X
+  519/1568                      http    cf=-      dl=-      X
+  520/1568                      http    cf=-      dl=-      X
+  521/1568                      http    cf=-      dl=-      X
+  522/1568                      http    cf=-      dl=-      X
+  523/1568                      http    cf=-      dl=-      X
+  524/1568                      http    cf=-      dl=-      X
+  525/1568                      http    cf=-      dl=-      X
+  526/1568                      http    cf=-      dl=-      X
+  527/1568                      http    cf=-      dl=-      X
+  528/1568                      http    cf=-      dl=-      X
+  529/1568                      http    cf=-      dl=-      X
+  530/1568                      http    cf=-      dl=-      X
+  531/1568                      http    cf=-      dl=-      X
+  532/1568                      http    cf=-      dl=-      X
+  533/1568                      http    cf=-      dl=-      X
+  534/1568                      http    cf=-      dl=-      X
+  535/1568                      http    cf=-      dl=-      X
+  536/1568                      http    cf=-      dl=-      X
+  537/1568                      http    cf=-      dl=-      X
+  538/1568                      http    cf=-      dl=-      X
+  539/1568                      http    cf=5001   dl=-      X
+  540/1568                      http    cf=-      dl=-      X
+  541/1568                      http    cf=-      dl=-      X
+  542/1568                      http    cf=-      dl=-      X
+  543/1568                      http    cf=-      dl=-      X
+  544/1568                      http    cf=-      dl=-      X
+  545/1568                      http    cf=-      dl=-      X
+  546/1568                      http    cf=-      dl=-      X
+  547/1568                      http    cf=-      dl=-      X
+  548/1568                      http    cf=-      dl=-      X
+  549/1568                      http    cf=-      dl=-      X
+  550/1568                      http    cf=-      dl=-      X
+  551/1568                      http    cf=-      dl=-      X
+  552/1568                      http    cf=5001   dl=-      X
+  553/1568                      http    cf=-      dl=-      X
+  554/1568                      http    cf=-      dl=-      X
+  555/1568                      http    cf=-      dl=-      X
+  556/1568                      http    cf=-      dl=-      X
+  557/1568                      http    cf=-      dl=-      X
+  558/1568                      http    cf=-      dl=-      X
+  559/1568                      http    cf=-      dl=-      X
+  560/1568                      http    cf=-      dl=-      X
+  561/1568                      http    cf=-      dl=-      X
+  562/1568                      http    cf=-      dl=-      X
+  563/1568                      http    cf=-      dl=-      X
+  564/1568                      http    cf=-      dl=-      X
+  565/1568                      http    cf=-      dl=-      X
+  566/1568                      http    cf=-      dl=-      X
+  567/1568                      http    cf=-      dl=-      X
+  568/1568                      http    cf=-      dl=-      X
+  569/1568                      http    cf=-      dl=-      X
+  570/1568                      http    cf=-      dl=-      X
+  571/1568                      http    cf=-      dl=-      X
+  572/1568                      http    cf=-      dl=-      X
+  573/1568                      http    cf=-      dl=-      X
+  574/1568                      http    cf=-      dl=-      X
+  575/1568                      http    cf=-      dl=-      X
+  576/1568                      http    cf=-      dl=-      X
+  577/1568                      http    cf=-      dl=-      X
+  578/1568                      http    cf=-      dl=-      X
+  579/1568                      http    cf=-      dl=-      X
+  580/1568                      http    cf=-      dl=-      X
+  581/1568                      http    cf=-      dl=-      X
+  582/1568                      http    cf=-      dl=-      X
+  583/1568                      http    cf=-      dl=-      X
+  584/1568                      http    cf=-      dl=-      X
+  585/1568                      http    cf=-      dl=-      X
+  586/1568                      http    cf=-      dl=-      X
+  587/1568                      http    cf=-      dl=-      X
+  588/1568                      http    cf=-      dl=-      X
+  589/1568                      http    cf=-      dl=-      X
+  590/1568                      http    cf=-      dl=-      X
+  591/1568                      http    cf=-      dl=-      X
+  592/1568                      http    cf=-      dl=-      X
+  593/1568                      http    cf=-      dl=-      X
+  594/1568                      http    cf=-      dl=-      X
+  595/1568                      http    cf=-      dl=-      X
+  596/1568                      http    cf=-      dl=-      X
+  597/1568                      http    cf=-      dl=-      X
+  598/1568                      http    cf=-      dl=-      X
+  599/1568                      http    cf=-      dl=-      X
+  600/1568                      http    cf=-      dl=-      X
+  601/1568                      http    cf=-      dl=-      X
+  602/1568                      http    cf=-      dl=-      X
+  603/1568                      http    cf=-      dl=-      X
+  604/1568                      http    cf=-      dl=-      X
+  605/1568                      http    cf=-      dl=-      X
+  606/1568                      http    cf=-      dl=-      X
+  607/1568                      http    cf=-      dl=-      X
+  608/1568                      http    cf=-      dl=-      X
+  609/1568                      http    cf=-      dl=-      X
+  610/1568                      http    cf=-      dl=-      X
+  611/1568                      http    cf=-      dl=-      X
+  612/1568                      http    cf=-      dl=-      X
+  613/1568                      http    cf=-      dl=-      X
+  614/1568                      http    cf=-      dl=-      X
+  615/1568                      http    cf=-      dl=-      X
+  616/1568                      http    cf=-      dl=-      X
+  617/1568                      http    cf=-      dl=-      X
+  618/1568                      http    cf=-      dl=-      X
+  619/1568                      http    cf=-      dl=-      X
+  620/1568                      http    cf=-      dl=-      X
+  621/1568                      http    cf=-      dl=-      X
+  622/1568                      http    cf=-      dl=-      X
+  623/1568                      http    cf=-      dl=-      X
+  624/1568                      http    cf=-      dl=-      X
+  625/1568                      http    cf=-      dl=-      X
+  626/1568                      http    cf=-      dl=-      X
+  627/1568                      http    cf=-      dl=-      X
+  628/1568                      http    cf=-      dl=-      X
+  629/1568                      http    cf=-      dl=-      X
+  630/1568                      http    cf=-      dl=-      X
+  631/1568                      http    cf=5000   dl=-      X
+  632/1568                      http    cf=-      dl=-      X
+  633/1568                      http    cf=-      dl=-      X
+  634/1568                      http    cf=-      dl=-      X
+  635/1568                      http    cf=-      dl=-      X
+  636/1568                      http    cf=-      dl=-      X
+  637/1568                      http    cf=-      dl=-      X
+  638/1568                      http    cf=-      dl=-      X
+  639/1568                      http    cf=-      dl=-      X
+  640/1568                      http    cf=-      dl=-      X
+  641/1568                      http    cf=-      dl=-      X
+  642/1568                      http    cf=-      dl=-      X
+  643/1568                      http    cf=-      dl=-      X
+  644/1568                      http    cf=-      dl=-      X
+  645/1568                      http    cf=-      dl=-      X
+  646/1568                      http    cf=-      dl=-      X
+  647/1568                      http    cf=-      dl=-      X
+  648/1568                      http    cf=-      dl=-      X
+  649/1568                      http    cf=-      dl=-      X
+  650/1568                      http    cf=-      dl=-      X
+  651/1568                      http    cf=-      dl=-      X
+  652/1568                      http    cf=-      dl=-      X
+  653/1568                      http    cf=-      dl=-      X
+  654/1568                      http    cf=-      dl=-      X
+  655/1568                      http    cf=-      dl=-      X
+  656/1568                      http    cf=-      dl=-      X
+  657/1568                      http    cf=-      dl=-      X
+  658/1568                      http    cf=-      dl=-      X
+  659/1568                      http    cf=-      dl=-      X
+  660/1568                      http    cf=-      dl=-      X
+  661/1568                      http    cf=2112   dl=-      X
+  662/1568                      http    cf=-      dl=-      X
+  663/1568                      http    cf=-      dl=-      X
+  664/1568                      http    cf=-      dl=-      X
+  665/1568                      http    cf=3298   dl=-      X
+  666/1568                      http    cf=-      dl=-      X
+  667/1568                      http    cf=-      dl=-      X
+  668/1568                      http    cf=-      dl=-      X
+  669/1568                      http    cf=-      dl=-      X
+  670/1568                      http    cf=-      dl=-      X
+  671/1568                      http    cf=-      dl=-      X
+  672/1568                      http    cf=-      dl=-      X
+  673/1568                      http    cf=-      dl=-      X
+  674/1568                      http    cf=-      dl=-      X
+  675/1568                      http    cf=-      dl=-      X
+  676/1568                      http    cf=-      dl=-      X
+  677/1568                      http    cf=-      dl=-      X
+  678/1568                      http    cf=-      dl=-      X
+  679/1568                      http    cf=-      dl=-      X
+  680/1568                      http    cf=-      dl=-      X
+  681/1568                      http    cf=-      dl=-      X
+  682/1568                      http    cf=-      dl=-      X
+  683/1568                      http    cf=-      dl=-      X
+  684/1568                      http    cf=-      dl=-      X
+  685/1568                      http    cf=-      dl=-      X
+  686/1568                      http    cf=-      dl=-      X
+  687/1568                      http    cf=-      dl=-      X
+  688/1568                      http    cf=-      dl=-      X
+  689/1568                      http    cf=-      dl=-      X
+  690/1568                      http    cf=-      dl=-      X
+  691/1568                      http    cf=-      dl=-      X
+  692/1568                      http    cf=-      dl=-      X
+  693/1568                      http    cf=-      dl=-      X
+  694/1568                      http    cf=-      dl=-      X
+  695/1568                      http    cf=-      dl=-      X
+  696/1568                      http    cf=-      dl=-      X
+  697/1568                      http    cf=-      dl=-      X
+  698/1568                      http    cf=-      dl=-      X
+  699/1568                      http    cf=-      dl=-      X
+  700/1568                      http    cf=-      dl=-      X
+  701/1568                      http    cf=-      dl=-      X
+  702/1568                      http    cf=-      dl=-      X
+  703/1568                      http    cf=-      dl=-      X
+  704/1568                      http    cf=-      dl=-      X
+  705/1568                      http    cf=-      dl=-      X
+  706/1568                      http    cf=-      dl=-      X
+  707/1568                      http    cf=-      dl=-      X
+  708/1568                      http    cf=-      dl=-      X
+  709/1568                      http    cf=-      dl=-      X
+  710/1568                      http    cf=-      dl=-      X
+  711/1568                      http    cf=-      dl=-      X
+  712/1568                      http    cf=-      dl=-      X
+  713/1568                      http    cf=-      dl=-      X
+  714/1568                      http    cf=-      dl=-      X
+  715/1568                      http    cf=-      dl=-      X
+  716/1568                      http    cf=-      dl=-      X
+  717/1568                      http    cf=-      dl=-      X
+  718/1568                      http    cf=-      dl=-      X
+  719/1568                      http    cf=-      dl=-      X
+  720/1568                      http    cf=-      dl=-      X
+  721/1568                      http    cf=-      dl=-      X
+  722/1568                      http    cf=-      dl=-      X
+  723/1568                      http    cf=-      dl=-      X
+  724/1568                      http    cf=-      dl=-      X
+  725/1568                      http    cf=-      dl=-      X
+  726/1568                      http    cf=-      dl=-      X
+  727/1568                      http    cf=-      dl=-      X
+  728/1568                      http    cf=-      dl=-      X
+  729/1568                      http    cf=-      dl=-      X
+  730/1568                      http    cf=-      dl=-      X
+  731/1568                      http    cf=-      dl=-      X
+  732/1568                      http    cf=5001   dl=12     OK
+  733/1568                      http    cf=-      dl=-      X
+  734/1568                      http    cf=-      dl=-      X
+  735/1568                      http    cf=-      dl=-      X
+  736/1568                      http    cf=-      dl=-      X
+  737/1568                      http    cf=-      dl=-      X
+  738/1568                      http    cf=-      dl=-      X
+  739/1568                      http    cf=-      dl=-      X
+  740/1568                      http    cf=-      dl=-      X
+  741/1568                      http    cf=-      dl=-      X
+  742/1568                      http    cf=-      dl=-      X
+  743/1568                      http    cf=-      dl=-      X
+  744/1568                      http    cf=-      dl=-      X
+  745/1568                      http    cf=-      dl=-      X
+  746/1568                      http    cf=-      dl=-      X
+  747/1568                      http    cf=-      dl=-      X
+  748/1568                      http    cf=-      dl=-      X
+  749/1568                      http    cf=-      dl=-      X
+  750/1568                      http    cf=-      dl=-      X
+  751/1568                      http    cf=-      dl=-      X
+  752/1568                      http    cf=-      dl=-      X
+  753/1568                      http    cf=-      dl=-      X
+  754/1568                      http    cf=-      dl=-      X
+  755/1568                      http    cf=-      dl=-      X
+  756/1568                      http    cf=-      dl=-      X
+  757/1568                      http    cf=-      dl=-      X
+  758/1568                      http    cf=-      dl=-      X
+  759/1568                      http    cf=-      dl=-      X
+  760/1568                      http    cf=-      dl=-      X
+  761/1568                      http    cf=-      dl=-      X
+  762/1568                      http    cf=-      dl=-      X
+  763/1568                      http    cf=-      dl=-      X
+  764/1568                      http    cf=-      dl=-      X
+  765/1568                      http    cf=-      dl=-      X
+  766/1568                      http    cf=-      dl=-      X
+  767/1568                      http    cf=-      dl=-      X
+  768/1568                      http    cf=-      dl=-      X
+  769/1568                      http    cf=-      dl=-      X
+  770/1568                      http    cf=-      dl=-      X
+  771/1568                      http    cf=-      dl=-      X
+  772/1568                      http    cf=-      dl=-      X
+  773/1568                      http    cf=1990   dl=-      X
+  774/1568                      http    cf=-      dl=-      X
+  775/1568                      http    cf=-      dl=-      X
+  776/1568                      http    cf=-      dl=-      X
+  777/1568                      http    cf=-      dl=-      X
+  778/1568                      http    cf=-      dl=-      X
+  779/1568                      http    cf=-      dl=-      X
+  780/1568                      http    cf=-      dl=-      X
+  781/1568                      http    cf=-      dl=-      X
+  782/1568                      http    cf=-      dl=-      X
+  783/1568                      http    cf=-      dl=-      X
+  784/1568                      http    cf=-      dl=-      X
+  785/1568                      http    cf=-      dl=-      X
+  786/1568                      http    cf=-      dl=-      X
+  787/1568                      http    cf=-      dl=-      X
+  788/1568                      http    cf=-      dl=-      X
+  789/1568                      http    cf=-      dl=-      X
+  790/1568                      http    cf=-      dl=-      X
+  791/1568                      http    cf=4952   dl=-      X
+  792/1568                      http    cf=-      dl=-      X
+  793/1568                      http    cf=-      dl=-      X
+  794/1568                      http    cf=-      dl=-      X
+  795/1568                      http    cf=-      dl=-      X
+  796/1568                      http    cf=-      dl=-      X
+  797/1568                      http    cf=-      dl=-      X
+  798/1568                      http    cf=-      dl=-      X
+  799/1568                      http    cf=-      dl=-      X
+  800/1568                      http    cf=-      dl=-      X
+  801/1568                      http    cf=-      dl=-      X
+  802/1568                      http    cf=-      dl=-      X
+  803/1568                      http    cf=-      dl=-      X
+  804/1568                      http    cf=-      dl=-      X
+  805/1568                      http    cf=-      dl=-      X
+  806/1568                      http    cf=-      dl=-      X
+  807/1568                      http    cf=-      dl=-      X
+  808/1568                      http    cf=4822   dl=-      X
+  809/1568                      http    cf=-      dl=-      X
+  810/1568                      http    cf=-      dl=-      X
+  811/1568                      http    cf=-      dl=-      X
+  812/1568                      http    cf=-      dl=-      X
+  813/1568                      http    cf=-      dl=-      X
+  814/1568                      http    cf=-      dl=-      X
+  815/1568                      http    cf=-      dl=-      X
+  816/1568                      http    cf=2736   dl=-      X
+  817/1568                      http    cf=-      dl=-      X
+  818/1568                      http    cf=-      dl=-      X
+  819/1568                      http    cf=-      dl=-      X
+  820/1568                      http    cf=5001   dl=27     OK
+  821/1568                      http    cf=-      dl=-      X
+  822/1568                      http    cf=-      dl=-      X
+  823/1568                      http    cf=-      dl=-      X
+  824/1568                      http    cf=5502   dl=-      X
+  825/1568                      http    cf=-      dl=-      X
+  826/1568                      http    cf=-      dl=-      X
+  827/1568                      http    cf=-      dl=-      X
+  828/1568                      http    cf=-      dl=-      X
+  829/1568                      http    cf=-      dl=-      X
+  830/1568                      http    cf=-      dl=-      X
+  831/1568                      http    cf=-      dl=-      X
+  832/1568                      http    cf=-      dl=-      X
+  833/1568                      http    cf=-      dl=-      X
+  834/1568                      http    cf=-      dl=-      X
+  835/1568                      http    cf=-      dl=-      X
+  836/1568                      http    cf=-      dl=-      X
+  837/1568                      http    cf=-      dl=-      X
+  838/1568                      http    cf=-      dl=-      X
+  839/1568                      http    cf=-      dl=-      X
+  840/1568                      http    cf=-      dl=-      X
+  841/1568                      http    cf=5001   dl=19     OK
+  842/1568                      http    cf=-      dl=-      X
+  843/1568                      http    cf=-      dl=-      X
+  844/1568                      http    cf=-      dl=-      X
+  845/1568                      http    cf=-      dl=-      X
+  846/1568                      http    cf=-      dl=-      X
+  847/1568                      http    cf=-      dl=-      X
+  848/1568                      http    cf=-      dl=-      X
+  849/1568                      http    cf=-      dl=-      X
+  850/1568                      http    cf=-      dl=-      X
+  851/1568                      http    cf=-      dl=-      X
+  852/1568                      http    cf=-      dl=-      X
+  853/1568                      http    cf=-      dl=-      X
+  854/1568                      http    cf=-      dl=-      X
+  855/1568                      http    cf=-      dl=-      X
+  856/1568                      http    cf=5001   dl=34     OK
+  857/1568                      http    cf=-      dl=-      X
+  858/1568                      http    cf=-      dl=-      X
+  859/1568                      http    cf=-      dl=-      X
+  860/1568                      http    cf=-      dl=-      X
+  861/1568                      http    cf=-      dl=-      X
+  862/1568                      http    cf=-      dl=-      X
+  863/1568                      http    cf=-      dl=-      X
+  864/1568                      http    cf=-      dl=-      X
+  865/1568                      http    cf=-      dl=-      X
+  866/1568                      http    cf=-      dl=-      X
+  867/1568                      http    cf=-      dl=-      X
+  868/1568                      http    cf=-      dl=-      X
+  869/1568                      http    cf=-      dl=-      X
+  870/1568                      http    cf=-      dl=-      X
+  871/1568                      http    cf=-      dl=-      X
+  872/1568                      http    cf=-      dl=-      X
+  873/1568                      http    cf=-      dl=-      X
+  874/1568                      http    cf=-      dl=-      X
+  875/1568                      http    cf=-      dl=-      X
+  876/1568                      http    cf=-      dl=-      X
+  877/1568                      http    cf=-      dl=-      X
+  878/1568                      http    cf=-      dl=-      X
+  879/1568                      http    cf=-      dl=-      X
+  880/1568                      http    cf=-      dl=-      X
+  881/1568                      http    cf=-      dl=-      X
+  882/1568                      http    cf=-      dl=-      X
+  883/1568                      http    cf=-      dl=-      X
+  884/1568                      http    cf=-      dl=-      X
+  885/1568                      http    cf=-      dl=-      X
+  886/1568                      http    cf=-      dl=-      X
+  887/1568                      http    cf=-      dl=-      X
+  888/1568                      http    cf=-      dl=-      X
+  889/1568                      http    cf=-      dl=-      X
+  890/1568                      http    cf=-      dl=-      X
+  891/1568                      http    cf=-      dl=-      X
+  892/1568                      http    cf=-      dl=-      X
+  893/1568                      http    cf=-      dl=-      X
+  894/1568                      http    cf=-      dl=-      X
+  895/1568                      http    cf=-      dl=-      X
+  896/1568                      http    cf=-      dl=-      X
+  897/1568                      http    cf=-      dl=-      X
+  898/1568                      http    cf=-      dl=-      X
+  899/1568                      http    cf=-      dl=-      X
+  900/1568                      http    cf=-      dl=-      X
+  901/1568                      http    cf=-      dl=-      X
+  902/1568                      http    cf=4331   dl=-      X
+  903/1568                      http    cf=-      dl=-      X
+  904/1568                      http    cf=-      dl=-      X
+  905/1568                      http    cf=-      dl=-      X
+  906/1568                      http    cf=-      dl=-      X
+  907/1568                      http    cf=-      dl=-      X
+  908/1568                      http    cf=-      dl=-      X
+  909/1568                      http    cf=-      dl=-      X
+  910/1568                      http    cf=-      dl=-      X
+  911/1568                      http    cf=-      dl=-      X
+  912/1568                      http    cf=-      dl=-      X
+  913/1568                      http    cf=-      dl=-      X
+  914/1568                      http    cf=-      dl=-      X
+  915/1568                      http    cf=-      dl=-      X
+  916/1568                      http    cf=5001   dl=-      X
+  917/1568                      http    cf=-      dl=-      X
+  918/1568                      http    cf=-      dl=-      X
+  919/1568                      http    cf=-      dl=-      X
+  920/1568                      http    cf=-      dl=-      X
+  921/1568                      http    cf=-      dl=-      X
+  922/1568                      http    cf=-      dl=-      X
+  923/1568                      http    cf=-      dl=-      X
+  924/1568                      http    cf=-      dl=-      X
+  925/1568                      http    cf=-      dl=-      X
+  926/1568                      http    cf=-      dl=-      X
+  927/1568                      http    cf=-      dl=-      X
+  928/1568                      http    cf=-      dl=-      X
+  929/1568                      http    cf=-      dl=-      X
+  930/1568                      http    cf=-      dl=-      X
+  931/1568                      http    cf=-      dl=-      X
+  932/1568                      http    cf=-      dl=-      X
+  933/1568                      http    cf=-      dl=-      X
+  934/1568                      http    cf=-      dl=-      X
+  935/1568                      http    cf=-      dl=-      X
+  936/1568                      http    cf=-      dl=-      X
+  937/1568                      http    cf=-      dl=-      X
+  938/1568                      http    cf=-      dl=-      X
+  939/1568                      http    cf=-      dl=-      X
+  940/1568                      http    cf=-      dl=-      X
+  941/1568                      http    cf=-      dl=-      X
+  942/1568                      http    cf=-      dl=-      X
+  943/1568                      http    cf=-      dl=-      X
+  944/1568                      http    cf=-      dl=-      X
+  945/1568                      http    cf=-      dl=-      X
+  946/1568                      http    cf=-      dl=-      X
+  947/1568                      http    cf=-      dl=-      X
+  948/1568                      http    cf=-      dl=-      X
+  949/1568                      http    cf=-      dl=-      X
+  950/1568                      http    cf=-      dl=-      X
+  951/1568                      http    cf=-      dl=-      X
+  952/1568                      http    cf=-      dl=-      X
+  953/1568                      http    cf=5000   dl=-      X
+  954/1568                      http    cf=-      dl=-      X
+  955/1568                      http    cf=-      dl=-      X
+  956/1568                      http    cf=-      dl=-      X
+  957/1568                      http    cf=-      dl=-      X
+  958/1568                      http    cf=-      dl=-      X
+  959/1568                      http    cf=-      dl=-      X
+  960/1568                      http    cf=-      dl=-      X
+  961/1568                      http    cf=-      dl=-      X
+  962/1568                      http    cf=-      dl=-      X
+  963/1568                      http    cf=-      dl=-      X
+  964/1568                      http    cf=-      dl=-      X
+  965/1568                      http    cf=-      dl=-      X
+  966/1568                      http    cf=-      dl=-      X
+  967/1568                      http    cf=-      dl=-      X
+  968/1568                      http    cf=-      dl=-      X
+  969/1568                      http    cf=-      dl=-      X
+  970/1568                      http    cf=-      dl=-      X
+  971/1568                      http    cf=-      dl=-      X
+  972/1568                      http    cf=-      dl=-      X
+  973/1568                      http    cf=-      dl=-      X
+  974/1568                      http    cf=-      dl=-      X
+  975/1568                      http    cf=-      dl=-      X
+  976/1568                      http    cf=-      dl=-      X
+  977/1568                      http    cf=-      dl=-      X
+  978/1568                      http    cf=-      dl=-      X
+  979/1568                      http    cf=-      dl=-      X
+  980/1568                      http    cf=-      dl=-      X
+  981/1568                      http    cf=-      dl=-      X
+  982/1568                      http    cf=-      dl=-      X
+  983/1568                      http    cf=-      dl=-      X
+  984/1568                      http    cf=-      dl=-      X
+  985/1568                      http    cf=-      dl=-      X
+  986/1568                      http    cf=-      dl=-      X
+  987/1568                      http    cf=-      dl=-      X
+  988/1568                      http    cf=-      dl=-      X
+  989/1568                      http    cf=-      dl=-      X
+  990/1568                      http    cf=-      dl=-      X
+  991/1568                      http    cf=-      dl=-      X
+  992/1568                      http    cf=-      dl=-      X
+  993/1568                      http    cf=-      dl=-      X
+  994/1568                      http    cf=-      dl=-      X
+  995/1568                      http    cf=-      dl=-      X
+  996/1568                      http    cf=-      dl=-      X
+  997/1568                      http    cf=-      dl=-      X
+  998/1568                      http    cf=-      dl=-      X
+  999/1568                      http    cf=-      dl=-      X
+  1000/1568                      http    cf=-      dl=-      X
+  1001/1568                      http    cf=3415   dl=-      X
+  1002/1568                      http    cf=-      dl=-      X
+  1003/1568                      http    cf=-      dl=-      X
+  1004/1568                      http    cf=-      dl=-      X
+  1005/1568                      http    cf=-      dl=-      X
+  1006/1568                      http    cf=-      dl=-      X
+  1007/1568                      http    cf=-      dl=-      X
+  1008/1568                      http    cf=-      dl=-      X
+  1009/1568                      http    cf=-      dl=-      X
+  1010/1568                      http    cf=-      dl=-      X
+  1011/1568                      http    cf=-      dl=-      X
+  1012/1568                      http    cf=-      dl=-      X
+  1013/1568                      http    cf=-      dl=-      X
+  1014/1568                      http    cf=4618   dl=-      X
+  1015/1568                      http    cf=-      dl=-      X
+  1016/1568                      http    cf=-      dl=-      X
+  1017/1568                      http    cf=-      dl=-      X
+  1018/1568                      http    cf=-      dl=-      X
+  1019/1568                      http    cf=-      dl=-      X
+  1020/1568                      http    cf=-      dl=-      X
+  1021/1568                      http    cf=-      dl=-      X
+  1022/1568                      http    cf=-      dl=-      X
+  1023/1568                      http    cf=-      dl=-      X
+  1024/1568                      http    cf=-      dl=-      X
+  1025/1568                      http    cf=5001   dl=-      X
+  1026/1568                      http    cf=-      dl=-      X
+  1027/1568                      http    cf=-      dl=-      X
+  1028/1568                      http    cf=-      dl=-      X
+  1029/1568                      http    cf=-      dl=-      X
+  1030/1568                      http    cf=-      dl=-      X
+  1031/1568                      http    cf=-      dl=-      X
+  1032/1568                      http    cf=-      dl=-      X
+  1033/1568                      http    cf=-      dl=-      X
+  1034/1568                      http    cf=-      dl=-      X
+  1035/1568                      http    cf=-      dl=-      X
+  1036/1568                      http    cf=-      dl=-      X
+  1037/1568                      http    cf=-      dl=-      X
+  1038/1568                      http    cf=-      dl=-      X
+  1039/1568                      http    cf=-      dl=-      X
+  1040/1568                      http    cf=-      dl=-      X
+  1041/1568                      http    cf=-      dl=-      X
+  1042/1568                      http    cf=-      dl=-      X
+  1043/1568                      http    cf=-      dl=-      X
+  1044/1568                      http    cf=-      dl=-      X
+  1045/1568                      http    cf=-      dl=-      X
+  1046/1568                      http    cf=-      dl=-      X
+  1047/1568                      http    cf=-      dl=-      X
+  1048/1568                      http    cf=-      dl=-      X
+  1049/1568                      http    cf=-      dl=-      X
+  1050/1568                      http    cf=-      dl=-      X
+  1051/1568                      http    cf=-      dl=-      X
+  1052/1568                      http    cf=-      dl=-      X
+  1053/1568                      http    cf=-      dl=-      X
+  1054/1568                      http    cf=-      dl=-      X
+  1055/1568                      http    cf=-      dl=-      X
+  1056/1568                      http    cf=-      dl=-      X
+  1057/1568                      http    cf=-      dl=-      X
+  1058/1568                      http    cf=-      dl=-      X
+  1059/1568                      http    cf=-      dl=-      X
+  1060/1568                      http    cf=-      dl=-      X
+  1061/1568                      http    cf=-      dl=-      X
+  1062/1568                      http    cf=5001   dl=-      X
+  1063/1568                      http    cf=-      dl=-      X
+  1064/1568                      http    cf=-      dl=-      X
+  1065/1568                      http    cf=-      dl=-      X
+  1066/1568                      http    cf=-      dl=-      X
+  1067/1568                      http    cf=-      dl=-      X
+  1068/1568                      http    cf=-      dl=-      X
+  1069/1568                      http    cf=-      dl=-      X
+  1070/1568                      http    cf=-      dl=-      X
+  1071/1568                      http    cf=-      dl=-      X
+  1072/1568                      http    cf=-      dl=-      X
+  1073/1568                      http    cf=-      dl=-      X
+  1074/1568                      http    cf=-      dl=-      X
+  1075/1568                      http    cf=-      dl=-      X
+  1076/1568                      http    cf=-      dl=-      X
+  1077/1568                      http    cf=-      dl=-      X
+  1078/1568                      http    cf=3291   dl=-      X
+  1079/1568                      http    cf=-      dl=-      X
+  1080/1568                      http    cf=-      dl=-      X
+  1081/1568                      http    cf=-      dl=-      X
+  1082/1568                      http    cf=-      dl=-      X
+  1083/1568                      http    cf=-      dl=-      X
+  1084/1568                      http    cf=-      dl=-      X
+  1085/1568                      http    cf=-      dl=-      X
+  1086/1568                      http    cf=-      dl=-      X
+  1087/1568                      http    cf=-      dl=-      X
+  1088/1568                      http    cf=-      dl=-      X
+  1089/1568                      http    cf=-      dl=-      X
+  1090/1568                      http    cf=-      dl=-      X
+  1091/1568                      http    cf=-      dl=-      X
+  1092/1568                      http    cf=-      dl=-      X
+  1093/1568                      http    cf=-      dl=-      X
+  1094/1568                      http    cf=-      dl=-      X
+  1095/1568                      http    cf=-      dl=-      X
+  1096/1568                      http    cf=-      dl=-      X
+  1097/1568                      http    cf=-      dl=-      X
+  1098/1568                      http    cf=-      dl=-      X
+  1099/1568                      http    cf=-      dl=-      X
+  1100/1568                      http    cf=-      dl=-      X
+  1101/1568                      http    cf=-      dl=-      X
+  1102/1568                      http    cf=-      dl=-      X
+  1103/1568                      http    cf=-      dl=-      X
+  1104/1568                      http    cf=-      dl=-      X
+  1105/1568                      http    cf=-      dl=-      X
+  1106/1568                      http    cf=-      dl=-      X
+  1107/1568                      http    cf=-      dl=-      X
+  1108/1568                      http    cf=-      dl=-      X
+  1109/1568                      http    cf=-      dl=-      X
+  1110/1568                      http    cf=-      dl=-      X
+  1111/1568                      http    cf=-      dl=-      X
+  1112/1568                      http    cf=-      dl=-      X
+  1113/1568                      http    cf=-      dl=-      X
+  1114/1568                      http    cf=-      dl=-      X
+  1115/1568                      http    cf=-      dl=-      X
+  1116/1568                      http    cf=-      dl=-      X
+  1117/1568                      http    cf=-      dl=-      X
+  1118/1568                      http    cf=-      dl=-      X
+  1119/1568                      http    cf=-      dl=-      X
+  1120/1568                      http    cf=-      dl=-      X
+  1121/1568                      http    cf=-      dl=-      X
+  1122/1568                      http    cf=-      dl=-      X
+  1123/1568                      http    cf=-      dl=-      X
+  1124/1568                      http    cf=-      dl=-      X
+  1125/1568                      http    cf=-      dl=-      X
+  1126/1568                      http    cf=-      dl=-      X
+  1127/1568                      http    cf=-      dl=-      X
+  1128/1568                      http    cf=-      dl=-      X
+  1129/1568                      http    cf=-      dl=-      X
+  1130/1568                      http    cf=-      dl=-      X
+  1131/1568                      http    cf=-      dl=-      X
+  1132/1568                      http    cf=-      dl=-      X
+  1133/1568                      http    cf=-      dl=-      X
+  1134/1568                      http    cf=-      dl=-      X
+  1135/1568                      http    cf=-      dl=-      X
+  1136/1568                      http    cf=-      dl=-      X
+  1137/1568                      http    cf=-      dl=-      X
+  1138/1568                      http    cf=-      dl=-      X
+  1139/1568                      http    cf=-      dl=-      X
+  1140/1568                      http    cf=-      dl=-      X
+  1141/1568                      http    cf=-      dl=-      X
+  1142/1568                      http    cf=-      dl=-      X
+  1143/1568                      http    cf=5001   dl=-      X
+  1144/1568                      http    cf=-      dl=-      X
+  1145/1568                      http    cf=-      dl=-      X
+  1146/1568                      http    cf=-      dl=-      X
+  1147/1568                      http    cf=-      dl=-      X
+  1148/1568                      http    cf=-      dl=-      X
+  1149/1568                      http    cf=-      dl=-      X
+  1150/1568                      http    cf=-      dl=-      X
+  1151/1568                      http    cf=-      dl=-      X
+  1152/1568                      http    cf=-      dl=-      X
+  1153/1568                      http    cf=-      dl=-      X
+  1154/1568                      http    cf=-      dl=-      X
+  1155/1568                      http    cf=-      dl=-      X
+  1156/1568                      http    cf=-      dl=-      X
+  1157/1568                      http    cf=-      dl=-      X
+  1158/1568                      http    cf=-      dl=-      X
+  1159/1568                      http    cf=-      dl=-      X
+  1160/1568                      http    cf=-      dl=-      X
+  1161/1568                      http    cf=-      dl=-      X
+  1162/1568                      http    cf=-      dl=-      X
+  1163/1568                      http    cf=-      dl=-      X
+  1164/1568                      http    cf=-      dl=-      X
+  1165/1568                      http    cf=-      dl=-      X
+  1166/1568                      http    cf=-      dl=-      X
+  1167/1568                      http    cf=-      dl=-      X
+  1168/1568                      http    cf=-      dl=-      X
+  1169/1568                      http    cf=-      dl=-      X
+  1170/1568                      http    cf=-      dl=-      X
+  1171/1568                      http    cf=-      dl=-      X
+  1172/1568                      http    cf=-      dl=-      X
+  1173/1568                      http    cf=-      dl=-      X
+  1174/1568                      http    cf=-      dl=-      X
+  1175/1568                      http    cf=-      dl=-      X
+  1176/1568                      http    cf=-      dl=-      X
+  1177/1568                      http    cf=-      dl=-      X
+  1178/1568                      http    cf=-      dl=-      X
+  1179/1568                      http    cf=-      dl=-      X
+  1180/1568                      http    cf=-      dl=-      X
+  1181/1568                      http    cf=-      dl=-      X
+  1182/1568                      http    cf=-      dl=-      X
+  1183/1568                      http    cf=-      dl=-      X
+  1184/1568                      http    cf=-      dl=-      X
+  1185/1568                      http    cf=-      dl=-      X
+  1186/1568                      http    cf=-      dl=-      X
+  1187/1568                      http    cf=-      dl=-      X
+  1188/1568                      http    cf=-      dl=-      X
+  1189/1568                      http    cf=-      dl=-      X
+  1190/1568                      http    cf=-      dl=-      X
+  1191/1568                      http    cf=-      dl=-      X
+  1192/1568                      http    cf=-      dl=-      X
+  1193/1568                      http    cf=-      dl=-      X
+  1194/1568                      http    cf=-      dl=-      X
+  1195/1568                      http    cf=-      dl=-      X
+  1196/1568                      http    cf=-      dl=-      X
+  1197/1568                      http    cf=-      dl=-      X
+  1198/1568                      http    cf=-      dl=-      X
+  1199/1568                      http    cf=-      dl=-      X
+  1200/1568                      http    cf=-      dl=-      X
+  1201/1568                      http    cf=-      dl=-      X
+  1202/1568                      http    cf=-      dl=-      X
+  1203/1568                      http    cf=-      dl=-      X
+  1204/1568                      http    cf=-      dl=-      X
+  1205/1568                      http    cf=-      dl=-      X
+  1206/1568                      http    cf=-      dl=-      X
+  1207/1568                      http    cf=-      dl=-      X
+  1208/1568                      http    cf=-      dl=-      X
+  1209/1568                      http    cf=-      dl=-      X
+  1210/1568                      http    cf=-      dl=-      X
+  1211/1568                      http    cf=-      dl=-      X
+  1212/1568                      http    cf=-      dl=-      X
+  1213/1568                      http    cf=-      dl=-      X
+  1214/1568                      http    cf=-      dl=-      X
+  1215/1568                      http    cf=-      dl=-      X
+  1216/1568                      http    cf=-      dl=-      X
+  1217/1568                      http    cf=-      dl=-      X
+  1218/1568                      http    cf=-      dl=-      X
+  1219/1568                      http    cf=-      dl=-      X
+  1220/1568                      http    cf=-      dl=-      X
+  1221/1568                      http    cf=-      dl=-      X
+  1222/1568                      http    cf=-      dl=-      X
+  1223/1568                      http    cf=-      dl=-      X
+  1224/1568                      http    cf=-      dl=-      X
+  1225/1568                      http    cf=-      dl=-      X
+  1226/1568                      http    cf=-      dl=-      X
+  1227/1568                      http    cf=-      dl=-      X
+  1228/1568                      http    cf=-      dl=-      X
+  1229/1568                      http    cf=-      dl=-      X
+  1230/1568                      http    cf=-      dl=-      X
+  1231/1568                      http    cf=-      dl=-      X
+  1232/1568                      http    cf=-      dl=-      X
+  1233/1568                      http    cf=-      dl=-      X
+  1234/1568                      http    cf=-      dl=-      X
+  1235/1568                      http    cf=-      dl=-      X
+  1236/1568                      http    cf=-      dl=-      X
+  1237/1568                      http    cf=-      dl=-      X
+  1238/1568                      http    cf=-      dl=-      X
+  1239/1568                      http    cf=-      dl=-      X
+  1240/1568                      http    cf=-      dl=-      X
+  1241/1568                      http    cf=-      dl=-      X
+  1242/1568                      http    cf=-      dl=-      X
+  1243/1568                      http    cf=-      dl=-      X
+  1244/1568                      http    cf=-      dl=-      X
+  1245/1568                      http    cf=-      dl=-      X
+  1246/1568 阿联酋-01               http    cf=-      dl=-      X
+  1247/1568 阿根廷-01               http    cf=-      dl=-      X
+  1248/1568 奥地利-01               http    cf=-      dl=-      X
+  1249/1568 阿根廷-02               http    cf=-      dl=-      X
+  1250/1568 阿根廷-03               http    cf=-      dl=-      X
+  1251/1568 奥地利-02               http    cf=-      dl=-      X
+  1252/1568 阿根廷-04               http    cf=-      dl=-      X
+  1253/1568 澳大利亚-01              http    cf=-      dl=-      X
+  1254/1568 澳大利亚-02              http    cf=-      dl=-      X
+  1255/1568 阿根廷-05               http    cf=-      dl=-      X
+  1256/1568 澳大利亚-03              http    cf=-      dl=-      X
+  1257/1568 阿根廷-06               http    cf=-      dl=-      X
+  1258/1568 澳大利亚-04              http    cf=-      dl=-      X
+  1259/1568 阿联酋-02               http    cf=-      dl=-      X
+  1260/1568 阿根廷-07               http    cf=-      dl=-      X
+  1261/1568 阿根廷-08               http    cf=-      dl=-      X
+  1262/1568 奥地利-03               http    cf=-      dl=-      X
+  1263/1568 澳大利亚-05              http    cf=-      dl=-      X
+  1264/1568 澳大利亚-06              http    cf=-      dl=-      X
+  1265/1568 澳大利亚-07              http    cf=-      dl=-      X
+  1266/1568 澳大利亚-08              http    cf=-      dl=-      X
+  1267/1568 比利时-01               http    cf=-      dl=-      X
+  1268/1568 澳大利亚-09              http    cf=-      dl=-      X
+  1269/1568 澳大利亚-10              http    cf=-      dl=-      X
+  1270/1568 澳大利亚-11              http    cf=-      dl=-      X
+  1271/1568 保加利亚-01              http    cf=-      dl=-      X
+  1272/1568 澳大利亚-12              http    cf=-      dl=-      X
+  1273/1568 澳大利亚-13              http    cf=-      dl=-      X
+  1274/1568 比利时-02               http    cf=-      dl=-      X
+  1275/1568 保加利亚-02              http    cf=-      dl=-      X
+  1276/1568 比利时-03               http    cf=-      dl=-      X
+  1277/1568 保加利亚-03              http    cf=-      dl=-      X
+  1278/1568 巴西-01                http    cf=-      dl=-      X
+  1279/1568 玻利维亚-01              http    cf=-      dl=-      X
+  1280/1568 比利时-04               http    cf=-      dl=-      X
+  1281/1568 巴西-02                http    cf=-      dl=-      X
+  1282/1568 巴西-03                http    cf=-      dl=-      X
+  1283/1568 巴西-04                http    cf=-      dl=-      X
+  1284/1568 白俄罗斯-01              http    cf=-      dl=-      X
+  1285/1568 巴西-05                http    cf=-      dl=-      X
+  1286/1568 加拿大-01               http    cf=-      dl=-      X
+  1287/1568 加拿大-02               http    cf=-      dl=-      X
+  1288/1568 加拿大-03               http    cf=-      dl=-      X
+  1289/1568 加拿大-04               http    cf=-      dl=-      X
+  1290/1568 瑞士-01                http    cf=-      dl=-      X
+  1291/1568 加拿大-05               http    cf=-      dl=-      X
+  1292/1568 加拿大-06               http    cf=-      dl=-      X
+  1293/1568 加拿大-07               http    cf=-      dl=-      X
+  1294/1568 瑞士-02                http    cf=-      dl=-      X
+  1295/1568 加拿大-08               http    cf=-      dl=-      X
+  1296/1568 Côte d'Ivoire-01     http    cf=-      dl=-      X
+  1297/1568 瑞士-03                http    cf=-      dl=-      X
+  1298/1568 智利-01                http    cf=-      dl=-      X
+  1299/1568 加拿大-09               http    cf=-      dl=-      X
+  1300/1568 瑞士-04                http    cf=-      dl=-      X
+  1301/1568 中国-01                http    cf=-      dl=-      X
+  1302/1568 智利-02                http    cf=-      dl=-      X
+  1303/1568 智利-03                http    cf=-      dl=-      X
+  1304/1568 哥伦比亚-01              http    cf=-      dl=-      X
+  1305/1568 智利-04                http    cf=-      dl=-      X
+  1306/1568 中国-02                http    cf=-      dl=-      X
+  1307/1568 哥斯达黎加-01             http    cf=-      dl=-      X
+  1308/1568 哥斯达黎加-02             http    cf=-      dl=-      X
+  1309/1568 哥伦比亚-02              http    cf=-      dl=-      X
+  1310/1568 塞浦路斯-01              http    cf=-      dl=-      X
+  1311/1568 捷克-01                http    cf=-      dl=-      X
+  1312/1568 塞浦路斯-02              http    cf=-      dl=-      X
+  1313/1568 捷克-02                http    cf=-      dl=-      X
+  1314/1568 德国-01                http    cf=-      dl=-      X
+  1315/1568 捷克-03                http    cf=-      dl=-      X
+  1316/1568 德国-02                http    cf=-      dl=-      X
+  1317/1568 德国-03                http    cf=-      dl=-      X
+  1318/1568 德国-04                http    cf=-      dl=-      X
+  1319/1568 德国-05                http    cf=-      dl=-      X
+  1320/1568 德国-06                http    cf=-      dl=-      X
+  1321/1568 德国-07                http    cf=-      dl=-      X
+  1322/1568 德国-08                http    cf=-      dl=-      X
+  1323/1568 丹麦-01                http    cf=-      dl=-      X
+  1324/1568 丹麦-02                http    cf=-      dl=-      X
+  1325/1568 德国-09                http    cf=-      dl=-      X
+  1326/1568 丹麦-03                http    cf=-      dl=-      X
+  1327/1568 德国-10                http    cf=-      dl=-      X
+  1328/1568 丹麦-04                http    cf=-      dl=-      X
+  1329/1568 德国-11                http    cf=-      dl=-      X
+  1330/1568 厄瓜多尔-01              http    cf=-      dl=-      X
+  1331/1568 阿尔及利亚-01             http    cf=-      dl=-      X
+  1332/1568 爱沙尼亚-01              http    cf=-      dl=-      X
+  1333/1568 爱沙尼亚-02              http    cf=-      dl=-      X
+  1334/1568 德国-12                http    cf=-      dl=-      X
+  1335/1568 埃及-01                http    cf=-      dl=-      X
+  1336/1568 爱沙尼亚-03              http    cf=-      dl=-      X
+  1337/1568 西班牙-01               http    cf=-      dl=-      X
+  1338/1568 西班牙-02               http    cf=-      dl=-      X
+  1339/1568 西班牙-03               http    cf=-      dl=-      X
+  1340/1568 埃及-02                http    cf=-      dl=-      X
+  1341/1568 西班牙-04               http    cf=-      dl=-      X
+  1342/1568 法国-01                http    cf=-      dl=-      X
+  1343/1568 法国-02                http    cf=-      dl=-      X
+  1344/1568 芬兰-01                http    cf=-      dl=-      X
+  1345/1568 西班牙-05               http    cf=-      dl=-      X
+  1346/1568 西班牙-06               http    cf=-      dl=-      X
+  1347/1568 法国-03                http    cf=-      dl=-      X
+  1348/1568 英国-01                http    cf=-      dl=-      X
+  1349/1568 芬兰-02                http    cf=-      dl=-      X
+  1350/1568 法国-04                http    cf=-      dl=-      X
+  1351/1568 英国-02                http    cf=-      dl=-      X
+  1352/1568 英国-03                http    cf=-      dl=-      X
+  1353/1568 英国-04                http    cf=-      dl=-      X
+  1354/1568 英国-05                http    cf=-      dl=-      X
+  1355/1568 英国-06                http    cf=-      dl=-      X
+  1356/1568 英国-07                http    cf=-      dl=-      X
+  1357/1568 英国-08                http    cf=-      dl=-      X
+  1358/1568 英国-09                http    cf=-      dl=-      X
+  1359/1568 英国-10                http    cf=-      dl=-      X
+  1360/1568 英国-11                http    cf=-      dl=-      X
+  1361/1568 英国-12                http    cf=-      dl=-      X
+  1362/1568 英国-13                http    cf=-      dl=-      X
+  1363/1568 英国-14                http    cf=-      dl=-      X
+  1364/1568 英国-15                http    cf=-      dl=-      X
+  1365/1568 英国-16                http    cf=-      dl=-      X
+  1366/1568 格鲁吉亚-01              http    cf=-      dl=-      X
+  1367/1568 希腊-01                http    cf=-      dl=-      X
+  1368/1568 希腊-02                http    cf=-      dl=-      X
+  1369/1568 格鲁吉亚-02              http    cf=-      dl=-      X
+  1370/1568 希腊-03                http    cf=-      dl=-      X
+  1371/1568 希腊-04                http    cf=-      dl=-      X
+  1372/1568 希腊-05                http    cf=-      dl=-      X
+  1373/1568 香港-01                http    cf=-      dl=-      X
+  1374/1568 香港-02                http    cf=-      dl=-      X
+  1375/1568 克罗地亚-01              http    cf=-      dl=-      X
+  1376/1568 危地马拉-01              http    cf=-      dl=-      X
+  1377/1568 加纳-01                http    cf=-      dl=-      X
+  1378/1568 匈牙利-01               http    cf=-      dl=-      X
+  1379/1568 印度尼西亚-01             http    cf=-      dl=-      X
+  1380/1568 克罗地亚-02              http    cf=-      dl=-      X
+  1381/1568 印度尼西亚-02             http    cf=-      dl=-      X
+  1382/1568 匈牙利-02               http    cf=-      dl=-      X
+  1383/1568 匈牙利-03               http    cf=-      dl=-      X
+  1384/1568 印度尼西亚-03             http    cf=-      dl=-      X
+  1385/1568 爱尔兰-01               http    cf=-      dl=-      X
+  1386/1568 爱尔兰-02               http    cf=-      dl=-      X
+  1387/1568 以色列-01               http    cf=-      dl=-      X
+  1388/1568 印度-01                http    cf=-      dl=-      X
+  1389/1568 印度-02                http    cf=-      dl=-      X
+  1390/1568 以色列-02               http    cf=-      dl=-      X
+  1391/1568 印度-03                http    cf=-      dl=-      X
+  1392/1568 意大利-01               http    cf=-      dl=-      X
+  1393/1568 印度-04                http    cf=-      dl=-      X
+  1394/1568 意大利-02               http    cf=-      dl=-      X
+  1395/1568 冰岛-01                http    cf=-      dl=-      X
+  1396/1568 意大利-03               http    cf=-      dl=-      X
+  1397/1568 冰岛-02                http    cf=-      dl=-      X
+  1398/1568 日本-01                http    cf=-      dl=-      X
+  1399/1568 日本-02                http    cf=-      dl=-      X
+  1400/1568 日本-03                http    cf=-      dl=-      X
+  1401/1568 日本-04                http    cf=-      dl=-      X
+  1402/1568 意大利-04               http    cf=-      dl=-      X
+  1403/1568 日本-05                http    cf=-      dl=-      X
+  1404/1568 约旦-01                http    cf=-      dl=-      X
+  1405/1568 日本-06                http    cf=-      dl=-      X
+  1406/1568 约旦-02                http    cf=-      dl=-      X
+  1407/1568 肯尼亚-01               http    cf=-      dl=-      X
+  1408/1568 日本-07                http    cf=-      dl=-      X
+  1409/1568 日本-08                http    cf=-      dl=-      X
+  1410/1568 吉尔吉斯斯坦-01            http    cf=-      dl=-      X
+  1411/1568 吉尔吉斯斯坦-02            http    cf=-      dl=-      X
+  1412/1568 韩国-01                http    cf=-      dl=-      X
+  1413/1568 科威特-01               http    cf=-      dl=-      X
+  1414/1568 韩国-02                http    cf=-      dl=-      X
+  1415/1568 韩国-03                http    cf=-      dl=-      X
+  1416/1568 斯里兰卡-01              http    cf=-      dl=-      X
+  1417/1568 立陶宛-01               http    cf=-      dl=-      X
+  1418/1568 哈萨克斯坦-01             http    cf=-      dl=-      X
+  1419/1568 卢森堡-01               http    cf=-      dl=-      X
+  1420/1568 立陶宛-02               http    cf=-      dl=-      X
+  1421/1568 卢森堡-02               http    cf=-      dl=-      X
+  1422/1568 卢森堡-03               http    cf=-      dl=-      X
+  1423/1568 卢森堡-04               http    cf=-      dl=-      X
+  1424/1568 卢森堡-05               http    cf=-      dl=-      X
+  1425/1568 拉脱维亚-01              http    cf=-      dl=-      X
+  1426/1568 蒙古-01                http    cf=-      dl=-      X
+  1427/1568 拉脱维亚-02              http    cf=-      dl=-      X
+  1428/1568 卢森堡-06               http    cf=-      dl=-      X
+  1429/1568 摩洛哥-01               http    cf=-      dl=-      X
+  1430/1568 摩洛哥-02               http    cf=-      dl=-      X
+  1431/1568 马耳他-01               http    cf=-      dl=-      X
+  1432/1568 马来西亚-01              http    cf=-      dl=-      X
+  1433/1568 尼日利亚-01              http    cf=-      dl=-      X
+  1434/1568 墨西哥-01               http    cf=-      dl=-      X
+  1435/1568 蒙古-02                http    cf=-      dl=-      X
+  1436/1568 马耳他-02               http    cf=-      dl=-      X
+  1437/1568 墨西哥-02               http    cf=-      dl=-      X
+  1438/1568 马来西亚-02              http    cf=-      dl=-      X
+  1439/1568 马来西亚-03              http    cf=-      dl=-      X
+  1440/1568 荷兰-01                http    cf=-      dl=-      X
+  1441/1568 尼加拉瓜-01              http    cf=-      dl=-      X
+  1442/1568 荷兰-02                http    cf=-      dl=-      X
+  1443/1568 挪威-01                http    cf=-      dl=-      X
+  1444/1568 新西兰-01               http    cf=-      dl=-      X
+  1445/1568 挪威-02                http    cf=-      dl=-      X
+  1446/1568 荷兰-03                http    cf=-      dl=-      X
+  1447/1568 新西兰-02               http    cf=-      dl=-      X
+  1448/1568 新西兰-03               http    cf=-      dl=-      X
+  1449/1568 挪威-03                http    cf=-      dl=-      X
+  1450/1568 新西兰-04               http    cf=-      dl=-      X
+  1451/1568 菲律宾-01               http    cf=-      dl=-      X
+  1452/1568 秘鲁-01                http    cf=-      dl=-      X
+  1453/1568 巴基斯坦-01              http    cf=-      dl=-      X
+  1454/1568 巴拿马-01               http    cf=-      dl=-      X
+  1455/1568 秘鲁-02                http    cf=-      dl=-      X
+  1456/1568 波兰-01                http    cf=-      dl=-      X
+  1457/1568 菲律宾-02               http    cf=-      dl=-      X
+  1458/1568 菲律宾-03               http    cf=-      dl=-      X
+  1459/1568 波多黎各-01              http    cf=-      dl=-      X
+  1460/1568 波兰-02                http    cf=-      dl=-      X
+  1461/1568 葡萄牙-01               http    cf=-      dl=-      X
+  1462/1568 波多黎各-02              http    cf=-      dl=-      X
+  1463/1568 波兰-03                http    cf=-      dl=-      X
+  1464/1568 巴拉圭-01               http    cf=-      dl=-      X
+  1465/1568 葡萄牙-02               http    cf=-      dl=-      X
+  1466/1568 葡萄牙-03               http    cf=-      dl=-      X
+  1467/1568 罗马尼亚-01              http    cf=-      dl=-      X
+  1468/1568 俄罗斯-01               http    cf=-      dl=-      X
+  1469/1568 罗马尼亚-02              http    cf=-      dl=-      X
+  1470/1568 巴拉圭-02               http    cf=-      dl=-      X
+  1471/1568 俄罗斯-02               http    cf=-      dl=-      X
+  1472/1568 新加坡-01               http    cf=-      dl=-      X
+  1473/1568 俄罗斯-03               http    cf=-      dl=-      X
+  1474/1568 俄罗斯-04               http    cf=-      dl=-      X
+  1475/1568 瑞典-01                http    cf=-      dl=-      X
+  1476/1568 新加坡-02               http    cf=-      dl=-      X
+  1477/1568 沙特阿拉伯-01             http    cf=-      dl=-      X
+  1478/1568 新加坡-03               http    cf=-      dl=-      X
+  1479/1568 新加坡-04               http    cf=-      dl=-      X
+  1480/1568 斯洛伐克-01              http    cf=-      dl=-      X
+  1481/1568 斯洛文尼亚-01             http    cf=-      dl=-      X
+  1482/1568 斯洛文尼亚-02             http    cf=-      dl=-      X
+  1483/1568 斯洛伐克-02              http    cf=-      dl=-      X
+  1484/1568 斯洛伐克-03              http    cf=-      dl=-      X
+  1485/1568 泰国-01                http    cf=-      dl=-      X
+  1486/1568 泰国-02                http    cf=-      dl=-      X
+  1487/1568 土耳其-01               http    cf=-      dl=-      X
+  1488/1568 土耳其-02               http    cf=-      dl=-      X
+  1489/1568 土耳其-03               http    cf=-      dl=-      X
+  1490/1568 台湾-01                http    cf=-      dl=-      X
+  1491/1568 乌克兰-01               http    cf=-      dl=-      X
+  1492/1568 乌克兰-02               http    cf=-      dl=-      X
+  1493/1568 台湾-02                http    cf=-      dl=-      X
+  1494/1568 土耳其-04               http    cf=-      dl=-      X
+  1495/1568 美国-01                http    cf=-      dl=-      X
+  1496/1568 美国-02                http    cf=-      dl=-      X
+  1497/1568 美国-03                http    cf=-      dl=-      X
+  1498/1568 美国-04                http    cf=-      dl=-      X
+  1499/1568 美国-05                http    cf=-      dl=-      X
+  1500/1568 美国-06                http    cf=-      dl=-      X
+  1501/1568 乌克兰-03               http    cf=-      dl=-      X
+  1502/1568 美国-07                http    cf=-      dl=-      X
+  1503/1568 美国-08                http    cf=-      dl=-      X
+  1504/1568 美国-09                http    cf=-      dl=-      X
+  1505/1568 乌拉圭-01               http    cf=-      dl=-      X
+  1506/1568 美国-10                http    cf=-      dl=-      X
+  1507/1568 美国-11                http    cf=-      dl=-      X
+  1508/1568 美国-12                http    cf=-      dl=-      X
+  1509/1568 乌拉圭-02               http    cf=-      dl=-      X
+  1510/1568 越南-01                http    cf=-      dl=-      X
+  1511/1568 越南-02                http    cf=-      dl=-      X
+  1512/1568 南非-01                http    cf=-      dl=-      X
+  1513/1568 南非-02                http    cf=-      dl=-      X
+  1514/1568                      http    cf=-      dl=-      X
+  1515/1568                      http    cf=-      dl=-      X
+  1516/1568                      http    cf=-      dl=-      X
+  1517/1568                      http    cf=-      dl=-      X
+  1518/1568                      http    cf=-      dl=-      X
+  1519/1568                      http    cf=-      dl=-      X
+  1520/1568                      http    cf=-      dl=-      X
+  1521/1568                      http    cf=-      dl=-      X
+  1522/1568                      http    cf=-      dl=-      X
+  1523/1568                      http    cf=-      dl=-      X
+  1524/1568                      http    cf=-      dl=-      X
+  1525/1568 cmcm?b64             http    cf=-      dl=-      X
+  1526/1568                      http    cf=-      dl=-      X
+  1527/1568                      http    cf=-      dl=-      X
+  1528/1568                      http    cf=-      dl=-      X
+  1529/1568                      http    cf=-      dl=-      X
+  1530/1568                      http    cf=-      dl=-      X
+  1531/1568                      http    cf=-      dl=-      X
+  1532/1568                      http    cf=-      dl=-      X
+  1533/1568                      http    cf=-      dl=-      X
+  1534/1568                      http    cf=-      dl=-      X
+  1535/1568                      http    cf=-      dl=-      X
+  1536/1568                      http    cf=-      dl=-      X
+  1537/1568                      http    cf=-      dl=-      X
+  1538/1568                      http    cf=-      dl=-      X
+  1539/1568                      http    cf=-      dl=-      X
+  1540/1568                      http    cf=-      dl=-      X
+  1541/1568                      http    cf=-      dl=-      X
+  1542/1568                      http    cf=-      dl=-      X
+  1543/1568                      http    cf=-      dl=-      X
+  1544/1568                      http    cf=-      dl=-      X
+  1545/1568                      http    cf=-      dl=-      X
+  1546/1568                      http    cf=-      dl=-      X
+  1547/1568                      http    cf=-      dl=-      X
+  1548/1568                      http    cf=-      dl=-      X
+  1549/1568                      http    cf=-      dl=-      X
+  1550/1568                      http    cf=-      dl=-      X
+  1551/1568                      http    cf=-      dl=-      X
+  1552/1568                      http    cf=-      dl=-      X
+  1553/1568                      http    cf=-      dl=-      X
+  1554/1568                      http    cf=-      dl=-      X
+  1555/1568                      http    cf=-      dl=-      X
+  1556/1568                      http    cf=-      dl=-      X
+  1557/1568                      http    cf=-      dl=-      X
+  1558/1568                      http    cf=-      dl=-      X
+  1559/1568                      http    cf=-      dl=-      X
+  1560/1568                      http    cf=-      dl=-      X
+  1561/1568                      http    cf=-      dl=-      X
+  1562/1568                      http    cf=-      dl=-      X
+  1563/1568                      http    cf=-      dl=-      X
+  1564/1568                      http    cf=-      dl=-      X
+  1565/1568                      http    cf=-      dl=-      X
+  1566/1568                      http    cf=-      dl=-      X
+  1567/1568                      http    cf=-      dl=-      X
+  1568/1568                      http    cf=-      dl=-      X
 名字已按真实地区纠正
-写入 report.html（261 条，可用 261）
-写入 0070077.xyz：261 条
+写入 report.html（77 条，可用 77）
+写入 0070077.xyz：77 条
